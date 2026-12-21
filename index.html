@@ -30,6 +30,8 @@
   --reg-seoul-bg: rgba(59, 111, 224, .12);
   --reg-gyeonggi: #157F3B;
   --reg-gyeonggi-bg: rgba(21, 127, 59, .12);
+  --reg-incheon: #0E7490;
+  --reg-incheon-bg: rgba(14, 116, 144, .12);
   --shadow: 0 8px 28px rgb(0 0 0 / .14);
 }
 @media (prefers-color-scheme: dark) {
@@ -57,6 +59,8 @@
     --reg-seoul-bg: rgba(122, 162, 255, .18);
     --reg-gyeonggi: #6EE7A0;
     --reg-gyeonggi-bg: rgba(52, 211, 153, .16);
+    --reg-incheon: #67E8F9;
+    --reg-incheon-bg: rgba(103, 232, 249, .16);
     --shadow: 0 8px 28px rgb(0 0 0 / .5);
   }
 }
@@ -432,6 +436,7 @@ table.bids th.num { text-align: right; }
 }
 .region-tag.seoul { background: var(--reg-seoul-bg); color: var(--reg-seoul); }
 .region-tag.gyeonggi { background: var(--reg-gyeonggi-bg); color: var(--reg-gyeonggi); }
+.region-tag.incheon { background: var(--reg-incheon-bg); color: var(--reg-incheon); }
 .region-detail { color: var(--quiet); font-size: 13px; }
 .total-note { color: var(--quiet); font-weight: 500; }
 .watch-note { margin: 8px 0 0; color: var(--quiet); font-size: 13px; }
@@ -692,17 +697,17 @@ table.bids th.num { text-align: right; }
   <header class="top">
     <div class="top-main">
       <h1>행사 입찰 보드</h1>
-      <p class="ref"><svg class="glyph" aria-hidden="true"><use href="#glyph-clock"></use></svg>2026-12-21 21:40 기준</p>
+      <p class="ref"><svg class="glyph" aria-hidden="true"><use href="#glyph-clock"></use></svg>2026-12-21 22:00 기준</p>
       <p class="summary" id="summary" aria-live="polite">
-        <span id="summaryRegion">서울·경기 <strong>33건</strong> <span class="total-note">(전체 73건)</span></span>
+        <span id="summaryRegion">서울·경기·인천 <strong>35건</strong> <span class="total-note">(전체 75건)</span></span>
         <span class="sep" aria-hidden="true">·</span>
-        <span class="open-flag"><span class="open-dot" aria-hidden="true"></span>지금 접수 중 <strong id="summaryOpen">13건</strong></span>
+        <span class="open-flag"><span class="open-dot" aria-hidden="true"></span>지금 접수 중 <strong id="summaryOpen">14건</strong></span>
         <span class="sep" aria-hidden="true">·</span>
-        <span>접수 예정 <strong id="summaryUpcoming">9건</strong></span>
+        <span>접수 예정 <strong id="summaryUpcoming">10건</strong></span>
         <span class="sep" aria-hidden="true">·</span>
         <span class="prespec-flag"><span class="kind-badge prespec">예고</span><strong id="summaryPrespec">11건</strong></span>
         <span class="sep" aria-hidden="true">·</span>
-        <span class="susp-flag"><span class="susp-badge normal">🟢 정상</span><strong id="summaryNormal">9건</strong></span>
+        <span class="susp-flag"><span class="susp-badge normal">🟢 정상</span><strong id="summaryNormal">11건</strong></span>
         <span class="sep" aria-hidden="true">·</span>
         <span class="susp-flag"><span class="susp-badge warn">🟡 검토 필요</span><strong id="summaryWarn">20건</strong></span>
         <span class="sep" aria-hidden="true">·</span>
@@ -722,54 +727,54 @@ table.bids th.num { text-align: right; }
       <div class="filter-group">
         <span class="filter-label" id="lbl-kind">구분</span>
         <div class="chip-row" role="group" aria-labelledby="lbl-kind">
-          <button type="button" class="chip" data-group="kind" data-value="all" aria-pressed="true">전체 <span class="chip-count" data-count="kind-all">33</span></button>
-          <button type="button" class="chip" data-group="kind" data-value="bid" aria-pressed="false">본공고 <span class="chip-count" data-count="kind-bid">22</span></button>
+          <button type="button" class="chip" data-group="kind" data-value="all" aria-pressed="true">전체 <span class="chip-count" data-count="kind-all">35</span></button>
+          <button type="button" class="chip" data-group="kind" data-value="bid" aria-pressed="false">본공고 <span class="chip-count" data-count="kind-bid">24</span></button>
           <button type="button" class="chip" data-group="kind" data-value="prespec" aria-pressed="false">사전규격(예고) <span class="chip-count" data-count="kind-prespec">11</span></button>
         </div>
       </div>
       <div class="filter-group">
         <span class="filter-label" id="lbl-region">지역</span>
         <div class="chip-row" role="group" aria-labelledby="lbl-region">
-          <button type="button" class="chip" data-group="region" data-value="sg" aria-pressed="true">서울·경기 <span class="chip-count" id="countRegionSg">33</span></button>
-          <button type="button" class="chip" data-group="region" data-value="all" aria-pressed="false">전체 <span class="chip-count" id="countRegionAll">73</span></button>
+          <button type="button" class="chip" data-group="region" data-value="sg" aria-pressed="true">서울·경기·인천 <span class="chip-count" id="countRegionSg">35</span></button>
+          <button type="button" class="chip" data-group="region" data-value="all" aria-pressed="false">전체 <span class="chip-count" id="countRegionAll">75</span></button>
         </div>
       </div>
       <div class="filter-group">
         <span class="filter-label" id="lbl-susp">실전 판정 (5대 기준)</span>
         <div class="chip-row" role="group" aria-labelledby="lbl-susp">
-          <button type="button" class="chip" data-group="susp" data-value="all" aria-pressed="true">전체 <span class="chip-count" data-count="susp-all">33</span></button>
-          <button type="button" class="chip" data-group="susp" data-value="normal" aria-pressed="false">🟢 정상만 <span class="chip-count" data-count="susp-normal">9</span></button>
-          <button type="button" class="chip" data-group="susp" data-value="no-high" aria-pressed="false">🔴 패스 제외 (정상+검토) <span class="chip-count" data-count="susp-no-high">29</span></button>
+          <button type="button" class="chip" data-group="susp" data-value="all" aria-pressed="true">전체 <span class="chip-count" data-count="susp-all">35</span></button>
+          <button type="button" class="chip" data-group="susp" data-value="normal" aria-pressed="false">🟢 정상만 <span class="chip-count" data-count="susp-normal">11</span></button>
+          <button type="button" class="chip" data-group="susp" data-value="no-high" aria-pressed="false">🔴 패스 제외 (정상+검토) <span class="chip-count" data-count="susp-no-high">31</span></button>
           <button type="button" class="chip" data-group="susp" data-value="high" aria-pressed="false">🔴 패스만 <span class="chip-count" data-count="susp-high">4</span></button>
         </div>
       </div>
       <div class="filter-group">
         <span class="filter-label" id="lbl-status">상태</span>
         <div class="chip-row" role="group" aria-labelledby="lbl-status">
-          <button type="button" class="chip" data-group="status" data-value="all" aria-pressed="true">전체 <span class="chip-count" data-count="status-all">33</span></button>
-          <button type="button" class="chip" data-group="status" data-value="open" aria-pressed="false">지금 접수 중 <span class="chip-count" data-count="status-open">13</span></button>
-          <button type="button" class="chip" data-group="status" data-value="upcoming" aria-pressed="false">접수 예정 <span class="chip-count" data-count="status-upcoming">9</span></button>
+          <button type="button" class="chip" data-group="status" data-value="all" aria-pressed="true">전체 <span class="chip-count" data-count="status-all">35</span></button>
+          <button type="button" class="chip" data-group="status" data-value="open" aria-pressed="false">지금 접수 중 <span class="chip-count" data-count="status-open">14</span></button>
+          <button type="button" class="chip" data-group="status" data-value="upcoming" aria-pressed="false">접수 예정 <span class="chip-count" data-count="status-upcoming">10</span></button>
         </div>
       </div>
       <div class="filter-group">
         <span class="filter-label" id="lbl-source">출처</span>
         <div class="chip-row" role="group" aria-labelledby="lbl-source">
-          <button type="button" class="chip" data-group="source" data-value="all" aria-pressed="true">전체 <span class="chip-count" data-count="source-all">33</span></button>
-          <button type="button" class="chip" data-group="source" data-value="g2b" aria-pressed="false">나라장터 <span class="chip-count" data-count="source-g2b">32</span></button>
+          <button type="button" class="chip" data-group="source" data-value="all" aria-pressed="true">전체 <span class="chip-count" data-count="source-all">35</span></button>
+          <button type="button" class="chip" data-group="source" data-value="g2b" aria-pressed="false">나라장터 <span class="chip-count" data-count="source-g2b">34</span></button>
           <button type="button" class="chip" data-group="source" data-value="nuri" aria-pressed="false">누리장터 <span class="chip-count" data-count="source-nuri">1</span></button>
         </div>
       </div>
       <div class="filter-group">
         <span class="filter-label" id="lbl-amount">금액</span>
         <div class="chip-row" role="group" aria-labelledby="lbl-amount">
-          <button type="button" class="chip" data-group="amount" data-value="all" aria-pressed="true">전체(2억+) <span class="chip-count" data-count="amount-all">33</span></button>
-          <button type="button" class="chip" data-group="amount" data-value="500000000" aria-pressed="false">5억+ <span class="chip-count" data-count="amount-500000000">16</span></button>
-          <button type="button" class="chip" data-group="amount" data-value="1000000000" aria-pressed="false">10억+ <span class="chip-count" data-count="amount-1000000000">10</span></button>
+          <button type="button" class="chip" data-group="amount" data-value="all" aria-pressed="true">전체(2억+) <span class="chip-count" data-count="amount-all">35</span></button>
+          <button type="button" class="chip" data-group="amount" data-value="500000000" aria-pressed="false">5억+ <span class="chip-count" data-count="amount-500000000">17</span></button>
+          <button type="button" class="chip" data-group="amount" data-value="1000000000" aria-pressed="false">10억+ <span class="chip-count" data-count="amount-1000000000">11</span></button>
         </div>
       </div>
     </div>
     <div class="toolbar-foot">
-      <p class="result-line"><strong id="resultCount" aria-live="polite">33건</strong> 표시 중 <span class="hint" id="resultScope">· 서울·경기 기준</span> <span class="hint">· 행을 누르면 상세</span></p>
+      <p class="result-line"><strong id="resultCount" aria-live="polite">35건</strong> 표시 중 <span class="hint" id="resultScope">· 서울·경기·인천 기준</span> <span class="hint">· 행을 누르면 상세</span></p>
       <div class="sort-wrap">
         <label for="sort" class="sort-label">정렬</label>
         <span class="sort-select">
@@ -786,7 +791,7 @@ table.bids th.num { text-align: right; }
   <section class="card board" aria-label="입찰공고 목록">
     <div class="table-wrap">
       <table class="bids">
-        <caption class="sr-only">2026-12-21 21:40 기준 행사 입찰공고·사전규격 73건</caption>
+        <caption class="sr-only">2026-12-21 22:00 기준 행사 입찰공고·사전규격 75건</caption>
         <colgroup>
           <col class="col-status"><col class="col-dday"><col class="col-source"><col class="col-name"><col class="col-agency"><col class="col-amount"><col class="col-period"><col class="col-link">
         </colgroup>
@@ -1093,6 +1098,16 @@ table.bids th.num { text-align: right; }
           <td class="c-period"><span class="deadline">2026-12-23 (수) 10:00</span><span class="period">접수 12-18 10:00 ~ 12-23 10:00</span></td>
           <td class="c-link"><a class="row-link" href="https://tuchalkorea.com/bids/R26BK01891962-000" target="_blank" rel="noopener" aria-label="아시아문화박물관 공간개선 디자인 및 연출 용역 공고 상세 페이지 열기"><span>상세</span><svg class="glyph" aria-hidden="true"><use href="#glyph-arrow-right"></use></svg></a></td>
         </tr>
+        <tr class="bid-row" data-kind="bid" data-kind-text="본공고" tabindex="0" data-id="74" data-region="서울" data-region-detail="국립4·19민주묘지 (서울 강북구 4·19로 8길 17) — 2027-04-19(월) 11:00, 약 2,000명" data-status="open" data-status-text="지금 접수 중" data-dday="D-2" data-source="g2b" data-source-text="나라장터" data-amount="181818182" data-budget="201830000" data-price-label="추정가격" data-name="제67주년 4.19혁명기념식 대행용역" data-agency="국가보훈부(조달청)" data-no="R26BK01861448-000" data-period="전자입찰·온라인 제안서 — 2026-12-21 10:00 ~ 2026-12-23 10:00 (참가등록·공동수급협정 마감 12-22 18:00)" data-deadline="2026-12-23T10:00:00+09:00" data-deadline-text="2026-12-23 (수) 10:00" data-note="전자입찰·제한경쟁·협상에 의한 계약(기술 80:가격 20), 공동이행(5개사 이내·각 10% 이상) 허용. 자격: 기타자유업(행사대행업 9901) 등록 + 직접생산확인증명서[기타행사기획및대행서비스 8014199001] + 중소기업·소상공인 확인서. 실적·지역 제한 없음. 행사: 2027-04-19(월) 11:00~11:50 국립4·19민주묘지(서울 강북구 4·19로 8길 17), 약 2,000명. 계약기간 ~2027-05-18. 평가: 기술 80(정량 경영상태 5 + 정성 75) + 가격 20, 기술 85%(68점) 이상 협상적격. 제안서·가격입찰서 온라인 제출, 개찰은 제안서 평가 완료 후. 안전보건관리계획서 제출 필수." data-url="https://tuchalkorea.com/bids/R26BK01861448-000" data-susp="normal" data-susp-label="🟢 정상" data-susp-signals="전자입찰 21일 · 전년 5개사 경쟁" data-susp-reason="전자입찰·공고~마감 21일(12-02→12-23), 행사(2027-04-19 11:00 서울 강북구 국립4·19민주묘지, 약 2,000명)까지 117일 여유. 제한경쟁·협상에 의한 계약(기술 80:가격 20, 기술 85% 이상 협상적격), 공동이행(5개사 이내·각 10% 이상) 허용. 자격은 행사대행업(9901)+직접생산확인증명서(기타행사기획및대행서비스)+중소기업·소상공인 확인서로 표준 수준이고 실적·지역 제한 없음. 안전보건관리계획서 제출(미제출 시 무효). (과거 개찰 이력: 제65주년(2024년, 20241232306) 주식회사 세원 낙찰(178,000,000원, 2순위 주식회사 윈스토리코리아) → 제66주년(2025년, R25BK01186414, 5개사 참여) 주식회사 메가온 우선협상대상자(167,616,000원) — 해마다 다른 업체가 낙찰받아 연속 수주 아님.)" data-search="제67주년 4.19혁명기념식 대행용역 국가보훈부(조달청) 공고기관: 조달청 대전지방조달청 · 수요기관: 국가보훈부 기념사업과 R26BK01861448-000 서울 국립4·19민주묘지 (서울 강북구 4·19로 8길 17) — 2027-04-19(월) 11:00, 약 2,000명 🟢 정상 전자입찰 21일 · 전년 5개사 경쟁 본공고 본공고 기념식 행사대행 정부기념식">
+          <td class="c-status"><span class="badge open"><span class="state-dot"></span>지금 접수 중</span></td>
+          <td class="c-dday"><span class="dday urgent">D-2</span></td>
+          <td class="c-source"><span class="src"><span class="src-dot g2b"></span>나라장터</span></td>
+          <td class="c-name"><span class="name"><span class="kind-badge bid">본공고</span><span class="susp-badge normal">🟢 정상</span>제67주년 4.19혁명기념식 대행용역</span><span class="name-sub"><span class="region-tag seoul">서울</span><span class="name-no">R26BK01861448-000</span><span class="taglist">#기념식 #행사대행 #정부기념식</span><span class="susp-signals normal">전자입찰 21일 · 전년 5개사 경쟁</span></span></td>
+          <td class="c-agency">국가보훈부(조달청)</td>
+          <td class="c-amount num"><span class="amt-label">추정</span>181,818,182원<span class="amt-sub">부가세 제외</span></td>
+          <td class="c-period"><span class="deadline">2026-12-23 (수) 10:00</span><span class="period">접수 12-21 10:00 ~ 12-23 10:00</span></td>
+          <td class="c-link"><a class="row-link" href="https://tuchalkorea.com/bids/R26BK01861448-000" target="_blank" rel="noopener" aria-label="제67주년 4.19혁명기념식 대행용역 공고 상세 페이지 열기"><span>상세</span><svg class="glyph" aria-hidden="true"><use href="#glyph-arrow-right"></use></svg></a></td>
+        </tr>
         <tr class="bid-row" data-kind="prespec" data-kind-text="사전규격(예고)" tabindex="0" data-id="51" data-region="서울" data-region-detail="중소기업은행 (서울 중구) · 발주기관 소재 기준(사전규격)" data-status="prespec" data-status-text="의견등록 중" data-dday="D-2" data-source="g2b" data-source-text="나라장터" data-amount="5000000000" data-budget="5000000000" data-price-label="배정예산" data-name="2027년 IBK음악회 공연 기획 대행사 공모" data-agency="중소기업은행" data-no="R26BD00316733" data-period="2026-12-18 16:35 ~ 의견등록 마감 2026-12-23 23:59" data-deadline="2026-12-23T23:59:00+09:00" data-deadline-text="2026-12-23 (수) 23:59 의견마감" data-note="사전규격(예고) — 2026-12-18 접수, 의견등록 마감 2026-12-23 23:59. 배정예산 50억 원. 아직 본공고 전." data-url="https://www.j2bid.com/jps-conty/module/g2b/prestd/index.php?cf=view&amp;bizDiv=servc&amp;id=R26BD00316733" data-susp="warn" data-susp-label="🟡 검토 필요" data-susp-signals="사전규격(본공고 전) · 의견마감 D-2" data-susp-reason="사전규격(예고) 단계로 아직 입찰공고 전입니다. 중소기업은행 발주, 배정예산 50억원. 사전규격 공개 2026-12-18 16:35 · 의견등록 마감 2026-12-23 23:59. 본공고 전이라 입찰방식·자격·실적·지역제한은 공개되지 않아, 5대 기준 판정은 본공고 게시 후 재확인 필요. (과거 개찰 이력: 사전규격 단계 — 본공고 전환·과거 개찰 이력 미확인(추측하지 않음).)" data-search="2027년 IBK음악회 공연 기획 대행사 공모 중소기업은행 사전규격 접수번호 브랜드홍보부_2701 R26BD00316733 서울 중소기업은행 (서울 중구) · 발주기관 소재 기준(사전규격) 🟡 검토 필요 사전규격(본공고 전) · 의견마감 D-2 사전규격(예고) 예고 음악회 공연">
           <td class="c-status"><span class="badge prespec"><span class="state-dot"></span>의견등록 중</span></td>
           <td class="c-dday"><span class="dday urgent">D-2</span></td>
@@ -1293,7 +1308,7 @@ table.bids th.num { text-align: right; }
           <td class="c-period"><span class="deadline">2026-12-29 (화) 18:00</span><span class="period">직찰·우편 12-29 18:00까지</span></td>
           <td class="c-link"><a class="row-link" href="https://tuchalkorea.com/bids/R26BK01888361-001" target="_blank" rel="noopener" aria-label="2027 천안시민프로축구단 홈경기 마케팅 파트너사 선정 공고 상세 페이지 열기"><span>상세</span><svg class="glyph" aria-hidden="true"><use href="#glyph-arrow-right"></use></svg></a></td>
         </tr>
-        <tr class="bid-row" data-kind="bid" data-kind-text="본공고" tabindex="0" data-id="37" data-region="서울" data-region-detail="서울 홍보관: 국립고궁박물관(서울 종로구) · 인천공항·제주 포함 3개 홍보관 (수요기관 국가유산진흥원 서울 강남)" data-status="open" data-status-text="지금 접수 중" data-dday="D-9" data-source="g2b" data-source-text="나라장터" data-amount="1045454545" data-budget="1150000000" data-price-label="추정가격" data-name="2027년 국가유산 방문 캠페인 홍보관 운영 대행" data-agency="국가유산진흥원" data-no="R26BK01841238-000" data-period="2026-11-19 14:00 ~ 2026-12-30 10:00" data-deadline="2026-12-30T10:00:00+09:00" data-deadline-text="2026-12-30 (수) 10:00" data-note="전자입찰·일반경쟁·협상에 의한 계약(기술 90:가격 10), 기타자유업(행사대행업) 9901, 공동이행(4개사 이내·각 10% 이상). 등록·공동수급협정 마감 12-29 18:00, 개찰 2027-01-05 16:00, 제안서 발표평가 2027-01-05. 사업장소: 인천공항·서울(국립고궁박물관)·제주 3개 홍보관. 용역기간 ~2027-12-31" data-url="https://tuchalkorea.com/bids/R26BK01841238-000" data-susp="normal" data-susp-label="🟢 정상" data-susp-signals="신규·전년 이력 미확인 · 전자입찰 41일" data-susp-reason="전자입찰·공고~마감 41일, 행사대행업(9901) 등록, 공동이행(4개사 이내·각 10% 이상) 외 특수 실적·지역 제한 없음. 공간 연출(홍보관)+캠페인 운영 결합 사업으로 전년도 동일 사업 낙찰 이력은 미확인. 사업장소는 인천공항·서울(국립고궁박물관)·제주 3개 홍보관. (과거 개찰 이력: 전년도 동일 사업 낙찰 이력 미확인.)" data-search="2027년 국가유산 방문 캠페인 홍보관 운영 대행 국가유산진흥원 국가유산진흥원 공고 제2026-230호 R26BK01841238-000 서울 서울 홍보관: 국립고궁박물관(서울 종로구) · 인천공항·제주 포함 3개 홍보관 (수요기관 국가유산진흥원 서울 강남) 🟢 정상 신규·전년 이력 미확인 · 전자입찰 41일 본공고 본공고 홍보관 캠페인 운영대행">
+        <tr class="bid-row" data-kind="bid" data-kind-text="본공고" tabindex="0" data-id="37" data-region="서울" data-region-detail="서울(국립고궁박물관)·인천공항·제주 3개 홍보관 (수요기관 국가유산진흥원 서울 강남 · 서울·인천 복수 지역)" data-status="open" data-status-text="지금 접수 중" data-dday="D-9" data-source="g2b" data-source-text="나라장터" data-amount="1045454545" data-budget="1150000000" data-price-label="추정가격" data-name="2027년 국가유산 방문 캠페인 홍보관 운영 대행" data-agency="국가유산진흥원" data-no="R26BK01841238-000" data-period="2026-11-19 14:00 ~ 2026-12-30 10:00" data-deadline="2026-12-30T10:00:00+09:00" data-deadline-text="2026-12-30 (수) 10:00" data-note="전자입찰·일반경쟁·협상에 의한 계약(기술 90:가격 10), 기타자유업(행사대행업) 9901, 공동이행(4개사 이내·각 10% 이상). 등록·공동수급협정 마감 12-29 18:00, 개찰 2027-01-05 16:00, 제안서 발표평가 2027-01-05. 사업장소: 인천공항·서울(국립고궁박물관)·제주 3개 홍보관. 용역기간 ~2027-12-31" data-url="https://tuchalkorea.com/bids/R26BK01841238-000" data-susp="normal" data-susp-label="🟢 정상" data-susp-signals="신규·전년 이력 미확인 · 전자입찰 41일" data-susp-reason="전자입찰·공고~마감 41일, 행사대행업(9901) 등록, 공동이행(4개사 이내·각 10% 이상) 외 특수 실적·지역 제한 없음. 공간 연출(홍보관)+캠페인 운영 결합 사업으로 전년도 동일 사업 낙찰 이력은 미확인. 사업장소는 인천공항·서울(국립고궁박물관)·제주 3개 홍보관. (과거 개찰 이력: 전년도 동일 사업 낙찰 이력 미확인.)" data-search="2027년 국가유산 방문 캠페인 홍보관 운영 대행 국가유산진흥원 국가유산진흥원 공고 제2026-230호 R26BK01841238-000 서울 서울(국립고궁박물관)·인천공항·제주 3개 홍보관 (수요기관 국가유산진흥원 서울 강남 · 서울·인천 복수 지역) 🟢 정상 신규·전년 이력 미확인 · 전자입찰 41일 본공고 본공고 홍보관 캠페인 운영대행">
           <td class="c-status"><span class="badge open"><span class="state-dot"></span>지금 접수 중</span></td>
           <td class="c-dday"><span class="dday ">D-9</span></td>
           <td class="c-source"><span class="src"><span class="src-dot g2b"></span>나라장터</span></td>
@@ -1342,6 +1357,16 @@ table.bids th.num { text-align: right; }
           <td class="c-amount num"><span class="amt-label">추정</span>2,636,000,000원<span class="amt-sub">부가세 제외</span></td>
           <td class="c-period"><span class="deadline">2027-01-06 (수) 10:00</span><span class="period">접수 11-26 13:00 ~ 01-06 10:00</span></td>
           <td class="c-link"><a class="row-link" href="https://tuchalkorea.com/bids/R26BK01857660-000" target="_blank" rel="noopener" aria-label="2027년 국가유산 방문코스 방문자 여권 투어 운영 공고 상세 페이지 열기"><span>상세</span><svg class="glyph" aria-hidden="true"><use href="#glyph-arrow-right"></use></svg></a></td>
+        </tr>
+        <tr class="bid-row" data-kind="bid" data-kind-text="본공고" hidden tabindex="0" data-id="75" data-region="기타" data-region-detail="행사장 미정 — 제안서에 역사적 상징성이 있는 장소 2곳 제안(&#x27;관례적 장소 탈피&#x27;) · 제3회(2026) 국립서울현충원, 제1·2회 국립대전현충원 · 수요기관 국가보훈부(세종)" data-status="upcoming" data-status-text="접수 예정" data-dday="D-16" data-source="g2b" data-source-text="나라장터" data-amount="181818182" data-budget="201830000" data-price-label="추정가격" data-name="제4회 순직의무군경의 날 기념식 대행용역" data-agency="국가보훈부(조달청)" data-no="R26BK01900378-000" data-period="전자입찰·온라인 제안서 — 2027-01-04 10:00 ~ 2027-01-06 10:00 (참가등록·공동수급협정 마감 01-05 18:00)" data-deadline="2027-01-06T10:00:00+09:00" data-deadline-text="2027-01-06 (수) 10:00" data-note="전자입찰·제한경쟁·협상에 의한 계약(기술 80:가격 20), 공동이행(5개사 이내·각 10% 이상) 허용. 자격: 기타자유업(행사대행업 9901) 등록 + 직접생산확인증명서[기타행사기획및대행서비스 8014199001] + 중소기업·소상공인 확인서. 실적·지역 제한 없음. 행사: 2027-04-23(금) 10:00~10:50, 약 2,000명 — 장소 미정(제안서에 역사적 상징성이 있는 장소 2곳 제안, &#x27;관례적 장소 탈피&#x27;). 계약기간 ~2027-05-22. 평가: 기술 80(정량 경영상태 5 + 정성 75) + 가격 20. 제안서·가격입찰서 온라인 제출, 개찰은 제안서 평가 완료 후. 안전보건관리계획서 제출 필수." data-url="https://tuchalkorea.com/bids/R26BK01900378-000" data-susp="warn" data-susp-label="🟡 검토 필요" data-susp-signals="전년 4개사 경쟁 · 2년 연속 동일 업체 · 행사장 미정(장소 2곳 제안)" data-susp-reason="전자입찰·공고~마감 23일(12-14→2027-01-06), 행사(2027-04-23 10:00, 약 2,000명)까지 3개월 이상 여유. 제한경쟁·협상에 의한 계약(기술 80:가격 20), 공동이행(5개사 이내·각 10% 이상) 허용. 자격은 행사대행업(9901)+직접생산확인증명서(기타행사기획및대행서비스)+중소기업·소상공인 확인서로 표준 조건, 실적·지역 제한 없음. 다만 2년 연속 동일 업체(제2·3회 모두 주식회사 메가온)로 전년도 3개사 이상 경쟁한 연례 사업에 해당해 검토 단계. 행사장은 미정이며 공고문이 &#x27;관례적 장소 탈피&#x27; 새 장소 2곳 제안을 요구(제3회 2026년은 국립서울현충원, 제1·2회는 국립대전현충원). (과거 개찰 이력: 제1회(2024년, 2024010183800) 계약금액 154,720,000원·낙찰 업체 미확인 → 제2회(2025년, 20241230444) 주식회사 메가온(174,900,000원) → 제3회(2026년, R25BK01193110, 4개사 참여) 주식회사 메가온 우선협상대상자(161,670,000원) — 2년 연속 동일 업체, 전년도 참여사 4개사.)" data-search="제4회 순직의무군경의 날 기념식 대행용역 국가보훈부(조달청) 공고기관: 조달청 대전지방조달청 · 수요기관: 국가보훈부 기념사업과 R26BK01900378-000 기타 행사장 미정 — 제안서에 역사적 상징성이 있는 장소 2곳 제안(&#x27;관례적 장소 탈피&#x27;) · 제3회(2026) 국립서울현충원, 제1·2회 국립대전현충원 · 수요기관 국가보훈부(세종) 🟡 검토 필요 전년 4개사 경쟁 · 2년 연속 동일 업체 · 행사장 미정(장소 2곳 제안) 본공고 본공고 기념식 행사대행 정부기념식">
+          <td class="c-status"><span class="badge upcoming"><span class="state-dot"></span>접수 예정</span></td>
+          <td class="c-dday"><span class="dday ">D-16</span></td>
+          <td class="c-source"><span class="src"><span class="src-dot g2b"></span>나라장터</span></td>
+          <td class="c-name"><span class="name"><span class="kind-badge bid">본공고</span><span class="susp-badge warn">🟡 검토 필요</span>제4회 순직의무군경의 날 기념식 대행용역</span><span class="name-sub"><span class="region-tag other">기타</span><span class="name-no">R26BK01900378-000</span><span class="taglist">#기념식 #행사대행 #정부기념식</span><span class="susp-signals warn">전년 4개사 경쟁 · 2년 연속 동일 업체 · 행사장 미정(장소 2곳 제안)</span></span></td>
+          <td class="c-agency">국가보훈부(조달청)</td>
+          <td class="c-amount num"><span class="amt-label">추정</span>181,818,182원<span class="amt-sub">부가세 제외</span></td>
+          <td class="c-period"><span class="deadline">2027-01-06 (수) 10:00</span><span class="period">접수 01-04 10:00 ~ 01-06 10:00</span></td>
+          <td class="c-link"><a class="row-link" href="https://tuchalkorea.com/bids/R26BK01900378-000" target="_blank" rel="noopener" aria-label="제4회 순직의무군경의 날 기념식 대행용역 공고 상세 페이지 열기"><span>상세</span><svg class="glyph" aria-hidden="true"><use href="#glyph-arrow-right"></use></svg></a></td>
         </tr>
         <tr class="bid-row" data-kind="bid" data-kind-text="본공고" hidden tabindex="0" data-id="47" data-region="기타" data-region-detail="해외 — 사우디아라비아 리야드 (제11차 세계물포럼 2027-03-21~25) · 발주 기후에너지환경부(세종)·서울특별시 공동" data-status="upcoming" data-status-text="접수 예정" data-dday="D-16" data-source="g2b" data-source-text="나라장터" data-amount="227272727" data-budget="250000000" data-price-label="추정가격" data-name="제11차 세계물포럼 한국관 설치 및 운영" data-agency="기후에너지환경부" data-no="R26BK01912153-000" data-period="전자입찰·온라인 제안서 — 2027-01-04 10:00 ~ 2027-01-06 12:00 (자격등록 마감 01-05 18:00)" data-deadline="2027-01-06T12:00:00+09:00" data-deadline-text="2027-01-06 (수) 12:00 (개찰 13:00)" data-note="재공고(이전 공고 R26BK01868400 12-16 유찰). 전자입찰·제한경쟁·협상에 의한 계약(기술 90:가격 10), 공동수급(전자 분담이행) 가능. 자격: 국제행사기획및대행서비스(8014198901) 직접생산확인증명서 + 중소기업·소상공인 확인서, 실적·지역 제한 없음. 행사: 제11차 세계물포럼 2027-03-21~25 사우디아라비아 리야드 한국관(전시 콘텐츠 기획·홍보부스 설치·운영). 용역기간 ~2027-04-30." data-url="https://tuchalkorea.com/bids/R26BK01912153-000" data-susp="normal" data-susp-label="🟢 정상" data-susp-signals="유찰 재공고 · 전자입찰 20일" data-susp-reason="유찰 재공고: 이전 공고 R26BK01868400이 2026-12-16 유찰돼 같은 조건(2.5억원)으로 12-17 재공고 — 경쟁자가 적을 가능성이 있는 빈집털이 타깃. 전자입찰·온라인 제안서 제출, 공고~마감 20일(12-17→01-06), 마감~행사 74일(제11차 세계물포럼 2027-03-21~25 사우디 리야드). 자격은 국제행사기획및대행서비스(8014198901) 직접생산확인증명서+중소기업·소상공인 확인서, 실적·지역 제한 없음, 공동수급(분담이행) 가능 — 표준 조건. 대면 제출·지방 직찰 아님. (과거 개찰 이력: 이전 공고 R26BK01868400(2026-12-01 게시, 2026-12-16 개찰)이 유찰. 10차 세계물포럼(2024, 발리) 한국관 사업 이력은 확인되지 않음.)" data-search="제11차 세계물포럼 한국관 설치 및 운영 기후에너지환경부 기후에너지환경부 공고 제2026-1149호 (재공고) R26BK01912153-000 기타 해외 — 사우디아라비아 리야드 (제11차 세계물포럼 2027-03-21~25) · 발주 기후에너지환경부(세종)·서울특별시 공동 🟢 정상 유찰 재공고 · 전자입찰 20일 본공고 본공고 포럼 한국관 해외전시">
           <td class="c-status"><span class="badge upcoming"><span class="state-dot"></span>접수 예정</span></td>
@@ -1493,11 +1518,11 @@ table.bids th.num { text-align: right; }
           <td class="c-period"><span class="deadline">2027-01-25 (월) 15:00</span><span class="period">접수 12-14 16:00 ~ 01-25 15:00</span></td>
           <td class="c-link"><a class="row-link" href="https://tuchalkorea.com/bids/R26BK01902564-000" target="_blank" rel="noopener" aria-label="2027 주요 씨름대회 총괄 기획 및 운영 용역 공고 상세 페이지 열기"><span>상세</span><svg class="glyph" aria-hidden="true"><use href="#glyph-arrow-right"></use></svg></a></td>
         </tr>
-        <tr class="bid-row" data-kind="bid" data-kind-text="본공고" hidden tabindex="0" data-id="1" data-region="기타" data-region-detail="인천 송도 컨벤시아 (2027.5.17~27)" data-status="upcoming" data-status-text="접수 예정" data-dday="D-36" data-source="g2b" data-source-text="나라장터" data-amount="2874545455" data-budget="3180287600" data-price-label="추정가격" data-name="2027년 49차 남극조약협의당사국회의 및 제29차 환경보호위원회 개최 용역 대행" data-agency="외교부" data-no="R26BK01900698-000" data-period="2027-01-22 10:00 ~ 2027-01-26 10:00" data-deadline="2027-01-26T10:00:00+09:00" data-deadline-text="2027-01-26 (화) 10:00" data-note="일반경쟁·협상에 의한 계약(기술 90:가격 10), 국제회의기획업(5720), 공동이행 허용. 2027.5.17~27 인천 송도 컨벤시아, 29개국 등 약 400명 규모 국제회의 기획·운영 대행. 참가등록 마감 2027-01-25 18:00, 개찰 2027-01-26 11:00. 오늘은 공고·자격등록 단계이며 전자입찰서 접수는 1/22 개시" data-url="https://tuchalkorea.com/bids/R26BK01900698-000" data-susp="normal" data-susp-label="🟢 정상" data-susp-signals="신규 사업 · 전자입찰 43일" data-susp-reason="신규·격년/순회 대형 사업: 한국은 1995년 제19차 이후 32년 만에 ATCM을 개최(2027년 인천 송도, 약 400명·29개국). 전자입찰·공고~마감 43일로 충분, 공동이행 허용. 자격은 국제회의기획업(5720) 등록 — 보유 여부 확인 후 지원. (과거 개찰 이력: 신규: 1995년 제19차 이후 32년 만에 국내 개최. 2026년 일본 히로시마 등 이전 ATCM은 해외에서 열려 국내 동일 사업 낙찰 이력 없음.)" data-search="2027년 49차 남극조약협의당사국회의 및 제29차 환경보호위원회 개최 용역 대행 외교부 공고기관: 조달청 서울지방조달청 R26BK01900698-000 기타 인천 송도 컨벤시아 (2027.5.17~27) 🟢 정상 신규 사업 · 전자입찰 43일 본공고 본공고 국제회의 컨퍼런스">
+        <tr class="bid-row" data-kind="bid" data-kind-text="본공고" tabindex="0" data-id="1" data-region="인천" data-region-detail="인천 송도 컨벤시아 (인천 연수구 · 2027.5.17~27)" data-status="upcoming" data-status-text="접수 예정" data-dday="D-36" data-source="g2b" data-source-text="나라장터" data-amount="2874545455" data-budget="3180287600" data-price-label="추정가격" data-name="2027년 49차 남극조약협의당사국회의 및 제29차 환경보호위원회 개최 용역 대행" data-agency="외교부" data-no="R26BK01900698-000" data-period="2027-01-22 10:00 ~ 2027-01-26 10:00" data-deadline="2027-01-26T10:00:00+09:00" data-deadline-text="2027-01-26 (화) 10:00" data-note="일반경쟁·협상에 의한 계약(기술 90:가격 10), 국제회의기획업(5720), 공동이행 허용. 2027.5.17~27 인천 송도 컨벤시아, 29개국 등 약 400명 규모 국제회의 기획·운영 대행. 참가등록 마감 2027-01-25 18:00, 개찰 2027-01-26 11:00. 오늘은 공고·자격등록 단계이며 전자입찰서 접수는 1/22 개시" data-url="https://tuchalkorea.com/bids/R26BK01900698-000" data-susp="normal" data-susp-label="🟢 정상" data-susp-signals="신규 사업 · 전자입찰 43일" data-susp-reason="신규·격년/순회 대형 사업: 한국은 1995년 제19차 이후 32년 만에 ATCM을 개최(2027년 인천 송도, 약 400명·29개국). 전자입찰·공고~마감 43일로 충분, 공동이행 허용. 자격은 국제회의기획업(5720) 등록 — 보유 여부 확인 후 지원. (과거 개찰 이력: 신규: 1995년 제19차 이후 32년 만에 국내 개최. 2026년 일본 히로시마 등 이전 ATCM은 해외에서 열려 국내 동일 사업 낙찰 이력 없음.)" data-search="2027년 49차 남극조약협의당사국회의 및 제29차 환경보호위원회 개최 용역 대행 외교부 공고기관: 조달청 서울지방조달청 R26BK01900698-000 인천 인천 송도 컨벤시아 (인천 연수구 · 2027.5.17~27) 🟢 정상 신규 사업 · 전자입찰 43일 본공고 본공고 국제회의 컨퍼런스">
           <td class="c-status"><span class="badge upcoming"><span class="state-dot"></span>접수 예정</span></td>
           <td class="c-dday"><span class="dday ">D-36</span></td>
           <td class="c-source"><span class="src"><span class="src-dot g2b"></span>나라장터</span></td>
-          <td class="c-name"><span class="name"><span class="kind-badge bid">본공고</span><span class="susp-badge normal">🟢 정상</span>2027년 49차 남극조약협의당사국회의 및 제29차 환경보호위원회 개최 용역 대행</span><span class="name-sub"><span class="region-tag other">기타</span><span class="name-no">R26BK01900698-000</span><span class="taglist">#국제회의 #컨퍼런스</span><span class="susp-signals normal">신규 사업 · 전자입찰 43일</span></span></td>
+          <td class="c-name"><span class="name"><span class="kind-badge bid">본공고</span><span class="susp-badge normal">🟢 정상</span>2027년 49차 남극조약협의당사국회의 및 제29차 환경보호위원회 개최 용역 대행</span><span class="name-sub"><span class="region-tag incheon">인천</span><span class="name-no">R26BK01900698-000</span><span class="taglist">#국제회의 #컨퍼런스</span><span class="susp-signals normal">신규 사업 · 전자입찰 43일</span></span></td>
           <td class="c-agency">외교부</td>
           <td class="c-amount num"><span class="amt-label">추정</span>2,874,545,455원<span class="amt-sub">부가세 제외</span></td>
           <td class="c-period"><span class="deadline">2027-01-26 (화) 10:00</span><span class="period">접수 01-22 10:00 ~ 01-26 10:00</span></td>
@@ -1540,7 +1565,8 @@ table.bids th.num { text-align: right; }
   </section>
 
   <footer class="foot">
-    <p>금액·일정은 2026-12-21 21:40 기준 스냅샷입니다. 판정 기준은 2026-12-20 실전용 5대 기준입니다. 투찰 전 나라장터·누리장터 원문 공고문을 확인하세요.</p>
+    <p>금액·일정은 2026-12-21 22:00 기준 스냅샷입니다. 판정 기준은 2026-12-20 실전용 5대 기준입니다. 투찰 전 나라장터·누리장터 원문 공고문을 확인하세요.</p>
+    <p>2026-12-21 22:00 갱신: 기본 지역 필터를 <strong>서울·경기·인천(수도권)</strong>으로 통합하고, 인천 송도에서 열리는 49차 남극조약협의당사국회의(R26BK01900698, 31.8억)를 지역 <strong>인천</strong>으로 재분류해 기본 화면에 포함했습니다. 국가유산 방문 캠페인 홍보관(R26BK01841238, 서울·인천공항·제주 3개 홍보관)은 서울로 두고 상세에 인천공항을 표기했습니다. 누락 본공고 2건 — <strong>제67주년 4.19혁명기념식 대행용역</strong>(R26BK01861448, 서울 국립4·19민주묘지, 🟢 정상)과 <strong>제4회 순직의무군경의 날 기념식 대행용역</strong>(R26BK01900378, 🟡 검토 필요) — 을 추가했습니다(총 75건 = 본공고 52 + 사전규격 23). 순직의무군경의 날은 공고문상 행사장이 미정(역사적 상징성 있는 장소 2곳을 제안서에 제안)이라 지역을 <strong>기타</strong>로 두어 <strong>전체</strong> 보기에서 표시됩니다.</p>
     <p><strong>구분 뱃지</strong> — <span class="kind-badge bid">본공고</span>는 나라장터·누리장터 입찰공고, <span class="kind-badge prespec">예고</span>는 아직 입찰공고 전인 나라장터 <strong>사전규격(사전공개)</strong>입니다. 사전규격의 마감일시는 <strong>의견등록 마감</strong>이며, 본공고가 게시되면 입찰 마감·자격·금액이 달라질 수 있습니다.</p>
     <p>2026-12-21 21:40 갱신: 사전규격에서 전환된 본공고 2건(도심속목장나들이·한돈 오프라인 홍보 및 판매촉진 프로모션)을 추가하고, 유효 2억+ 행사 사전규격 23건(서울·경기 11·전국 12)을 통합 수록했습니다(총 73건 = 본공고 50 + 사전규격 23). 하단 '전국 대형 참고' 카드의 제주 신화역사공원 R26BD00317284는 메인 목록(지역 전체)으로 옮겼습니다. 사전규격 전환분 중 광고·캠페인(초록우산), 교육 프로그램(우유교실), 스포츠마케팅 3건은 행사 기획·운영 대상이 아니어서 제외했습니다.</p>
     <p>2026-12-21 15:00 정리: 입찰마감이 지난 WATER KOREA 전시장 조성 및 운영(12-21 10:00 마감) 1건을 삭제했습니다.</p>
@@ -1579,7 +1605,7 @@ table.bids th.num { text-align: right; }
       </section>
       <dl class="facts">
       <dt>공고번호</dt><dd><span class="no-line"><span class="no-text"><span class="no-base">R26BK01900698</span><span class="no-ord">-000</span></span><button type="button" class="copy-btn" data-copy="R26BK01900698" aria-label="공고번호 R26BK01900698 복사" title="공고번호 R26BK01900698 복사"><svg class="glyph" aria-hidden="true"><use href="#glyph-copy"></use></svg><span class="copy-label">복사</span></button></span><span class="sub">공고 2026-12-14 13:44</span></dd>
-      <dt>지역</dt><dd><span class="region-tag other">기타</span> <span class="region-detail">인천 송도 컨벤시아 (2027.5.17~27)</span></dd>
+      <dt>지역</dt><dd><span class="region-tag incheon">인천</span> <span class="region-detail">인천 송도 컨벤시아 (인천 연수구 · 2027.5.17~27)</span></dd>
       <dt>출처·발주기관</dt><dd>나라장터 · 외교부<span class="sub">공고기관: 조달청 서울지방조달청</span></dd>
       <dt>추정가격</dt><dd><span class="big">2,874,545,455원</span><span class="sub">부가세 제외</span></dd>
       <dt>배정예산</dt><dd>3,180,287,600원<span class="sub">사업금액 3,162,000,000원</span></dd>
@@ -2810,7 +2836,7 @@ table.bids th.num { text-align: right; }
       </section>
       <dl class="facts">
       <dt>공고번호</dt><dd><span class="no-line"><span class="no-text"><span class="no-base">R26BK01841238</span><span class="no-ord">-000</span></span><button type="button" class="copy-btn" data-copy="R26BK01841238" aria-label="공고번호 R26BK01841238 복사" title="공고번호 R26BK01841238 복사"><svg class="glyph" aria-hidden="true"><use href="#glyph-copy"></use></svg><span class="copy-label">복사</span></button></span><span class="sub">공고 2026-11-19 11:09</span></dd>
-      <dt>지역</dt><dd><span class="region-tag seoul">서울</span> <span class="region-detail">서울 홍보관: 국립고궁박물관(서울 종로구) · 인천공항·제주 포함 3개 홍보관 (수요기관 국가유산진흥원 서울 강남)</span></dd>
+      <dt>지역</dt><dd><span class="region-tag seoul">서울</span> <span class="region-detail">서울(국립고궁박물관)·인천공항·제주 3개 홍보관 (수요기관 국가유산진흥원 서울 강남 · 서울·인천 복수 지역)</span></dd>
       <dt>출처·발주기관</dt><dd>나라장터 · 국가유산진흥원<span class="sub">국가유산진흥원 공고 제2026-230호</span></dd>
       <dt>추정가격</dt><dd><span class="big">1,045,454,545원</span><span class="sub">부가세 제외</span></dd>
       <dt>배정예산</dt><dd>1,150,000,000원<span class="sub">사업예산 1,150,000,000원 (VAT 포함)</span></dd>
@@ -4039,6 +4065,78 @@ table.bids th.num { text-align: right; }
     <a class="btn secondary" href="https://www.modoobid.co.kr/spec/R26BD00316934" target="_blank" rel="noopener">모두입찰 사전규격 <svg class="glyph" aria-hidden="true"><use href="#glyph-link"></use></svg></a>
       </div>
     </article>
+    <article class="detail" data-id="74" data-kind="bid" hidden>
+      <div class="detail-top">
+        <span class="kind-badge bid">본공고</span>
+        <span class="badge open"><span class="state-dot"></span>지금 접수 중</span>
+        <span class="dday urgent">D-2</span>
+        <span class="src"><span class="src-dot g2b"></span>나라장터</span>
+      </div>
+      <h2 class="detail-title" id="detailTitle-74">제67주년 4.19혁명기념식 대행용역</h2>
+      
+      <section class="susp-box normal" aria-label="실전 판정 (5대 기준)">
+        <h3 class="susp-title"><span class="susp-badge normal">🟢 정상</span><span>실전 판정 (5대 기준)</span></h3>
+        <div class="susp-chips"><span class="susp-chip">전자입찰 21일</span><span class="susp-chip">전년 5개사 경쟁</span></div>
+        <dl class="susp-facts">
+          <dt>판정 근거</dt><dd>전자입찰·공고~마감 21일(12-02→12-23), 행사(2027-04-19 11:00 서울 강북구 국립4·19민주묘지, 약 2,000명)까지 117일 여유. 제한경쟁·협상에 의한 계약(기술 80:가격 20, 기술 85% 이상 협상적격), 공동이행(5개사 이내·각 10% 이상) 허용. 자격은 행사대행업(9901)+직접생산확인증명서(기타행사기획및대행서비스)+중소기업·소상공인 확인서로 표준 수준이고 실적·지역 제한 없음. 안전보건관리계획서 제출(미제출 시 무효).</dd>
+          <dt>과거 개찰 이력</dt><dd>제65주년(2024년, 20241232306) 주식회사 세원 낙찰(178,000,000원, 2순위 주식회사 윈스토리코리아) → 제66주년(2025년, R25BK01186414, 5개사 참여) 주식회사 메가온 우선협상대상자(167,616,000원) — 해마다 다른 업체가 낙찰받아 연속 수주 아님.</dd>
+        </dl>
+        <p class="susp-caveat">내정 여부를 확정한 것이 아니라, 공고문·개찰결과에서 확인된 객관적 기준(5대 실전 기준)으로 분류한 것입니다.</p>
+      </section>
+      <dl class="facts">
+      <dt>공고번호</dt><dd><span class="no-line"><span class="no-text"><span class="no-base">R26BK01861448</span><span class="no-ord">-000</span></span><button type="button" class="copy-btn" data-copy="R26BK01861448" aria-label="공고번호 R26BK01861448 복사" title="공고번호 R26BK01861448 복사"><svg class="glyph" aria-hidden="true"><use href="#glyph-copy"></use></svg><span class="copy-label">복사</span></button></span><span class="sub">공고 2026-12-02 09:10</span></dd>
+      <dt>지역</dt><dd><span class="region-tag seoul">서울</span> <span class="region-detail">국립4·19민주묘지 (서울 강북구 4·19로 8길 17) — 2027-04-19(월) 11:00, 약 2,000명</span></dd>
+      <dt>출처·발주기관</dt><dd>나라장터 · 국가보훈부(조달청)<span class="sub">공고기관: 조달청 대전지방조달청 · 수요기관: 국가보훈부 기념사업과</span></dd>
+      <dt>추정가격</dt><dd><span class="big">181,818,182원</span><span class="sub">부가세 제외</span></dd>
+      <dt>배정예산</dt><dd>201,830,000원<span class="sub">배정예산 201,830,000원 · 공고서 사업금액 200,000,000원(VAT 포함)</span></dd>
+      <dt>접수기간</dt><dd>전자입찰·온라인 제안서 — 2026-12-21 10:00 ~ 2026-12-23 10:00 (참가등록·공동수급협정 마감 12-22 18:00)</dd>
+      <dt>마감일시</dt><dd>2026-12-23 (수) 10:00</dd>
+      <dt>입찰방식·비고</dt><dd>전자입찰·제한경쟁·협상에 의한 계약(기술 80:가격 20), 공동이행(5개사 이내·각 10% 이상) 허용. 자격: 기타자유업(행사대행업 9901) 등록 + 직접생산확인증명서[기타행사기획및대행서비스 8014199001] + 중소기업·소상공인 확인서. 실적·지역 제한 없음. 행사: 2027-04-19(월) 11:00~11:50 국립4·19민주묘지(서울 강북구 4·19로 8길 17), 약 2,000명. 계약기간 ~2027-05-18. 평가: 기술 80(정량 경영상태 5 + 정성 75) + 가격 20, 기술 85%(68점) 이상 협상적격. 제안서·가격입찰서 온라인 제출, 개찰은 제안서 평가 완료 후. 안전보건관리계획서 제출 필수.</dd>
+      <dt>분야 태그</dt><dd><span class="detail-tags">#기념식 #행사대행 #정부기념식</span></dd>
+      </dl>
+      <div class="detail-actions">
+    <a class="btn primary" href="https://tuchalkorea.com/bids/R26BK01861448-000" target="_blank" rel="noopener">공고 상세 보기 <svg class="glyph" aria-hidden="true"><use href="#glyph-arrow-right"></use></svg></a>
+    <a class="btn secondary origin-link" href="https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861448" target="_blank" rel="noopener">나라장터 원문 <svg class="glyph" aria-hidden="true"><use href="#glyph-link"></use></svg></a>
+    <a class="btn secondary" href="https://jodaln.com/bid/R26BK01861448/000" target="_blank" rel="noopener">조달엔 상세 <svg class="glyph" aria-hidden="true"><use href="#glyph-link"></use></svg></a>
+    <a class="btn secondary" href="https://work.00data.kr/projects/R26BK01861448" target="_blank" rel="noopener">공공일감 과업·배점 <svg class="glyph" aria-hidden="true"><use href="#glyph-link"></use></svg></a>
+      </div>
+    </article>
+    <article class="detail" data-id="75" data-kind="bid" hidden>
+      <div class="detail-top">
+        <span class="kind-badge bid">본공고</span>
+        <span class="badge upcoming"><span class="state-dot"></span>접수 예정</span>
+        <span class="dday ">D-16</span>
+        <span class="src"><span class="src-dot g2b"></span>나라장터</span>
+      </div>
+      <h2 class="detail-title" id="detailTitle-75">제4회 순직의무군경의 날 기념식 대행용역</h2>
+      
+      <section class="susp-box warn" aria-label="실전 판정 (5대 기준)">
+        <h3 class="susp-title"><span class="susp-badge warn">🟡 검토 필요</span><span>실전 판정 (5대 기준)</span></h3>
+        <div class="susp-chips"><span class="susp-chip">전년 4개사 경쟁</span><span class="susp-chip">2년 연속 동일 업체</span><span class="susp-chip">행사장 미정(장소 2곳 제안)</span></div>
+        <dl class="susp-facts">
+          <dt>판정 근거</dt><dd>전자입찰·공고~마감 23일(12-14→2027-01-06), 행사(2027-04-23 10:00, 약 2,000명)까지 3개월 이상 여유. 제한경쟁·협상에 의한 계약(기술 80:가격 20), 공동이행(5개사 이내·각 10% 이상) 허용. 자격은 행사대행업(9901)+직접생산확인증명서(기타행사기획및대행서비스)+중소기업·소상공인 확인서로 표준 조건, 실적·지역 제한 없음. 다만 2년 연속 동일 업체(제2·3회 모두 주식회사 메가온)로 전년도 3개사 이상 경쟁한 연례 사업에 해당해 검토 단계. 행사장은 미정이며 공고문이 &#x27;관례적 장소 탈피&#x27; 새 장소 2곳 제안을 요구(제3회 2026년은 국립서울현충원, 제1·2회는 국립대전현충원).</dd>
+          <dt>과거 개찰 이력</dt><dd>제1회(2024년, 2024010183800) 계약금액 154,720,000원·낙찰 업체 미확인 → 제2회(2025년, 20241230444) 주식회사 메가온(174,900,000원) → 제3회(2026년, R25BK01193110, 4개사 참여) 주식회사 메가온 우선협상대상자(161,670,000원) — 2년 연속 동일 업체, 전년도 참여사 4개사.</dd>
+        </dl>
+        <p class="susp-caveat">내정 여부를 확정한 것이 아니라, 공고문·개찰결과에서 확인된 객관적 기준(5대 실전 기준)으로 분류한 것입니다.</p>
+      </section>
+      <dl class="facts">
+      <dt>공고번호</dt><dd><span class="no-line"><span class="no-text"><span class="no-base">R26BK01900378</span><span class="no-ord">-000</span></span><button type="button" class="copy-btn" data-copy="R26BK01900378" aria-label="공고번호 R26BK01900378 복사" title="공고번호 R26BK01900378 복사"><svg class="glyph" aria-hidden="true"><use href="#glyph-copy"></use></svg><span class="copy-label">복사</span></button></span><span class="sub">공고 2026-12-14 17:28</span></dd>
+      <dt>지역</dt><dd><span class="region-tag other">기타</span> <span class="region-detail">행사장 미정 — 제안서에 역사적 상징성이 있는 장소 2곳 제안(&#x27;관례적 장소 탈피&#x27;) · 제3회(2026) 국립서울현충원, 제1·2회 국립대전현충원 · 수요기관 국가보훈부(세종)</span></dd>
+      <dt>출처·발주기관</dt><dd>나라장터 · 국가보훈부(조달청)<span class="sub">공고기관: 조달청 대전지방조달청 · 수요기관: 국가보훈부 기념사업과</span></dd>
+      <dt>추정가격</dt><dd><span class="big">181,818,182원</span><span class="sub">부가세 제외</span></dd>
+      <dt>배정예산</dt><dd>201,830,000원<span class="sub">배정예산 201,830,000원 · 공고서 사업금액 200,000,000원(VAT 포함)</span></dd>
+      <dt>접수기간</dt><dd>전자입찰·온라인 제안서 — 2027-01-04 10:00 ~ 2027-01-06 10:00 (참가등록·공동수급협정 마감 01-05 18:00)</dd>
+      <dt>마감일시</dt><dd>2027-01-06 (수) 10:00</dd>
+      <dt>입찰방식·비고</dt><dd>전자입찰·제한경쟁·협상에 의한 계약(기술 80:가격 20), 공동이행(5개사 이내·각 10% 이상) 허용. 자격: 기타자유업(행사대행업 9901) 등록 + 직접생산확인증명서[기타행사기획및대행서비스 8014199001] + 중소기업·소상공인 확인서. 실적·지역 제한 없음. 행사: 2027-04-23(금) 10:00~10:50, 약 2,000명 — 장소 미정(제안서에 역사적 상징성이 있는 장소 2곳 제안, &#x27;관례적 장소 탈피&#x27;). 계약기간 ~2027-05-22. 평가: 기술 80(정량 경영상태 5 + 정성 75) + 가격 20. 제안서·가격입찰서 온라인 제출, 개찰은 제안서 평가 완료 후. 안전보건관리계획서 제출 필수.</dd>
+      <dt>분야 태그</dt><dd><span class="detail-tags">#기념식 #행사대행 #정부기념식</span></dd>
+      </dl>
+      <div class="detail-actions">
+    <a class="btn primary" href="https://tuchalkorea.com/bids/R26BK01900378-000" target="_blank" rel="noopener">공고 상세 보기 <svg class="glyph" aria-hidden="true"><use href="#glyph-arrow-right"></use></svg></a>
+    <a class="btn secondary origin-link" href="https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01900378" target="_blank" rel="noopener">나라장터 원문 <svg class="glyph" aria-hidden="true"><use href="#glyph-link"></use></svg></a>
+    <a class="btn secondary" href="https://jodaln.com/bid/R26BK01900378/000" target="_blank" rel="noopener">조달엔 상세 <svg class="glyph" aria-hidden="true"><use href="#glyph-link"></use></svg></a>
+    <a class="btn secondary" href="https://work.00data.kr/projects/R26BK01900378" target="_blank" rel="noopener">공공일감 과업·배점 <svg class="glyph" aria-hidden="true"><use href="#glyph-link"></use></svg></a>
+      </div>
+    </article>
       <p class="copy-note"><svg class="glyph" aria-hidden="true"><use href="#glyph-info"></use></svg><span><strong>복사</strong> 버튼은 공고번호에서 차수(-000)를 뺀 본번호(예: R26BK01897008)를 나라장터 검색에 바로 붙여 쓰도록 복사합니다. 복사가 안 되면 공고번호를 길게 눌러 직접 복사하세요. <strong>원문</strong> 버튼은 나라장터/누리장터 공고 원문 페이지로 이동합니다.</span></p>
       <span class="sr-only" id="copyStatus" role="status" aria-live="polite"></span>
     </div>
@@ -4084,7 +4182,7 @@ table.bids th.num { text-align: right; }
   function regionMatches(row, region) {
     if (region === 'all') return true;
     var r = row.getAttribute('data-region');
-    return r === '서울' || r === '경기';
+    return r === '서울' || r === '경기' || r === '인천';
   }
 
   function updateScopeSummary() {
@@ -4141,7 +4239,7 @@ table.bids th.num { text-align: right; }
 
     var isSg = state.region === 'sg';
     while (summaryRegion.firstChild) summaryRegion.removeChild(summaryRegion.firstChild);
-    summaryRegion.appendChild(document.createTextNode(isSg ? '서울·경기 ' : '전체 '));
+    summaryRegion.appendChild(document.createTextNode(isSg ? '서울·경기·인천 ' : '전체 '));
     var strong = document.createElement('strong');
     strong.textContent = scope.length + '건';
     summaryRegion.appendChild(strong);
@@ -4157,7 +4255,7 @@ table.bids th.num { text-align: right; }
     if (summaryHigh) summaryHigh.textContent = suspHigh + '건';
     if (summaryWarn) summaryWarn.textContent = suspWarn + '건';
     if (summaryNormal) summaryNormal.textContent = suspNormal + '건';
-    if (resultScope) resultScope.textContent = isSg ? '· 서울·경기 기준' : '· 전체 기준';
+    if (resultScope) resultScope.textContent = isSg ? '· 서울·경기·인천 기준' : '· 전체 기준';
   }
 
   function applyFilters() {
@@ -4390,8 +4488,8 @@ table.bids th.num { text-align: right; }
      이 블록은 브라우저 밖 검증 스크립트에서도 그대로 실행된다. */
   var XLSX_MIME = 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet';
   var XLSX_SHEET_NAME = '행사 입찰 보드';
-  var XLSX_TITLE = '행사 입찰 보드 · 서울·경기 2억+ 주요 공고';
-  var XLSX_AS_OF = '2026-12-21 21:40';
+  var XLSX_TITLE = '행사 입찰 보드 · 서울·경기·인천 2억+ 주요 공고';
+  var XLSX_AS_OF = '2026-12-21 22:00';
   var XLSX_COLUMNS = [
     { key: 'id', header: 'No.', numeric: 'int', maxWidth: 6, align: 'center' },
     { key: 'kindText', header: '구분', maxWidth: 16, align: 'center', special: 'kind' },
@@ -4951,7 +5049,7 @@ table.bids th.num { text-align: right; }
     var sortLabels = { deadline: '마감 임박순', amount: '금액 큰순' };
     var parts = [
       '구분 ' + (kindLabels[state.kind] || state.kind),
-      '지역 ' + (state.region === 'sg' ? '서울·경기' : '전체'),
+      '지역 ' + (state.region === 'sg' ? '서울·경기·인천' : '전체'),
       '실전 판정 ' + (suspLabels[state.susp] || state.susp),
       '상태 ' + (statusLabels[state.status] || state.status),
       '출처 ' + (sourceLabels[state.source] || state.source),
@@ -5011,7 +5109,7 @@ table.bids th.num { text-align: right; }
     var objectUrl = URL.createObjectURL(blob);
     var link = document.createElement('a');
     link.href = objectUrl;
-    link.download = '행사_입찰_보드_2026-12-21_' + (state.region === 'sg' ? '서울경기' : '전체') + '.xlsx';
+    link.download = '행사_입찰_보드_2026-12-21_' + (state.region === 'sg' ? '서울경기인천' : '전체') + '.xlsx';
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
