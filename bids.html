@@ -396,7 +396,9 @@ table.bids th.num { text-align: right; }
 .susp-badge.warn { color: var(--amber); background: var(--amber-bg); border-color: rgba(180, 120, 0, .38); }
 .susp-badge.normal { color: var(--green-ink); background: var(--green-bg); border-color: rgba(21, 127, 59, .30); }
 .name-sub .susp-badge { margin-right: 0; }
-.susp-signals { font-size: 12px; font-weight: 600; white-space: nowrap; }
+.name-sub > * { min-width: 0; max-width: 100%; }
+/* 판정 신호 문장은 길어지면 카드·표 칸 안에서 줄바꿈되게 한다(nowrap 두면 360~412px 폰에서 페이지가 통째로 넓어져 상세 모달 오른쪽이 잘림) */
+.susp-signals { font-size: 12px; font-weight: 600; white-space: normal; overflow-wrap: anywhere; }
 .susp-signals.high { color: var(--red); }
 .susp-signals.warn { color: var(--amber); }
 .susp-signals.normal { color: var(--green-ink); }
@@ -406,6 +408,7 @@ table.bids th.num { text-align: right; }
   margin: 12px 0 14px; padding: 12px 14px;
   border: 1px solid transparent; border-radius: 14px;
   background: var(--fill);
+  min-width: 0; max-width: 100%;
 }
 .susp-box.high { border-color: rgba(192, 50, 42, .38); background: var(--red-bg); }
 .susp-box.warn { border-color: rgba(180, 120, 0, .38); background: var(--amber-bg); }
@@ -422,10 +425,10 @@ table.bids th.num { text-align: right; }
 .susp-box.warn .susp-chip { color: var(--amber); border-color: rgba(180, 120, 0, .32); }
 .susp-box.normal .susp-chip { color: var(--green-ink); border-color: rgba(21, 127, 59, .32); }
 .susp-chip.none { color: var(--quiet); border-color: transparent; font-weight: 600; }
-.susp-facts { display: grid; grid-template-columns: 1fr; gap: 3px; margin: 0; }
+.susp-facts { display: grid; grid-template-columns: minmax(0, 1fr); gap: 3px; margin: 0; }
 @media (min-width: 560px) { .susp-facts { grid-template-columns: 96px minmax(0, 1fr); gap: 5px 12px; } }
 .susp-facts dt { margin: 0; color: var(--quiet); font-size: 12.5px; font-weight: 700; line-height: 1.45; }
-.susp-facts dd { margin: 0 0 6px; font-size: 13px; line-height: 1.5; }
+.susp-facts dd { margin: 0 0 6px; font-size: 13px; line-height: 1.5; min-width: 0; overflow-wrap: anywhere; }
 @media (min-width: 560px) { .susp-facts dd { margin: 0; } }
 .susp-caveat { margin: 8px 0 0; color: var(--quiet); font-size: 11.5px; line-height: 1.45; }
 .region-tag {
@@ -596,6 +599,7 @@ table.bids th.num { text-align: right; }
 .icon-btn:active { transform: scale(.94); }
 .sheet-body {
   overflow-y: auto;
+  overflow-x: hidden;
   overscroll-behavior: contain;
   padding: 4px 20px calc(24px + env(safe-area-inset-bottom));
   min-width: 0;
@@ -620,7 +624,10 @@ table.bids th.num { text-align: right; }
   font-size: 13px;
   font-weight: 600;
   line-height: 1.4;
+  min-width: 0;
 }
+/* 아이콘 옆 문장은 한 덩어리로 줄바꿈되도록 span으로 감싼다(텍스트 노드와 <strong>이 flex 자식이 되면 세로 칸처럼 나뉨) */
+.detail-memo > span { flex: 1 1 auto; min-width: 0; overflow-wrap: anywhere; }
 .detail-memo .glyph { width: 16px; height: 16px; margin-top: 1px; }
 .detail-memo.warn { color: var(--amber); }
 .detail-memo.info { color: var(--quiet); }
@@ -633,7 +640,7 @@ table.bids th.num { text-align: right; }
 }
 @media (min-width: 720px) { .facts { grid-template-columns: 104px minmax(0, 1fr); gap: 11px 16px; } }
 .facts dt { margin: 0; padding-top: 1px; color: var(--quiet); font-size: 13px; line-height: 1.45; }
-.facts dd { margin: 0; min-width: 0; font-size: 14px; line-height: 1.5; }
+.facts dd { margin: 0; min-width: 0; font-size: 14px; line-height: 1.5; overflow-wrap: anywhere; }
 .facts .big { font-weight: 700; }
 .facts .sub { display: block; margin-top: 1px; color: var(--quiet); font-size: 13px; font-weight: 400; }
 .detail-tags { color: var(--quiet); font-size: 13px; }
@@ -2946,7 +2953,7 @@ table.bids th.num { text-align: right; }
         <span class="src"><span class="src-dot g2b"></span>나라장터</span>
       </div>
       <h2 class="detail-title" id="detailTitle-44">2027년 IBK음악회 공연 기획 대행사 공모</h2>
-      <p class="detail-memo info"><svg class="glyph" aria-hidden="true"><use href="#glyph-info"></use></svg>사전규격(예고) 단계입니다 — 아직 입찰공고(본공고) 전이며, 아래 마감일시는 <strong>의견등록 마감</strong>입니다. 본공고가 게시되면 입찰 마감·자격·금액이 달라질 수 있습니다.</p>
+      <p class="detail-memo info"><svg class="glyph" aria-hidden="true"><use href="#glyph-info"></use></svg><span>사전규격(예고) 단계입니다 — 아직 입찰공고(본공고) 전이며, 아래 마감일시는 <strong>의견등록 마감</strong>입니다. 본공고가 게시되면 입찰 마감·자격·금액이 달라질 수 있습니다.</span></p>
       <section class="susp-box warn" aria-label="실전 판정 (5대 기준)">
         <h3 class="susp-title"><span class="susp-badge warn">🟡 검토 필요</span><span>실전 판정 (5대 기준)</span></h3>
         <div class="susp-chips"><span class="susp-chip">사전규격(본공고 전)</span><span class="susp-chip">의견마감 D-2</span></div>
@@ -2979,7 +2986,7 @@ table.bids th.num { text-align: right; }
         <span class="src"><span class="src-dot g2b"></span>나라장터</span>
       </div>
       <h2 class="detail-title" id="detailTitle-45">(긴급)제2서울다문화교육지원센터 디지털 전시·체험 교육공간 구축</h2>
-      <p class="detail-memo info"><svg class="glyph" aria-hidden="true"><use href="#glyph-info"></use></svg>사전규격(예고) 단계입니다 — 아직 입찰공고(본공고) 전이며, 아래 마감일시는 <strong>의견등록 마감</strong>입니다. 본공고가 게시되면 입찰 마감·자격·금액이 달라질 수 있습니다.</p>
+      <p class="detail-memo info"><svg class="glyph" aria-hidden="true"><use href="#glyph-info"></use></svg><span>사전규격(예고) 단계입니다 — 아직 입찰공고(본공고) 전이며, 아래 마감일시는 <strong>의견등록 마감</strong>입니다. 본공고가 게시되면 입찰 마감·자격·금액이 달라질 수 있습니다.</span></p>
       <section class="susp-box warn" aria-label="실전 판정 (5대 기준)">
         <h3 class="susp-title"><span class="susp-badge warn">🟡 검토 필요</span><span>실전 판정 (5대 기준)</span></h3>
         <div class="susp-chips"><span class="susp-chip">사전규격(본공고 전)</span><span class="susp-chip">의견마감 D-3</span></div>
@@ -3012,7 +3019,7 @@ table.bids th.num { text-align: right; }
         <span class="src"><span class="src-dot g2b"></span>나라장터</span>
       </div>
       <h2 class="detail-title" id="detailTitle-46">2027년 서울연극창작센터 공연장 무대기술 운영 대행 용역</h2>
-      <p class="detail-memo info"><svg class="glyph" aria-hidden="true"><use href="#glyph-info"></use></svg>사전규격(예고) 단계입니다 — 아직 입찰공고(본공고) 전이며, 아래 마감일시는 <strong>의견등록 마감</strong>입니다. 본공고가 게시되면 입찰 마감·자격·금액이 달라질 수 있습니다.</p>
+      <p class="detail-memo info"><svg class="glyph" aria-hidden="true"><use href="#glyph-info"></use></svg><span>사전규격(예고) 단계입니다 — 아직 입찰공고(본공고) 전이며, 아래 마감일시는 <strong>의견등록 마감</strong>입니다. 본공고가 게시되면 입찰 마감·자격·금액이 달라질 수 있습니다.</span></p>
       <section class="susp-box warn" aria-label="실전 판정 (5대 기준)">
         <h3 class="susp-title"><span class="susp-badge warn">🟡 검토 필요</span><span>실전 판정 (5대 기준)</span></h3>
         <div class="susp-chips"><span class="susp-chip">사전규격(본공고 전)</span><span class="susp-chip">의견마감 D-2</span></div>
@@ -3045,7 +3052,7 @@ table.bids th.num { text-align: right; }
         <span class="src"><span class="src-dot g2b"></span>나라장터</span>
       </div>
       <h2 class="detail-title" id="detailTitle-47">2027년 성남시민프로축구단 홈경기 마케팅 운영 대행업체 입찰공고</h2>
-      <p class="detail-memo info"><svg class="glyph" aria-hidden="true"><use href="#glyph-info"></use></svg>사전규격(예고) 단계입니다 — 아직 입찰공고(본공고) 전이며, 아래 마감일시는 <strong>의견등록 마감</strong>입니다. 본공고가 게시되면 입찰 마감·자격·금액이 달라질 수 있습니다.</p>
+      <p class="detail-memo info"><svg class="glyph" aria-hidden="true"><use href="#glyph-info"></use></svg><span>사전규격(예고) 단계입니다 — 아직 입찰공고(본공고) 전이며, 아래 마감일시는 <strong>의견등록 마감</strong>입니다. 본공고가 게시되면 입찰 마감·자격·금액이 달라질 수 있습니다.</span></p>
       <section class="susp-box warn" aria-label="실전 판정 (5대 기준)">
         <h3 class="susp-title"><span class="susp-badge warn">🟡 검토 필요</span><span>실전 판정 (5대 기준)</span></h3>
         <div class="susp-chips"><span class="susp-chip">사전규격(본공고 전)</span><span class="susp-chip">의견마감 D-1</span></div>
@@ -3078,7 +3085,7 @@ table.bids th.num { text-align: right; }
         <span class="src"><span class="src-dot g2b"></span>나라장터</span>
       </div>
       <h2 class="detail-title" id="detailTitle-48">2027년 한돈 오프라인 행사 및 판매촉진 프로모션 대행 협력사 선정 입찰</h2>
-      <p class="detail-memo info"><svg class="glyph" aria-hidden="true"><use href="#glyph-info"></use></svg>사전규격(예고) 단계입니다 — 아직 입찰공고(본공고) 전이며, 아래 마감일시는 <strong>의견등록 마감</strong>입니다. 본공고가 게시되면 입찰 마감·자격·금액이 달라질 수 있습니다.</p>
+      <p class="detail-memo info"><svg class="glyph" aria-hidden="true"><use href="#glyph-info"></use></svg><span>사전규격(예고) 단계입니다 — 아직 입찰공고(본공고) 전이며, 아래 마감일시는 <strong>의견등록 마감</strong>입니다. 본공고가 게시되면 입찰 마감·자격·금액이 달라질 수 있습니다.</span></p>
       <section class="susp-box warn" aria-label="실전 판정 (5대 기준)">
         <h3 class="susp-title"><span class="susp-badge warn">🟡 검토 필요</span><span>실전 판정 (5대 기준)</span></h3>
         <div class="susp-chips"><span class="susp-chip">사전규격(본공고 전)</span><span class="susp-chip">의견마감 D-5</span></div>
@@ -3111,7 +3118,7 @@ table.bids th.num { text-align: right; }
         <span class="src"><span class="src-dot g2b"></span>나라장터</span>
       </div>
       <h2 class="detail-title" id="detailTitle-49">신화역사공원 J지구(테마파크-J) 미디어 콘텐츠 및 전시물 제작, 설치 용역</h2>
-      <p class="detail-memo info"><svg class="glyph" aria-hidden="true"><use href="#glyph-info"></use></svg>사전규격(예고) 단계입니다 — 아직 입찰공고(본공고) 전이며, 아래 마감일시는 <strong>의견등록 마감</strong>입니다. 본공고가 게시되면 입찰 마감·자격·금액이 달라질 수 있습니다.</p>
+      <p class="detail-memo info"><svg class="glyph" aria-hidden="true"><use href="#glyph-info"></use></svg><span>사전규격(예고) 단계입니다 — 아직 입찰공고(본공고) 전이며, 아래 마감일시는 <strong>의견등록 마감</strong>입니다. 본공고가 게시되면 입찰 마감·자격·금액이 달라질 수 있습니다.</span></p>
       <section class="susp-box warn" aria-label="실전 판정 (5대 기준)">
         <h3 class="susp-title"><span class="susp-badge warn">🟡 검토 필요</span><span>실전 판정 (5대 기준)</span></h3>
         <div class="susp-chips"><span class="susp-chip">사전규격(본공고 전)</span><span class="susp-chip">의견마감 D-1</span></div>
@@ -3144,7 +3151,7 @@ table.bids th.num { text-align: right; }
         <span class="src"><span class="src-dot g2b"></span>나라장터</span>
       </div>
       <h2 class="detail-title" id="detailTitle-50">2027년 런던 국제식품박람회(IFE) 한국관 장치 용역</h2>
-      <p class="detail-memo info"><svg class="glyph" aria-hidden="true"><use href="#glyph-info"></use></svg>사전규격(예고) 단계입니다 — 아직 입찰공고(본공고) 전이며, 아래 마감일시는 <strong>의견등록 마감</strong>입니다. 본공고가 게시되면 입찰 마감·자격·금액이 달라질 수 있습니다.</p>
+      <p class="detail-memo info"><svg class="glyph" aria-hidden="true"><use href="#glyph-info"></use></svg><span>사전규격(예고) 단계입니다 — 아직 입찰공고(본공고) 전이며, 아래 마감일시는 <strong>의견등록 마감</strong>입니다. 본공고가 게시되면 입찰 마감·자격·금액이 달라질 수 있습니다.</span></p>
       <section class="susp-box warn" aria-label="실전 판정 (5대 기준)">
         <h3 class="susp-title"><span class="susp-badge warn">🟡 검토 필요</span><span>실전 판정 (5대 기준)</span></h3>
         <div class="susp-chips"><span class="susp-chip">사전규격(본공고 전)</span><span class="susp-chip">의견마감 D-1</span></div>
@@ -3177,7 +3184,7 @@ table.bids th.num { text-align: right; }
         <span class="src"><span class="src-dot g2b"></span>나라장터</span>
       </div>
       <h2 class="detail-title" id="detailTitle-51">2027년 국제회의 등 국제협력활동 용역 사업 계약 요청</h2>
-      <p class="detail-memo info"><svg class="glyph" aria-hidden="true"><use href="#glyph-info"></use></svg>사전규격(예고) 단계입니다 — 아직 입찰공고(본공고) 전이며, 아래 마감일시는 <strong>의견등록 마감</strong>입니다. 본공고가 게시되면 입찰 마감·자격·금액이 달라질 수 있습니다.</p>
+      <p class="detail-memo info"><svg class="glyph" aria-hidden="true"><use href="#glyph-info"></use></svg><span>사전규격(예고) 단계입니다 — 아직 입찰공고(본공고) 전이며, 아래 마감일시는 <strong>의견등록 마감</strong>입니다. 본공고가 게시되면 입찰 마감·자격·금액이 달라질 수 있습니다.</span></p>
       <section class="susp-box warn" aria-label="실전 판정 (5대 기준)">
         <h3 class="susp-title"><span class="susp-badge warn">🟡 검토 필요</span><span>실전 판정 (5대 기준)</span></h3>
         <div class="susp-chips"><span class="susp-chip">사전규격(본공고 전)</span><span class="susp-chip">의견마감 D-2</span></div>
@@ -3210,7 +3217,7 @@ table.bids th.num { text-align: right; }
         <span class="src"><span class="src-dot g2b"></span>나라장터</span>
       </div>
       <h2 class="detail-title" id="detailTitle-52">교동 글로벌 페스타 행사 운영 용역</h2>
-      <p class="detail-memo info"><svg class="glyph" aria-hidden="true"><use href="#glyph-info"></use></svg>사전규격(예고) 단계입니다 — 아직 입찰공고(본공고) 전이며, 아래 마감일시는 <strong>의견등록 마감</strong>입니다. 본공고가 게시되면 입찰 마감·자격·금액이 달라질 수 있습니다.</p>
+      <p class="detail-memo info"><svg class="glyph" aria-hidden="true"><use href="#glyph-info"></use></svg><span>사전규격(예고) 단계입니다 — 아직 입찰공고(본공고) 전이며, 아래 마감일시는 <strong>의견등록 마감</strong>입니다. 본공고가 게시되면 입찰 마감·자격·금액이 달라질 수 있습니다.</span></p>
       <section class="susp-box warn" aria-label="실전 판정 (5대 기준)">
         <h3 class="susp-title"><span class="susp-badge warn">🟡 검토 필요</span><span>실전 판정 (5대 기준)</span></h3>
         <div class="susp-chips"><span class="susp-chip">사전규격(본공고 전)</span><span class="susp-chip">의견마감 D-2</span></div>
@@ -3561,7 +3568,7 @@ table.bids th.num { text-align: right; }
         <span class="src"><span class="src-dot g2b"></span>나라장터</span>
       </div>
       <h2 class="detail-title" id="detailTitle-62">2027 국악을 국민속으로 공연 운영 대행</h2>
-      <p class="detail-memo info"><svg class="glyph" aria-hidden="true"><use href="#glyph-info"></use></svg>사전규격(예고) 단계입니다 — 아직 입찰공고(본공고) 전이며, 아래 마감일시는 <strong>의견등록 마감</strong>입니다. 본공고가 게시되면 입찰 마감·자격·금액이 달라질 수 있습니다.</p>
+      <p class="detail-memo info"><svg class="glyph" aria-hidden="true"><use href="#glyph-info"></use></svg><span>사전규격(예고) 단계입니다 — 아직 입찰공고(본공고) 전이며, 아래 마감일시는 <strong>의견등록 마감</strong>입니다. 본공고가 게시되면 입찰 마감·자격·금액이 달라질 수 있습니다.</span></p>
       <section class="susp-box warn" aria-label="실전 판정 (5대 기준)">
         <h3 class="susp-title"><span class="susp-badge warn">🟡 검토 필요</span><span>실전 판정 (5대 기준)</span></h3>
         <div class="susp-chips"><span class="susp-chip">사전규격(본공고 전)</span><span class="susp-chip">의견마감 D-6</span></div>
@@ -3794,9 +3801,11 @@ table.bids th.num { text-align: right; }
     lastTrigger = row;
     window.clearTimeout(closeTimer);
     overlay.hidden = false;
+    if (sheetBody) sheetBody.scrollTop = 0;
     document.body.style.overflow = 'hidden';
     window.requestAnimationFrame(function () {
       overlay.classList.add('is-open');
+      if (sheetBody) sheetBody.scrollTop = 0;
     });
     sheetClose.focus();
     /* 뒤로가기 버튼으로 페이지/앱이 닫히지 않고 모달만 닫히도록 모달 열 때 history entry 추가 */
