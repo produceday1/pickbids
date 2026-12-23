@@ -756,9 +756,9 @@ table.bids th.num { text-align: right; }
   <header class="top">
     <div class="top-main">
       <h1>행사 입찰 보드</h1>
-      <p class="ref"><svg class="glyph" aria-hidden="true"><use href="#glyph-clock"></use></svg>2026-12-23 15:00 기준</p>
+      <p class="ref"><svg class="glyph" aria-hidden="true"><use href="#glyph-clock"></use></svg>2026-12-23 18:00 기준</p>
       <p class="summary" id="summary" aria-live="polite">
-        <span id="summaryRegion">서울·경기·인천 <strong>36건</strong> <span class="total-note">(전체 61건)</span></span>
+        <span id="summaryRegion">서울·경기·인천 <strong>36건</strong> <span class="total-note">(전체 72건)</span></span>
         <span class="sep" aria-hidden="true">·</span>
         <span class="open-flag"><span class="open-dot" aria-hidden="true"></span>지금 접수 중 <strong id="summaryOpen">13건</strong></span>
         <span class="sep" aria-hidden="true">·</span>
@@ -766,11 +766,11 @@ table.bids th.num { text-align: right; }
         <span class="sep" aria-hidden="true">·</span>
         <span class="prespec-flag"><span class="kind-badge prespec">예고</span><strong id="summaryPrespec">10건</strong></span>
         <span class="sep" aria-hidden="true">·</span>
-        <span class="susp-flag"><span class="susp-badge normal">🟢 정상</span><strong id="summaryNormal">8건</strong></span>
+        <span class="susp-flag"><span class="susp-badge normal">🟢 정상</span><strong id="summaryNormal">7건</strong></span>
         <span class="sep" aria-hidden="true">·</span>
         <span class="susp-flag"><span class="susp-badge warn">🟡 검토 필요</span><strong id="summaryWarn">19건</strong></span>
         <span class="sep" aria-hidden="true">·</span>
-        <span class="susp-flag"><span class="susp-badge high">🔴 패스</span><strong id="summaryHigh">9건</strong></span>
+        <span class="susp-flag"><span class="susp-badge high">🔴 패스</span><strong id="summaryHigh">10건</strong></span>
       </p>
     </div>
     <button type="button" class="btn primary xlsx-btn" id="xlsxBtn"><svg class="glyph" aria-hidden="true"><use href="#glyph-download"></use></svg>엑셀(.xlsx) 다운로드</button>
@@ -795,16 +795,16 @@ table.bids th.num { text-align: right; }
         <span class="filter-label" id="lbl-region">지역</span>
         <div class="chip-row" role="group" aria-labelledby="lbl-region">
           <button type="button" class="chip" data-group="region" data-value="sg" aria-pressed="true">서울·경기·인천 <span class="chip-count" id="countRegionSg">36</span></button>
-          <button type="button" class="chip" data-group="region" data-value="all" aria-pressed="false">전체 <span class="chip-count" id="countRegionAll">61</span></button>
+          <button type="button" class="chip" data-group="region" data-value="all" aria-pressed="false">전체 <span class="chip-count" id="countRegionAll">72</span></button>
         </div>
       </div>
       <div class="filter-group">
         <span class="filter-label" id="lbl-susp">실전 판정 (5대 기준)</span>
         <div class="chip-row" role="group" aria-labelledby="lbl-susp">
           <button type="button" class="chip" data-group="susp" data-value="all" aria-pressed="true">전체 <span class="chip-count" data-count="susp-all">36</span></button>
-          <button type="button" class="chip" data-group="susp" data-value="normal" aria-pressed="false">🟢 정상만 <span class="chip-count" data-count="susp-normal">8</span></button>
-          <button type="button" class="chip" data-group="susp" data-value="no-high" aria-pressed="false">🔴 패스 제외 (정상+검토) <span class="chip-count" data-count="susp-no-high">27</span></button>
-          <button type="button" class="chip" data-group="susp" data-value="high" aria-pressed="false">🔴 패스만 <span class="chip-count" data-count="susp-high">9</span></button>
+          <button type="button" class="chip" data-group="susp" data-value="normal" aria-pressed="false">🟢 정상만 <span class="chip-count" data-count="susp-normal">7</span></button>
+          <button type="button" class="chip" data-group="susp" data-value="no-high" aria-pressed="false">🔴 패스 제외 (정상+검토) <span class="chip-count" data-count="susp-no-high">26</span></button>
+          <button type="button" class="chip" data-group="susp" data-value="high" aria-pressed="false">🔴 패스만 <span class="chip-count" data-count="susp-high">10</span></button>
         </div>
       </div>
       <div class="filter-group">
@@ -850,7 +850,7 @@ table.bids th.num { text-align: right; }
   <section class="card board" aria-label="입찰공고 목록">
     <div class="table-wrap">
       <table class="bids">
-        <caption class="sr-only">2026-12-23 15:00 기준 행사 입찰공고·사전규격 61건</caption>
+        <caption class="sr-only">2026-12-23 18:00 기준 행사 입찰공고·사전규격 72건</caption>
         <colgroup>
           <col class="col-status"><col class="col-dday"><col class="col-source"><col class="col-name"><col class="col-agency"><col class="col-amount"><col class="col-period"><col class="col-link">
         </colgroup>
@@ -957,6 +957,26 @@ table.bids th.num { text-align: right; }
           <td class="c-period"><span class="deadline">2026-12-26 (토) 23:59 의견마감</span><span class="period">사전규격(예고)</span></td>
           <td class="c-link"><a class="row-link" href="https://www.j2bid.com/jps-conty/module/g2b/prestd/index.php?cf=view&amp;bizDiv=servc&amp;id=R26BD00318195" target="_blank" rel="noopener" aria-label="2027년 한돈 오프라인 행사 및 판매촉진 프로모션 대행 협력사 선정 입찰 공고 상세 페이지 열기"><span>상세</span><svg class="glyph" aria-hidden="true"><use href="#glyph-arrow-right"></use></svg></a></td>
         </tr>
+        <tr class="bid-row" data-kind="prespec" data-kind-text="사전규격(예고)" hidden tabindex="0" data-id="69" data-region="기타" data-region-detail="해외 — 유럽 9개국 12개 지역·미주 4개국 6개 지역(13개국 18개 지역, 2027년) · 발주 한국국제문화교류진흥원(서울 마포)" data-status="prespec" data-status-text="의견등록 중" data-dday="D-4" data-source="g2b" data-source-text="나라장터" data-amount="2674000000" data-budget="2674000000" data-price-label="배정예산" data-name="2027 투어링 케이-아츠 유럽·미주 순회 프로그램 운영 대행" data-agency="한국국제문화교류진흥원" data-no="R26BD00318967" data-period="2026-12-23 08:53 ~ 의견등록 마감 2026-12-27 23:59" data-deadline="2026-12-27T23:59:00+09:00" data-deadline-text="2026-12-27 (일) 23:59 의견마감" data-note="사전규격(예고) — 2026-12-23 08:53 접수, 의견등록 마감 2026-12-27 23:59. 배정예산 2,674,000,000원(VAT 포함), 납품기한 2027-12-15. 2027 투어링 케이-아츠 유럽·미주 순회 — 사업기간 2027.2~12(11개월), 유럽 9개국 12개 지역(9개 프로그램)·미주 4개국 6개 지역(4개 프로그램) 총 13개국 18개 지역 13개 프로그램(공연 7·전시 3·강좌 3), 순회 운영비 1,423백만원은 사후원가검토 정산. 규격서상: 제한경쟁·총액·협상(기술 90:가격 10, 기술 85% 이상), 공동수급 불허. 자격: 9901 + 최근 5년(2021-12-01~2026-12-24) 단일 10억원(부가세 포함) 이상 해외에서 개최하고 예술가가 참여한 축제·공연·전시 분야 수행 실적(대행 포함). 아직 본공고 전." data-url="https://www.j2bid.com/jps-conty/module/g2b/prestd/index.php?cf=view&amp;bizDiv=servc&amp;id=R26BD00318967" data-susp="warn" data-susp-label="🟡 검토 필요" data-susp-signals="사전규격(본공고 전) · 해외 개최 단일 10억+ 예술 축제 실적 필수 · 공동수급 불허 · 2026년 유럽·미주 모두 ㈜아트플레이스" data-susp-history="2024: 미확인 / 2025: ㈜코틴기획 (전시 순회, 2.752억) / ㈜프럼에이 (유럽 공연·교육, 1.656억) / 2026: ㈜아트플레이스 (유럽 1.897억·미주 1.460억) / ㈜애프터눈 (동남아·중동·아프리카 1.165억) / ㈜프럼에이 (동북·중앙아시아 0.925억)" data-susp-reason="사전규격(예고) 단계(한국국제문화교류진흥원, 배정예산 2,674,000,000원·VAT 포함, 의견마감 2026-12-27 23:59, 참조번호 2027-002). 2027 투어링 케이-아츠 유럽·미주 순회 프로그램 운영 — 사업기간 2027.2~12(11개월), 유럽 9개국 12개 지역(9개 프로그램)·미주 4개국 6개 지역(4개 프로그램) 총 13개국 18개 지역 13개 프로그램(공연 7·전시 3·강좌 3), 순회 운영비 1,423백만원 사후정산. 규격서상: 제한경쟁·총액입찰·협상(기술 90:가격 10, 기술 85% 이상), 공동수급 불허. 자격: 9901 + 최근 5년(2021-12-01~2026-12-24) 단일 10억원(부가세 포함) 이상 해외에서 개최하고 예술가가 참여하는 축제·공연·전시 분야 수행 실적(대행 포함). 2025·2026년은 지역별 분할 발주로 낙찰사가 상이하나, 2026년 유럽·미주를 모두 ㈜아트플레이스가 수주(2건) → 🟡 검토 필요. 해외 순회 사업 — 지역 기타(해외). 아직 본공고 전. (과거 개찰 이력: 2025년: ㈜코틴기획(전시 순회 2.752억), ㈜프럼에이(유럽 공연·교육 1.656억). 2026년: ㈜아트플레이스(유럽 1.897억·미주 1.460억), ㈜애프터눈(동남아·중동·아프리카 1.165억), ㈜프럼에이(동북·중앙아시아 0.925억). 2024년 미확인.)" data-badges="2회+" data-owner="㈜아트플레이스 — 2026 투어링 케이-아츠 유럽(1.897억)·미주(1.460억) 2건 수주. 2025·2026 지역별 분할 발주로 회차별 낙찰사 상이(코틴기획·프럼에이·애프터눈 등) — 고정 사업자 없음." data-alio="미등재 — 공운법상 공공기관 미지정(2026년 미지정기관 목록·문화체육관광부 소관)" data-wd="미확인" data-search="2027 투어링 케이-아츠 유럽·미주 순회 프로그램 운영 대행 한국국제문화교류진흥원 참조번호 2027-002 · 사전규격 접수 2026-12-23 08:53 R26BD00318967 기타 해외 — 유럽 9개국 12개 지역·미주 4개국 6개 지역(13개국 18개 지역, 2027년) · 발주 한국국제문화교류진흥원(서울 마포) 🟡 검토 필요 사전규격(본공고 전) · 해외 개최 단일 10억+ 예술 축제 실적 필수 · 공동수급 불허 · 2026년 유럽·미주 모두 ㈜아트플레이스 2024: 미확인 / 2025: ㈜코틴기획 (전시 순회, 2.752억) / ㈜프럼에이 (유럽 공연·교육, 1.656억) / 2026: ㈜아트플레이스 (유럽 1.897억·미주 1.460억) / ㈜애프터눈 (동남아·중동·아프리카 1.165억) / ㈜프럼에이 (동북·중앙아시아 0.925억) 2회+ ㈜아트플레이스 — 2026 투어링 케이-아츠 유럽(1.897억)·미주(1.460억) 2건 수주. 2025·2026 지역별 분할 발주로 회차별 낙찰사 상이(코틴기획·프럼에이·애프터눈 등) — 고정 사업자 없음. 미등재 — 공운법상 공공기관 미지정(2026년 미지정기관 목록·문화체육관광부 소관) 미확인 사전규격(예고) 예고 투어링케이아츠 해외순회 공연 전시 문화예술">
+          <td class="c-status"><span class="badge prespec"><span class="state-dot"></span>의견등록 중</span></td>
+          <td class="c-dday"><span class="dday soon">D-4</span></td>
+          <td class="c-source"><span class="src"><span class="src-dot g2b"></span>나라장터</span></td>
+          <td class="c-name"><span class="name"><span class="kind-badge prespec">예고</span><span class="susp-badge warn">🟡 검토 필요</span>2027 투어링 케이-아츠 유럽·미주 순회 프로그램 운영 대행</span><span class="name-sub"><span class="region-tag other">기타</span><span class="name-no">R26BD00318967</span><span class="taglist">#투어링케이아츠 #해외순회 #공연 #전시 #문화예술</span><span class="bid-tag repeat">2회+</span><span class="susp-signals warn">사전규격(본공고 전) · 해외 개최 단일 10억+ 예술 축제 실적 필수 · 공동수급 불허 · 2026년 유럽·미주 모두 ㈜아트플레이스</span></span></td>
+          <td class="c-agency">한국국제문화교류진흥원</td>
+          <td class="c-amount num"><span class="amt-label">예산</span>2,674,000,000원<span class="amt-sub">사전규격 배정예산 (VAT 포함)</span></td>
+          <td class="c-period"><span class="deadline">2026-12-27 (일) 23:59 의견마감</span><span class="period">사전규격(예고)</span></td>
+          <td class="c-link"><a class="row-link" href="https://www.j2bid.com/jps-conty/module/g2b/prestd/index.php?cf=view&amp;bizDiv=servc&amp;id=R26BD00318967" target="_blank" rel="noopener" aria-label="2027 투어링 케이-아츠 유럽·미주 순회 프로그램 운영 대행 공고 상세 페이지 열기"><span>상세</span><svg class="glyph" aria-hidden="true"><use href="#glyph-arrow-right"></use></svg></a></td>
+        </tr>
+        <tr class="bid-row" data-kind="prespec" data-kind-text="사전규격(예고)" hidden tabindex="0" data-id="70" data-region="기타" data-region-detail="여수엑스포컨벤션센터(전남 여수) — 2027-04-19~22(사전임원회의 04-18) · 발주 (사)세계한인경제무역협회" data-status="prespec" data-status-text="의견등록 중" data-dday="D-4" data-source="g2b" data-source-text="나라장터" data-amount="550000000" data-budget="550000000" data-price-label="배정예산" data-name="제28차 세계대표자대회 및 수출상담회 2027 KOREA BUSINESS EXPO YEOSU 행사 대행 용역" data-agency="(사)세계한인경제무역협회" data-no="R26BD00318798" data-period="2026-12-22 16:18 ~ 의견등록 마감 2026-12-27 23:59" data-deadline="2026-12-27T23:59:00+09:00" data-deadline-text="2026-12-27 (일) 23:59 의견마감" data-note="사전규격(예고) — 2026-12-22 16:18 접수, 의견등록 마감 2026-12-27 23:59. 배정예산 550,000,000원(VAT 포함), 납품기한 2027-05-31. 제28차 세계대표자대회 및 수출상담회 2027 KOREA BUSINESS EXPO YEOSU — 2027-04-19(월)~22(목) 3박 4일(사전임원회의 04-18) 여수엑스포컨벤션센터, 5,000여 명(월드옥타 77개국 160개 지회 1,000여 명·기관기업 1,500여 명·해외 바이어 200여 명·부스 300여 개·참관객 2,000여 명). 규격서상: 제한경쟁(총액)·협상(기술 90:가격 10, 기술 85% 이상), 공동수급 불허(하도급은 발주처 사전 승인 시). 자격: 중소기업 + 직접생산확인증명서(전시회·회의·국제행사·기타 행사 기획 및 대행서비스 중) + 최근 5년 3억원 이상 유사 용역 1건 이상(국제행사·전시·컨벤션·수출상담회·대형 행사 운영). 공고 예정 2026-12-28~2027-01-06, 접수 2027-01-06 14:00 나라장터 온라인 제출, 발표평가 2027-01-11 10:00(발표 10분·질의 10분). 주최 세계한인경제무역협회·전남광주통합특별시·여수시, 후원 산업통상부·대한무역투자진흥공사·재외동포청·한국관광공사(잠정). 아직 본공고 전." data-url="https://www.j2bid.com/jps-conty/module/g2b/prestd/index.php?cf=view&amp;bizDiv=servc&amp;id=R26BD00318798" data-susp="warn" data-susp-label="🟡 검토 필요" data-susp-signals="사전규격(본공고 전) · 전년 5개사 경쟁·㈜마이스코리아 낙찰 · 단일 3억 이상 국제행사 실적 요건 · 공동수급 불허" data-susp-history="2024: 미확인 / 2025: 미확인 / 2026: ㈜마이스코리아 (5개사, 6.93억)" data-susp-reason="사전규격(예고) 단계((사)세계한인경제무역협회, 배정예산 5억 5,000만원·VAT 포함, 의견마감 2026-12-27 23:59, 참조번호 OKTA-2027-001). 제28차 세계대표자대회 및 수출상담회 2027 KOREA BUSINESS EXPO YEOSU — 2027-04-19~22(사전임원회의 04-18) 여수엑스포컨벤션센터, 5,000여 명(월드옥타 77개국 160개 지회 1,000여 명·기관기업 1,500여 명·해외 바이어 200여 명·부스 300여 개), 제27차(2026 서울 강서)에 이은 연례 대회. 규격서상: 제한경쟁(총액)·협상(기술 90:가격 10, 기술 85% 이상), 공동수급 불허(하도급은 발주처 사전 승인 시 허용). 자격: 중소기업 + 직접생산확인증명서(전시회·회의·국제행사·기타 행사 기획 및 대행서비스 중) + 최근 5년 3억원 이상 유사 용역 1건 이상(국제행사·전시·컨벤션·수출상담회·대형 행사 운영). 공고 예정 2026-12-28~2027-01-06, 접수 2027-01-06 14:00 나라장터 온라인, 발표평가 2027-01-11 10:00. 전년도(2026 제27차) 5개사 경쟁으로 ㈜마이스코리아 낙찰(6.93억) → 🟡 검토 필요. 아직 본공고 전. (과거 개찰 이력: 2026 제27차(R25BK01241192-002, 추정 6.364억·배정 7억): 5개사 경쟁 → ㈜마이스코리아 693,000,000원(계약 810,100,000원, 2026-05-11). 2024·2025년 미확인.)" data-badges="" data-owner="㈜마이스코리아 — 2026 제27차 세계대표자대회 6.93억 수주(5개사 경쟁). 최근 조달 최종낙찰 9건 62.48억(청구스 집계, 2024-01-15 이후)." data-alio="미등재 — 민간 법인((사)세계한인경제무역협회, ALIO 공운법상 공공기관 아님)" data-wd="미확인" data-search="제28차 세계대표자대회 및 수출상담회 2027 KOREA BUSINESS EXPO YEOSU 행사 대행 용역 (사)세계한인경제무역협회 참조번호 OKTA-2027-001 · 사전규격 접수 2026-12-22 16:18 R26BD00318798 기타 여수엑스포컨벤션센터(전남 여수) — 2027-04-19~22(사전임원회의 04-18) · 발주 (사)세계한인경제무역협회 🟡 검토 필요 사전규격(본공고 전) · 전년 5개사 경쟁·㈜마이스코리아 낙찰 · 단일 3억 이상 국제행사 실적 요건 · 공동수급 불허 2024: 미확인 / 2025: 미확인 / 2026: ㈜마이스코리아 (5개사, 6.93억)  ㈜마이스코리아 — 2026 제27차 세계대표자대회 6.93억 수주(5개사 경쟁). 최근 조달 최종낙찰 9건 62.48억(청구스 집계, 2024-01-15 이후). 미등재 — 민간 법인((사)세계한인경제무역협회, ALIO 공운법상 공공기관 아님) 미확인 사전규격(예고) 예고 세계대표자대회 수출상담회 박람회 여수 국제행사">
+          <td class="c-status"><span class="badge prespec"><span class="state-dot"></span>의견등록 중</span></td>
+          <td class="c-dday"><span class="dday soon">D-4</span></td>
+          <td class="c-source"><span class="src"><span class="src-dot g2b"></span>나라장터</span></td>
+          <td class="c-name"><span class="name"><span class="kind-badge prespec">예고</span><span class="susp-badge warn">🟡 검토 필요</span>제28차 세계대표자대회 및 수출상담회 2027 KOREA BUSINESS EXPO YEOSU 행사 대행 용역</span><span class="name-sub"><span class="region-tag other">기타</span><span class="name-no">R26BD00318798</span><span class="taglist">#세계대표자대회 #수출상담회 #박람회 #여수 #국제행사</span><span class="susp-signals warn">사전규격(본공고 전) · 전년 5개사 경쟁·㈜마이스코리아 낙찰 · 단일 3억 이상 국제행사 실적 요건 · 공동수급 불허</span></span></td>
+          <td class="c-agency">(사)세계한인경제무역협회</td>
+          <td class="c-amount num"><span class="amt-label">예산</span>550,000,000원<span class="amt-sub">사전규격 배정예산 (VAT 포함)</span></td>
+          <td class="c-period"><span class="deadline">2026-12-27 (일) 23:59 의견마감</span><span class="period">사전규격(예고)</span></td>
+          <td class="c-link"><a class="row-link" href="https://www.j2bid.com/jps-conty/module/g2b/prestd/index.php?cf=view&amp;bizDiv=servc&amp;id=R26BD00318798" target="_blank" rel="noopener" aria-label="제28차 세계대표자대회 및 수출상담회 2027 KOREA BUSINESS EXPO YEOSU 행사 대행 용역 공고 상세 페이지 열기"><span>상세</span><svg class="glyph" aria-hidden="true"><use href="#glyph-arrow-right"></use></svg></a></td>
+        </tr>
         <tr class="bid-row" data-kind="prespec" data-kind-text="사전규격(예고)" tabindex="0" data-id="56" data-region="서울" data-region-detail="청와대 영빈관(서울 종로, 예정) · 2027년 6월 1회·8월 1회 · 수요기관 국가보훈부(세종)" data-status="prespec" data-status-text="의견등록 중" data-dday="D-4" data-source="g2b" data-source-text="나라장터" data-amount="302590000" data-budget="302590000" data-price-label="배정예산" data-name="국가유공자 및 보훈가족 초청 위로 행사 대행 용역" data-agency="국가보훈부" data-no="R26BD00318822" data-period="2026-12-22 16:49 ~ 의견등록 마감 2026-12-27 23:59" data-deadline="2026-12-27T23:59:00+09:00" data-deadline-text="2026-12-27 (일) 23:59 의견마감" data-note="사전규격(예고) — 2026-12-22 16:49 접수, 의견등록 마감 2026-12-27 23:59. 배정예산 3억 259만 원(VAT 포함, 사업예산 300,000,000원). 국가보훈부 보훈단체협력담당관실 발주, 청와대 영빈관(서울 종로, 예정) — 2027년 6월 1회(180명 이내)·8월 1회(150명 이내) VIP 주관 오찬 행사. 규격서상: 제한경쟁·협상에 의한 계약(기술 80[정량 5·정성 75]:가격 20), 공동이행(컨소시엄) 가능·하도급 불가. 자격: 기타자유업(행사대행업) 9901 + 중소기업·소상공인확인서 + 직접생산확인증명서(기타행사기획및대행서비스 8014199001), 실적 요건 없음. 과업: 초청대상자 의전·수송, 서울 5성급 호텔 케이터링 오찬, 행사 연출·공연 섭외, 무대·음향·LED·영상·제작물·기념선물. 과업기간 계약~2027-11-30. 아직 본공고 전." data-url="https://www.j2bid.com/jps-conty/module/g2b/prestd/index.php?cf=view&amp;bizDiv=servc&amp;id=R26BD00318822" data-susp="high" data-susp-label="🔴 패스" data-susp-signals="사전규격(본공고 전) · 의견마감 D-4 · 2년 연속 ㈜메가온 낙찰(2025·2026) · 2026년 참여 2개사 · 보훈부 텃밭 ㈜메가온 21건" data-susp-history="2024: ㈜세원 (293,400,000원) / 2025: ㈜메가온 (3개사 참여, 293,040,000원) / 2026: ㈜메가온 (2개사 참여, 283,500,000원)" data-susp-reason="사전규격(예고) 단계(국가보훈부, 배정예산 3억 259만 원, 의견마감 2026-12-27 23:59). 청와대 영빈관(서울)에서 2027년 6월·8월 2회 VIP 주관 오찬 행사, 제한경쟁·협상(기술 80:가격 20), 공동이행 가능. 자격: 행사대행업(9901)+중소기업·소상공인확인서+직접생산확인증명서(기타행사기획및대행서비스), 실적 요건 없음. 최근 3년 중 2025·2026년을 ㈜메가온이 연속 낙찰(2026년 참여 2개사)했고 2024년은 ㈜세원, 국가보훈부 기념사업에서 ㈜메가온이 21건을 수주한 텃밭 이력 → 2년 연속 동일 업체+참여 2개사에 해당해 🔴 패스. (과거 개찰 이력: 2024년도: ㈜세원 293,400,000원(계약 2024-05-09) → 2025년도(R25BK00765003, 2025-04-17 개찰, 3개사 참여 — 원트리즈뮤직·쓰리와이엔터테인먼트 협상평가부적격) ㈜메가온 293,040,000원 → 2026년도(R26BK01337742, 2026-03-12 개찰, 참여 2개사) ㈜메가온 283,500,000원. 같은 기관 기념사업에서 ㈜메가온 21건 수주(보훈부 텃밭).)" data-badges="2회+ 터줏대감" data-owner="국가보훈부 기념사업 — ㈜메가온 21건 수주(보훈부 텃밭). 국가유공자 및 보훈가족 초청 위로 행사 2024 ㈜세원 → 2025 ㈜메가온 → 2026 ㈜메가온 2년 연속 낙찰(2026 참여 2개사)." data-alio="미등재 — 중앙행정기관(국가보훈부, ALIO 공운법상 공공기관 아님)" data-wd="미확인" data-search="국가유공자 및 보훈가족 초청 위로 행사 대행 용역 국가보훈부 공고기관: 조달청 · 수요기관: 국가보훈부 보훈단체협력담당관실 · 사전규격 접수번호 보훈단체협력담당관-4847 R26BD00318822 서울 청와대 영빈관(서울 종로, 예정) · 2027년 6월 1회·8월 1회 · 수요기관 국가보훈부(세종) 🔴 패스 사전규격(본공고 전) · 의견마감 D-4 · 2년 연속 ㈜메가온 낙찰(2025·2026) · 2026년 참여 2개사 · 보훈부 텃밭 ㈜메가온 21건 2024: ㈜세원 (293,400,000원) / 2025: ㈜메가온 (3개사 참여, 293,040,000원) / 2026: ㈜메가온 (2개사 참여, 283,500,000원) 2회+ 터줏대감 국가보훈부 기념사업 — ㈜메가온 21건 수주(보훈부 텃밭). 국가유공자 및 보훈가족 초청 위로 행사 2024 ㈜세원 → 2025 ㈜메가온 → 2026 ㈜메가온 2년 연속 낙찰(2026 참여 2개사). 미등재 — 중앙행정기관(국가보훈부, ALIO 공운법상 공공기관 아님) 미확인 사전규격(예고) 예고 보훈 위로행사 오찬 기념행사 행사대행">
           <td class="c-status"><span class="badge prespec"><span class="state-dot"></span>의견등록 중</span></td>
           <td class="c-dday"><span class="dday soon">D-4</span></td>
@@ -1007,6 +1027,16 @@ table.bids th.num { text-align: right; }
           <td class="c-period"><span class="deadline">2026-12-28 (월) 23:59 의견마감</span><span class="period">사전규격(예고)</span></td>
           <td class="c-link"><a class="row-link" href="https://www.j2bid.com/jps-conty/module/g2b/prestd/index.php?cf=view&amp;bizDiv=servc&amp;id=R26BD00318732" target="_blank" rel="noopener" aria-label="「NextRise 2027, Seoul」 행사운영 대행 용역 공고 상세 페이지 열기"><span>상세</span><svg class="glyph" aria-hidden="true"><use href="#glyph-arrow-right"></use></svg></a></td>
         </tr>
+        <tr class="bid-row" data-kind="prespec" data-kind-text="사전규격(예고)" hidden tabindex="0" data-id="72" data-region="기타" data-region-detail="충청권 4개 시·도(대전·세종·충북·충남) — 시상식 2027-08-02~12(11일간), 18개 종목 · 발주 조직위원회(세종)" data-status="prespec" data-status-text="의견등록 중" data-dday="D-5" data-source="g2b" data-source-text="나라장터" data-amount="859000000" data-budget="859000000" data-price-label="배정예산" data-name="2027 충청권 하계세계대학경기대회 시상 물자 제작 및 운영 대행 용역" data-agency="재단법인2027충청권하계세계대학경기대회조직위원회" data-no="R26BD00319341" data-period="2026-12-23 16:15 ~ 의견등록 마감 2026-12-28 23:59" data-deadline="2026-12-28T23:59:00+09:00" data-deadline-text="2026-12-28 (월) 23:59 의견마감" data-note="사전규격(예고) — 2026-12-23 16:15 접수, 의견등록 마감 2026-12-28 23:59. 배정예산 859,000,000원(VAT 포함), 납품기한 2027-09-30. 2027 충청권 하계세계대학경기대회(2027-08-01~12, 150개국 15,000여 명, 18개 종목) 시상 물자 제작 및 운영 대행 — ① 시상 물자(메달·목걸이·케이스·시상 인형·시상대·백드롭·트레이·카펫) 제작·구매·운송·설치·유지관리, ② 시상식 연출 음악·콘텐츠 제작, ③ 시상 행사 기획·운영(시상식 운영계획·큐시트·의전·인력 확보·교육·리허설·현장 운영 — 시상식 2027-08-02~12 11일간). 규격서상: 일반경쟁입찰·협상에 의한 계약(기술 90[정량 20·정성 70]:가격 10, 기술 85% 이상), 공동수급(공동이행) 허용. 자격: 기타자유업(행사대행업) 9901 등록(중소기업 제한 없음, 판로지원법 시행령 제7조 제1항 제4호에 따른 일반경쟁). 정량: 경영·재정 5·용역이행실적 10(최근 10년)·참여인력 5·사회적책임 ±4. 제출처 조직위 경기기획부 경기연출시상팀(세종 한누리대로 411 6층). 아직 본공고 전. ※ 메달 등 물품 제작과 시상식 운영이 결합된 용역(단순 물품납품 아님)으로 수록." data-url="https://www.j2bid.com/jps-conty/module/g2b/prestd/index.php?cf=view&amp;bizDiv=servc&amp;id=R26BD00319341" data-susp="normal" data-susp-label="🟢 정상" data-susp-signals="사전규격(본공고 전) · 신규 1회성(제1회 대회) · 일반경쟁·공동수급(공동이행) 허용 · 시상 물자 제작+시상식 운영 결합" data-susp-history="2024: 해당 없음 (제1회 대회 신규 사업) / 2025: 해당 없음 / 2026: 해당 없음 (2027-08 행사)" data-susp-reason="사전규격(예고) 단계(재단법인2027충청권하계세계대학경기대회조직위원회, 배정예산 8억 5,900만원·VAT 포함, 의견마감 2026-12-28 23:59, 참조번호 경기기획부-1126호). 2027 충청권 하계세계대학경기대회(2027-08-01~12, 150개국 15,000여 명, 18개 종목) 시상 물자 제작 및 운영 대행 — ① 시상 물자(메달·목걸이·케이스·시상 인형·시상대·백드롭·트레이·카펫) 제작·구매·운송·설치·유지관리 ② 시상식 연출 음악·콘텐츠 제작 ③ 시상 행사 기획·운영(시상식 운영계획·큐시트·의전·인력 확보·교육·리허설·현장 운영 — 시상식 2027-08-02~12 11일간). 과업기간 계약~2027-09-30. 규격서상: 일반경쟁입찰·협상에 의한 계약(기술 90[정량 20·정성 70]:가격 10, 기술 85% 이상), 공동수급(공동이행) 허용. 자격: 기타자유업(행사대행업) 9901 등록(중소기업 제한 없음). 제1회 대회 신규 1회성 사업으로 전년도 이력 없음 → 🟢 정상. 다만 메달·시상 물품 제작 비중이 커 &#x27;단순 물품납품&#x27;과 구분해 시상식 운영 대행 포함으로 수록. 아직 본공고 전. (과거 개찰 이력: 동일 사업 이력 없음 — 2027 충청권 하계세계대학경기대회(제1회) 신규 사업.)" data-badges="" data-owner="신규 사업 — 조직위원회는 2025년부터 대회 수송·오버레이·룩사이니지 등을 발주했고, 시상 물자·운영은 올해 첫 발주." data-alio="미확인" data-wd="미확인" data-search="2027 충청권 하계세계대학경기대회 시상 물자 제작 및 운영 대행 용역 재단법인2027충청권하계세계대학경기대회조직위원회 참조번호 경기기획부-1126호 · 사전규격 접수 2026-12-23 16:15 R26BD00319341 기타 충청권 4개 시·도(대전·세종·충북·충남) — 시상식 2027-08-02~12(11일간), 18개 종목 · 발주 조직위원회(세종) 🟢 정상 사전규격(본공고 전) · 신규 1회성(제1회 대회) · 일반경쟁·공동수급(공동이행) 허용 · 시상 물자 제작+시상식 운영 결합 2024: 해당 없음 (제1회 대회 신규 사업) / 2025: 해당 없음 / 2026: 해당 없음 (2027-08 행사)  신규 사업 — 조직위원회는 2025년부터 대회 수송·오버레이·룩사이니지 등을 발주했고, 시상 물자·운영은 올해 첫 발주. 미확인 미확인 사전규격(예고) 예고 하계세계대학경기대회 시상식 메달 의전 운영대행">
+          <td class="c-status"><span class="badge prespec"><span class="state-dot"></span>의견등록 중</span></td>
+          <td class="c-dday"><span class="dday soon">D-5</span></td>
+          <td class="c-source"><span class="src"><span class="src-dot g2b"></span>나라장터</span></td>
+          <td class="c-name"><span class="name"><span class="kind-badge prespec">예고</span><span class="susp-badge normal">🟢 정상</span>2027 충청권 하계세계대학경기대회 시상 물자 제작 및 운영 대행 용역</span><span class="name-sub"><span class="region-tag other">기타</span><span class="name-no">R26BD00319341</span><span class="taglist">#하계세계대학경기대회 #시상식 #메달 #의전 #운영대행</span><span class="susp-signals normal">사전규격(본공고 전) · 신규 1회성(제1회 대회) · 일반경쟁·공동수급(공동이행) 허용 · 시상 물자 제작+시상식 운영 결합</span></span></td>
+          <td class="c-agency">재단법인2027충청권하계세계대학경기대회조직위원회</td>
+          <td class="c-amount num"><span class="amt-label">예산</span>859,000,000원<span class="amt-sub">사전규격 배정예산 (VAT 포함)</span></td>
+          <td class="c-period"><span class="deadline">2026-12-28 (월) 23:59 의견마감</span><span class="period">사전규격(예고)</span></td>
+          <td class="c-link"><a class="row-link" href="https://www.j2bid.com/jps-conty/module/g2b/prestd/index.php?cf=view&amp;bizDiv=servc&amp;id=R26BD00319341" target="_blank" rel="noopener" aria-label="2027 충청권 하계세계대학경기대회 시상 물자 제작 및 운영 대행 용역 공고 상세 페이지 열기"><span>상세</span><svg class="glyph" aria-hidden="true"><use href="#glyph-arrow-right"></use></svg></a></td>
+        </tr>
         <tr class="bid-row" data-kind="prespec" data-kind-text="사전규격(예고)" tabindex="0" data-id="60" data-region="서울" data-region-detail="강북구청사거리~광산사거리 600m 도로 (서울 강북구) · 2027-04-18 13:00~22:00 · 주관 4·19혁명국민문화제위원회" data-status="prespec" data-status-text="의견등록 중" data-dday="D-5" data-source="g2b" data-source-text="나라장터" data-amount="335000000" data-budget="335000000" data-price-label="배정예산" data-name="4·19혁명국민문화제 2027 전야제 행사대행 용역" data-agency="서울특별시 강북구" data-no="R26BD00319223" data-period="2026-12-23 14:41 ~ 의견등록 마감 2026-12-28 23:59" data-deadline="2026-12-28T23:59:00+09:00" data-deadline-text="2026-12-28 (월) 23:59 의견마감" data-note="사전규격(예고) — 2026-12-23 14:41 접수(14:41 변경), 의견등록 마감 2026-12-28 23:59. 배정예산 3억 3,500만 원(VAT 포함). 2027-04-18(일) 13:00~22:00 강북구청사거리~광산사거리 600m 도로 — 전야제 공식행사 및 락(樂)뮤직페스티벌(5팀, 19:30~22:00), 야외문화공연(10팀 내외), 1960 거리재현 퍼레이드 전국 경연대회, 외국인 4·19탐방단(1박 2일), 주제전시관·부대프로그램, 4·19 ‘한마음의 날’(04-19, 시립강북청소년수련관 300여 명). 과업기간 계약~2027-05-31. 규격서(과업내용서)만 공개 — 입찰 자격·평가는 본공고에서 확인(2026년 공고 기준: 9901 + 소기업·소상공인 확인서 + 축제 기획 및 대행서비스 9015189001 직접생산확인증명서, 공동도급·하도급 불가, 직찰 방문 제출, 기술 90[정량 20·정성 70]:가격 10). 아직 본공고 전." data-url="https://www.j2bid.com/jps-conty/module/g2b/prestd/index.php?cf=view&amp;bizDiv=servc&amp;id=R26BD00319223" data-susp="warn" data-susp-label="🟡 검토 필요" data-susp-signals="사전규격(본공고 전) · 2년 연속 동일 업체 ㈜아트카오스(2025·2026) · 2026년 참여 3개사 · 터줏대감(대형 문화행사 대표 업체)" data-susp-history="2024: 미확인 (20231200106 · 발주 419민주혁명국민문화제위원회, 추정 3억) / 2025: ㈜아트카오스 (2개사, 2.408억) / 2026: ㈜아트카오스 (3개사, 3.053억)" data-susp-reason="사전규격(예고) 단계(서울특별시 강북구, 배정예산 3억 3,500만 원, 의견마감 2026-12-28 23:59, 접수번호 문화관광과-41670). 2027-04-18(일) 13:00~22:00 강북구청사거리~광산사거리 600m 도로 — 전야제 공식행사 및 락(樂)뮤직페스티벌(5팀), 야외문화공연, 1960 거리재현 퍼레이드 전국 경연대회, 외국인 4·19탐방단, 주제전시관, 4·19 ‘한마음의 날’(04-19). 규격서(과업내용서)만 공개 — 입찰 자격·평가는 본공고에서 확인(2026년 공고 기준 9901 + 소기업·소상공인 확인서 + 축제 기획 및 대행서비스 직접생산확인증명서, 공동도급·하도급 불가, 직찰 방문 제출). 2025년(20241238445, 2개사 참여)·2026년(R25BK01246606, 3개사 참여) 모두 ㈜아트카오스가 낙찰(2년 연속) — 2026년 3개사가 경쟁했고 아트카오스는 궁중문화축전·창덕궁 달빛기행·연천 구석기 축제 등 대형 축제·문화행사 대표 업체(터줏대감)여서 → 🟡 검토 필요. 2024년 전야제(20231200106, 419민주혁명국민문화제위원회·추정 3억·일반경쟁) 낙찰사 미확인. (과거 개찰 이력: 2025년 20241238445(2025-01-09 개찰): 2개사(㈜아트카오스 2.408억 1위, ㈜원트리즈뮤직 2.17억 2위) → ㈜아트카오스(기술 79.8667+가격 9.0116=88.8783). 2026년 R25BK01246606(2025-12-23 공고, 예산 3.188억·추정 2.898억, 2026-01-07 개찰): 3개사(아트카오스 3.053억 1위·하이톤 3.0억 2위·원트리즈뮤직 2.87억 3위) → ㈜아트카오스(91.7673), 계약 305,300,000원(2026-01-19). 2024년: 20231200106 ‘4.19혁명국민문화제 2024 전야제 행사대행 용역’(발주 419민주혁명국민문화제위원회, 추정 3억, 일반경쟁) — 낙찰사 미확인.)" data-badges="2회+ 터줏대감" data-owner="강북구 — ㈜아트카오스가 4·19혁명국민문화제 전야제를 2025·2026 2년 연속 수주(2025 2.408억·2026 3.053억). 같은 구의 ‘2024 가을밤의 음악회’(3.633억)도 ㈜아트카오스(2024-07-22). 아트카오스는 궁중문화축전(2024·2026)·창덕궁 달빛기행(2025·2026)·연천 구석기 축제(2025) 등 대형 문화행사 대표 업체." data-alio="미등재 — 지방자치단체(서울특별시 강북구, ALIO 공운법상 공공기관 아님)" data-wd="미확인" data-search="4·19혁명국민문화제 2027 전야제 행사대행 용역 서울특별시 강북구 서울특별시 강북구 문화관광과 · 사전규격 접수번호 문화관광과-41670 R26BD00319223 서울 강북구청사거리~광산사거리 600m 도로 (서울 강북구) · 2027-04-18 13:00~22:00 · 주관 4·19혁명국민문화제위원회 🟡 검토 필요 사전규격(본공고 전) · 2년 연속 동일 업체 ㈜아트카오스(2025·2026) · 2026년 참여 3개사 · 터줏대감(대형 문화행사 대표 업체) 2024: 미확인 (20231200106 · 발주 419민주혁명국민문화제위원회, 추정 3억) / 2025: ㈜아트카오스 (2개사, 2.408억) / 2026: ㈜아트카오스 (3개사, 3.053억) 2회+ 터줏대감 강북구 — ㈜아트카오스가 4·19혁명국민문화제 전야제를 2025·2026 2년 연속 수주(2025 2.408억·2026 3.053억). 같은 구의 ‘2024 가을밤의 음악회’(3.633억)도 ㈜아트카오스(2024-07-22). 아트카오스는 궁중문화축전(2024·2026)·창덕궁 달빛기행(2025·2026)·연천 구석기 축제(2025) 등 대형 문화행사 대표 업체. 미등재 — 지방자치단체(서울특별시 강북구, ALIO 공운법상 공공기관 아님) 미확인 사전규격(예고) 예고 4·19 전야제 락뮤직페스티벌 문화제 행사대행">
           <td class="c-status"><span class="badge prespec"><span class="state-dot"></span>의견등록 중</span></td>
           <td class="c-dday"><span class="dday soon">D-5</span></td>
@@ -1027,6 +1057,16 @@ table.bids th.num { text-align: right; }
           <td class="c-period"><span class="deadline">2026-12-28 (월) 23:59 의견마감</span><span class="period">사전규격(예고)</span></td>
           <td class="c-link"><a class="row-link" href="https://www.j2bid.com/jps-conty/module/g2b/prestd/index.php?cf=view&amp;bizDiv=servc&amp;id=R26BD00318498" target="_blank" rel="noopener" aria-label="2027 국악을 국민속으로 공연 운영 대행 공고 상세 페이지 열기"><span>상세</span><svg class="glyph" aria-hidden="true"><use href="#glyph-arrow-right"></use></svg></a></td>
         </tr>
+        <tr class="bid-row" data-kind="prespec" data-kind-text="사전규격(예고)" hidden tabindex="0" data-id="71" data-region="기타" data-region-detail="왜관시가지 1번도로(경북 칠곡) — 2027-04-24~25 · 발주 재단법인 칠곡문화관광재단" data-status="prespec" data-status-text="의견등록 중" data-dday="D-5" data-source="g2b" data-source-text="나라장터" data-amount="330000000" data-budget="330000000" data-price-label="배정예산" data-name="205 칠곡 문화거리 페스타 총괄대행 용역" data-agency="재단법인 칠곡문화관광재단" data-no="R26BD00319123" data-period="2026-12-23 12:46 ~ 의견등록 마감 2026-12-28 23:59" data-deadline="2026-12-28T23:59:00+09:00" data-deadline-text="2026-12-28 (월) 23:59 의견마감" data-note="사전규격(예고) — 2026-12-23 12:46 접수, 의견등록 마감 2026-12-28 23:59. 배정예산 330,000,000원(VAT 포함), 납품기한 2027-06-30. 205 칠곡 문화거리 페스타 총괄대행 — 2027-04-24(토)~25(일) 2일간 왜관시가지 1번도로(교통통제 04-23 21:00~04-26 04:00), 주제 &#x27;205 칠곡 문화운동회&#x27;(가칭), 개막식·공연·체험·버스킹·연계행사. 과업: 축제 총괄기획·운영, 공연·체험 프로그램 제안·운영(출연진·사회자 섭외·계약 포함), 축제장 조성·시스템 구축, 인력·안전관리, 홍보, 성과관리. 규격서상: 공고 2026-12-30~2027-01-19, 제안서 방문 제출 2027-01-20 13:00~16:00(칠곡문화관광재단 인문문화도시팀, 경북 칠곡군 석적읍 강변대로 1570-1), 제한경쟁·협상(기술 90[정량 20·정성 70]:가격 10, 70점 이상), 공동수급 불허. 자격: 9901 + 직접생산확인증명서(8014199001 또는 9015189001) + 최근 10년 단일 1.5억원 이상(부가세 포함) 축제·전시 대행 실적(단순 체육행사 제외) + 중소기업·소상공인확인서. 아직 본공고 전." data-url="https://www.j2bid.com/jps-conty/module/g2b/prestd/index.php?cf=view&amp;bizDiv=servc&amp;id=R26BD00319123" data-susp="high" data-susp-label="🔴 패스" data-susp-signals="사전규격(본공고 전) · 지방 직찰(칠곡)·예산 3.3억(5억 미만) · 전년 3개사 경쟁·㈜티비씨 낙찰 · 공동수급 불허" data-susp-history="2024: 미확인 / 2025: 미확인 / 2026: ㈜티비씨 (3개사, 투찰 3.101억·계약 3.409억)" data-susp-reason="사전규격(예고) 단계(재단법인 칠곡문화관광재단, 배정예산 3억 3,000만원·VAT 포함, 의견마감 2026-12-28 23:59, 참조번호 인문문화도시팀-3542). 205 칠곡 문화거리 페스타 총괄대행 — 2027-04-24(토)~25(일) 2일간 왜관시가지 1번도로, 주제 &#x27;205 칠곡 문화운동회&#x27;(가칭), 개막식·공연·체험·버스킹·연계행사. 규격서상: 공고 2026-12-30~2027-01-19, 제안서 방문 제출 2027-01-20 13:00~16:00(칠곡문화관광재단 인문문화도시팀, 경북 칠곡군 석적읍 강변대로 1570-1), 제한경쟁·협상(기술 90[정량 20·정성 70]:가격 10, 70점 이상), 공동수급 불허. 자격: 9901 + 직접생산확인증명서(8014199001 또는 9015189001) + 최근 10년 단일 1.5억원 이상 축제·전시 대행 실적 + 중소기업·소상공인확인서. 원거리 지방 직찰 + 예산 3.3억(5억 미만) → 🔴 패스. 전년도(2026)는 3개사 경쟁으로 ㈜티비씨 낙찰. 아직 본공고 전. (과거 개찰 이력: 2026 205 칠곡 문화거리 페스타 총괄대행(R26BK01398420, 추정 3.0억·배정 3.3억, 직찰): 3개사 경쟁 → ㈜티비씨 93.4402점(투찰 310,056,450원, 계약 340,872,000원·2026-05-13, 변경 1차) — 2위 ㈜공감커뮤니케이션즈 85.5012점, 3위 대찬ENT 81.5점. 2024·2025년 미확인.)" data-badges="" data-owner="㈜티비씨 — 2026 205 칠곡 문화거리 페스타 총괄대행 3.409억 수주(3개사 경쟁)." data-alio="미등재 — 지방 출연기관(재단법인 칠곡문화관광재단, 경북 칠곡군 출연)" data-wd="미확인" data-search="205 칠곡 문화거리 페스타 총괄대행 용역 재단법인 칠곡문화관광재단 참조번호 인문문화도시팀-3542 · 사전규격 접수 2026-12-23 12:46 R26BD00319123 기타 왜관시가지 1번도로(경북 칠곡) — 2027-04-24~25 · 발주 재단법인 칠곡문화관광재단 🔴 패스 사전규격(본공고 전) · 지방 직찰(칠곡)·예산 3.3억(5억 미만) · 전년 3개사 경쟁·㈜티비씨 낙찰 · 공동수급 불허 2024: 미확인 / 2025: 미확인 / 2026: ㈜티비씨 (3개사, 투찰 3.101억·계약 3.409억)  ㈜티비씨 — 2026 205 칠곡 문화거리 페스타 총괄대행 3.409억 수주(3개사 경쟁). 미등재 — 지방 출연기관(재단법인 칠곡문화관광재단, 경북 칠곡군 출연) 미확인 사전규격(예고) 예고 칠곡 문화거리 페스타 축제 행사대행">
+          <td class="c-status"><span class="badge prespec"><span class="state-dot"></span>의견등록 중</span></td>
+          <td class="c-dday"><span class="dday soon">D-5</span></td>
+          <td class="c-source"><span class="src"><span class="src-dot g2b"></span>나라장터</span></td>
+          <td class="c-name"><span class="name"><span class="kind-badge prespec">예고</span><span class="susp-badge high">🔴 패스</span>205 칠곡 문화거리 페스타 총괄대행 용역</span><span class="name-sub"><span class="region-tag other">기타</span><span class="name-no">R26BD00319123</span><span class="taglist">#칠곡 #문화거리 #페스타 #축제 #행사대행</span><span class="susp-signals high">사전규격(본공고 전) · 지방 직찰(칠곡)·예산 3.3억(5억 미만) · 전년 3개사 경쟁·㈜티비씨 낙찰 · 공동수급 불허</span></span></td>
+          <td class="c-agency">재단법인 칠곡문화관광재단</td>
+          <td class="c-amount num"><span class="amt-label">예산</span>330,000,000원<span class="amt-sub">사전규격 배정예산 (VAT 포함)</span></td>
+          <td class="c-period"><span class="deadline">2026-12-28 (월) 23:59 의견마감</span><span class="period">사전규격(예고)</span></td>
+          <td class="c-link"><a class="row-link" href="https://www.j2bid.com/jps-conty/module/g2b/prestd/index.php?cf=view&amp;bizDiv=servc&amp;id=R26BD00319123" target="_blank" rel="noopener" aria-label="205 칠곡 문화거리 페스타 총괄대행 용역 공고 상세 페이지 열기"><span>상세</span><svg class="glyph" aria-hidden="true"><use href="#glyph-arrow-right"></use></svg></a></td>
+        </tr>
         <tr class="bid-row" data-kind="prespec" data-kind-text="사전규격(예고)" tabindex="0" data-id="61" data-region="서울" data-region-detail="한국체육대학교 및 공식 만찬장 (서울 송파구) · 2027-03-17~19 3일간" data-status="prespec" data-status-text="의견등록 중" data-dday="D-5" data-source="g2b" data-source-text="나라장터" data-amount="295000000" data-budget="295000000" data-price-label="배정예산" data-name="2026년 국립대학육성사업 한국체육대학교 개교50주년 기념식 및 글로벌 스포츠 리더십 포럼[긴급]" data-agency="한국체육대학교" data-no="R26BD00319192" data-period="2026-12-23 14:14 ~ 의견등록 마감 2026-12-28 23:59" data-deadline="2026-12-28T23:59:00+09:00" data-deadline-text="2026-12-28 (월) 23:59 의견마감" data-note="사전규격(예고) — 2026-12-23 14:14 접수(14:14 변경), 의견등록 마감 2026-12-28 23:59. 배정예산 2억 9,500만 원(VAT 포함 — 글로벌 스포츠 리더십 포럼 2.8억 + 개교 50주년 기념식 0.15억), 긴급. 2027-03-17(수)~19(금) 3일간 한국체육대학교 — 개교 50주년 기념식(03-19 10:25~11:45, 약 200명)과 글로벌 스포츠 리더십 포럼(03-17~18, 300여 명·해외 초청 30명 이내: 환영만찬·명예박사학위 수여·Keynote Speech·Global Sport University Leaders Forum·포스터세션·라운드테이블·MOU·축하공연). 과업: 기획·연출·의전·초청인사 섭외지원(항공·5성급 호텔 2박 3일·연사료)·사전등록·행사장 조성(무대·LED·다국어 AI 실시간 통역·자막)·홍보·안전관리, 과업기간 계약~2027-03-31. 규격서상 자격: 최근 5년 단일 1.5억원 이상 국내외 학술회의·포럼·국제컨벤션 등 유사행사 실적 + 국제회의기획업(5720) 또는 행사대행업(9901) + 직접생산확인증명서(회의기획및대행서비스 8014190201) + 중소기업·소상공인 확인서, 공동도급(공동이행) 3개사 이하 허용. 평가: 기술 90(정성 80+정량 10)+가격 10, 기술 85%(76.5점) 이상. 아직 본공고 전." data-url="https://www.j2bid.com/jps-conty/module/g2b/prestd/index.php?cf=view&amp;bizDiv=servc&amp;id=R26BD00319192" data-susp="normal" data-susp-label="🟢 정상" data-susp-signals="사전규격(본공고 전) · 개교 50주년 1회성 신규 행사 · 최근 5년 단일 1.5억 이상 유사행사 실적 요건 · 공동이행 3개사 이하 허용" data-susp-history="2024: 해당 없음 (개교 50주년 1회성 신규 행사) / 2025: 해당 없음 / 2026: 해당 없음 (2027-03 행사)" data-susp-reason="사전규격(예고) 단계(한국체육대학교, 배정예산 2억 9,500만 원, 의견마감 2026-12-28 23:59, 접수번호 체육과학연구소-1110, [긴급]). 2027-03-17~19 한국체육대학교 — 개교 50주년 기념식(03-19, 약 200명)과 글로벌 스포츠 리더십 포럼(03-17~18, 300여 명·해외 초청 30명 이내: 환영만찬·명예박사학위·Keynote·대학총장 포럼·포스터세션·라운드테이블·MOU·공연). 과업: 기획·연출·의전·초청인사 섭외지원(항공·숙박 5성급 호텔 2박 3일·연사료)·사전등록·행사장 조성(무대·LED·다국어 AI 실시간 통역·자막)·홍보·안전관리. 규격서상 자격: 최근 5년 단일 1.5억원(부가세 포함) 이상 국내외 학술회의·포럼·국제컨벤션 등 유사행사 실적 + 국제회의기획업(5720) 또는 행사대행업(9901) + 직접생산확인증명서(회의기획및대행서비스 8014190201) + 중소기업·소상공인 확인서, 공동도급(공동이행) 3개사 이하 허용. 평가: 기술 90(정성 80+정량 10)+가격 10, 기술 85%(76.5점) 이상, 산업재해 예방조치능력 70점 이상. 개교 50주년 1회성 신규 행사로 전년도 동일 사업 없음 → 🟢 정상. (과거 개찰 이력: 동일 사업 이력 없음 — 개교 50주년(2027년) 1회성. 참고(기관의 다른 행사 계약 — 소액): 2026학년도 천마축제 ㈜빅컴퍼니2015 0.8억(R26BK01499694), 2025 천마축제 ㈜빅컴퍼니2015 0.8억, 2024 천마축제 더블에스 기획사 0.55억.)" data-badges="" data-owner="한국체육대학교의 행사대행 계약은 소액(천마축제 0.55~0.8억 등) — 행사 기획·운영 고정 사업자 없음. 2025·2026 천마축제 ㈜빅컴퍼니2015(0.8억), 2024 천마축제 더블에스 기획사(0.55억)." data-alio="미등재 — 국립대학교(ALIO 공운법상 공공기관 아님)" data-wd="미확인" data-search="2026년 국립대학육성사업 한국체육대학교 개교50주년 기념식 및 글로벌 스포츠 리더십 포럼[긴급] 한국체육대학교 사전규격 접수번호 체육과학연구소-1110 R26BD00319192 서울 한국체육대학교 및 공식 만찬장 (서울 송파구) · 2027-03-17~19 3일간 🟢 정상 사전규격(본공고 전) · 개교 50주년 1회성 신규 행사 · 최근 5년 단일 1.5억 이상 유사행사 실적 요건 · 공동이행 3개사 이하 허용 2024: 해당 없음 (개교 50주년 1회성 신규 행사) / 2025: 해당 없음 / 2026: 해당 없음 (2027-03 행사)  한국체육대학교의 행사대행 계약은 소액(천마축제 0.55~0.8억 등) — 행사 기획·운영 고정 사업자 없음. 2025·2026 천마축제 ㈜빅컴퍼니2015(0.8억), 2024 천마축제 더블에스 기획사(0.55억). 미등재 — 국립대학교(ALIO 공운법상 공공기관 아님) 미확인 사전규격(예고) 예고 개교50주년 기념식 포럼 국제컨퍼런스 행사대행">
           <td class="c-status"><span class="badge prespec"><span class="state-dot"></span>의견등록 중</span></td>
           <td class="c-dday"><span class="dday soon">D-5</span></td>
@@ -1036,6 +1076,16 @@ table.bids th.num { text-align: right; }
           <td class="c-amount num"><span class="amt-label">예산</span>295,000,000원<span class="amt-sub">사전규격 공개 배정예산 (VAT 포함)</span></td>
           <td class="c-period"><span class="deadline">2026-12-28 (월) 23:59 의견마감</span><span class="period">사전규격(예고)</span></td>
           <td class="c-link"><a class="row-link" href="https://www.j2bid.com/jps-conty/module/g2b/prestd/index.php?cf=view&amp;bizDiv=servc&amp;id=R26BD00319192" target="_blank" rel="noopener" aria-label="2026년 국립대학육성사업 한국체육대학교 개교50주년 기념식 및 글로벌 스포츠 리더십 포럼[긴급] 공고 상세 페이지 열기"><span>상세</span><svg class="glyph" aria-hidden="true"><use href="#glyph-arrow-right"></use></svg></a></td>
+        </tr>
+        <tr class="bid-row" data-kind="prespec" data-kind-text="사전규격(예고)" hidden tabindex="0" data-id="68" data-region="기타" data-region-detail="대구 엑스코 그랜드볼룸 B홀(대구 동구, 예정 — 동대구역 인근 다른 장소 제안 가능) — 2027-04-24(토) 14:00~16:00 · 발주 한국장학재단(대구 동구 신암로 125)" data-status="prespec" data-status-text="의견등록 중" data-dday="D-5" data-source="g2b" data-source-text="나라장터" data-amount="264824000" data-budget="264824000" data-price-label="배정예산" data-name="2027년 제18기 사회리더 대학생 멘토링 발대식 행사 대행" data-agency="한국장학재단" data-no="R26BD00319215" data-period="2026-12-23 14:33 ~ 의견등록 마감 2026-12-28 23:59" data-deadline="2026-12-28T23:59:00+09:00" data-deadline-text="2026-12-28 (월) 23:59 의견마감" data-note="사전규격(예고) — 2026-12-23 14:33 접수, 의견등록 마감 2026-12-28 23:59. 배정예산 264,824,000원(VAT 포함), 납품기한 2027-06-18. 규격서(입찰공고문·제안요청서)상: 2027-04-24(토) 14:00~16:00 대구 엑스코 그랜드볼룸 B홀(동대구역 인근 다른 장소 제안 가능) — 2027년 제18기 사회리더 대학생 멘토링 발대식(오프라인 멘토 210·멘티 30팀·초청 10명 약 300명 + 온라인 1,600~1,900명, 최대 약 2,200명). 과업: 온·오프라인 행사 기획·연출·운영, 강연자(명사)·사회자(아나운서) 섭외, 온라인 생중계·실시간 채팅·Q&amp;A, 출석 인증 시스템, 안전대책, 사전 프로그램(행사 2주 전 멘티 팀장 아카데미), 셔틀버스(동대구역↔행사장). 제한경쟁·총액·협상(기술 90:가격 10, 85% 이상), 공동수급·하도급(사전승인) 허용, 제안서 직접 방문 제출(한국장학재단, 대구 동구 신암로 125), 공고기간 42일. 자격: 9901 또는 5720 + 공연기획 및 이벤트·행사대행업·국제회의업 사업자 등록 + 중소기업·소상공인 한정 + 직접생산확인증명서(중소기업자간 경쟁제품 801419 전시회, 회의 및 행사대행서비스) + 최근 5년 이내 단일 용역계약 1.9억원 이상(부가세 포함) 유사 대규모 행사 실적. 아직 본공고 전." data-url="https://www.j2bid.com/jps-conty/module/g2b/prestd/index.php?cf=view&amp;bizDiv=servc&amp;id=R26BD00319215" data-susp="warn" data-susp-label="🟡 검토 필요" data-susp-signals="사전규격(본공고 전) · 2년 연속 ㈜마크비(2025·2026) · 2026년 참여 5개사 · 터줏대감 — 발대식+리더십 콘서트 4건 11.09억" data-susp-history="2024: 유한회사 대현아이앤이 (2.75억) / 2025: ㈜마크비 주식회사 (2.931억) / 2026: ㈜마크비 주식회사 (5개사, 2.928억)" data-susp-reason="사전규격(예고) 단계(한국장학재단, 배정예산 264,824,000원·VAT 포함, 의견마감 2026-12-28 23:59, 참조번호 안전경영부-26-5844). 2027-04-24(토) 14:00~16:00 대구 엑스코 그랜드볼룸 B홀(동대구역 인근 다른 장소 제안 가능) — 2027년 제18기 사회리더 대학생 멘토링 발대식(오프라인 멘토 210·멘티 30팀·초청 10명 약 300명 + 온라인 1,600~1,900명, 최대 약 2,200명). 과업: 온·오프라인 행사 기획·연출·운영, 강연자(명사)·사회자(아나운서) 섭외, 온라인 생중계·실시간 채팅·Q&amp;A, 출석 인증 시스템, 안전대책, 사전 프로그램(행사 2주 전 멘티 팀장 아카데미), 셔틀버스(동대구역↔행사장). 규격서(입찰공고문·제안요청서)상: 제한경쟁·총액·협상(기술 90:가격 10, 85% 이상), 공동수급·하도급(사전승인) 허용, 제안서 직접 방문 제출(한국장학재단, 대구 동구 신암로 125), 공고기간 42일. 자격: 9901 또는 5720 + 공연기획 및 이벤트·행사대행업·국제회의업 사업자 등록 + 중소기업·소상공인 한정 + 직접생산확인증명서(중소기업자간 경쟁제품 801419 전시회, 회의 및 행사대행서비스) + 최근 5년 이내 단일 용역계약 1.9억원 이상(부가세 포함) 유사 대규모 행사 실적. 2025·2026년 제16·17기 발대식을 ㈜마크비가 2년 연속 낙찰(2026년 5개사 경쟁)했고 같은 재단 리더십 콘서트도 2025·2026 연속 수주(4건 11.09억) → 🟡 검토 필요. 2024 제15기 발대식은 ㈜대현아이앤이 2.75억. 아직 본공고 전. (과거 개찰 이력: 2024 제15기 발대식 대행(20240235488, 추정 2.656억, 제한경쟁) → 유한회사 대현아이앤이 275,000,000원(계약 2024-03-25). 2025 제16기(R25BK00659688, 추정 2.690억) → ㈜마크비 주식회사 293,100,000원(계약 2025-03-19). 2026 제17기(R26BK01348197, 추정 2.689억, 5개사 경쟁) → ㈜마크비 주식회사 292,800,000원(계약 2026-03-17). 같은 재단 리더십 콘서트: 2024(20240539335) ㈜디노마드 293,040,000원, 2025(R25BK00864034)·2026(R26BK01527754) ㈜마크비 2.664억·2.568억.)" data-badges="2회+ 터줏대감" data-owner="㈜마크비 주식회사 — 한국장학재단 발대식·리더십 콘서트 4건 11.09억(2025·2026 2년 연속, 전년 마크비 계약의 27%). 2024 발대식 ㈜대현아이앤이(2.75억), 2024 리더십 콘서트 ㈜디노마드(2.93억)." data-alio="등재 — 위탁집행형 준정부기관(교육부)" data-wd="미확인" data-search="2027년 제18기 사회리더 대학생 멘토링 발대식 행사 대행 한국장학재단 참조번호 안전경영부-26-5844 · 사전규격 접수 2026-12-23 14:33 R26BD00319215 기타 대구 엑스코 그랜드볼룸 B홀(대구 동구, 예정 — 동대구역 인근 다른 장소 제안 가능) — 2027-04-24(토) 14:00~16:00 · 발주 한국장학재단(대구 동구 신암로 125) 🟡 검토 필요 사전규격(본공고 전) · 2년 연속 ㈜마크비(2025·2026) · 2026년 참여 5개사 · 터줏대감 — 발대식+리더십 콘서트 4건 11.09억 2024: 유한회사 대현아이앤이 (2.75억) / 2025: ㈜마크비 주식회사 (2.931억) / 2026: ㈜마크비 주식회사 (5개사, 2.928억) 2회+ 터줏대감 ㈜마크비 주식회사 — 한국장학재단 발대식·리더십 콘서트 4건 11.09억(2025·2026 2년 연속, 전년 마크비 계약의 27%). 2024 발대식 ㈜대현아이앤이(2.75억), 2024 리더십 콘서트 ㈜디노마드(2.93억). 등재 — 위탁집행형 준정부기관(교육부) 미확인 사전규격(예고) 예고 사회리더 멘토링 발대식 행사대행 대구">
+          <td class="c-status"><span class="badge prespec"><span class="state-dot"></span>의견등록 중</span></td>
+          <td class="c-dday"><span class="dday soon">D-5</span></td>
+          <td class="c-source"><span class="src"><span class="src-dot g2b"></span>나라장터</span></td>
+          <td class="c-name"><span class="name"><span class="kind-badge prespec">예고</span><span class="susp-badge warn">🟡 검토 필요</span>2027년 제18기 사회리더 대학생 멘토링 발대식 행사 대행</span><span class="name-sub"><span class="region-tag other">기타</span><span class="name-no">R26BD00319215</span><span class="taglist">#사회리더 #멘토링 #발대식 #행사대행 #대구</span><span class="bid-tag repeat">2회+</span><span class="bid-tag owner">터줏대감</span><span class="susp-signals warn">사전규격(본공고 전) · 2년 연속 ㈜마크비(2025·2026) · 2026년 참여 5개사 · 터줏대감 — 발대식+리더십 콘서트 4건 11.09억</span></span></td>
+          <td class="c-agency">한국장학재단</td>
+          <td class="c-amount num"><span class="amt-label">예산</span>264,824,000원<span class="amt-sub">사전규격 배정예산 (VAT 포함)</span></td>
+          <td class="c-period"><span class="deadline">2026-12-28 (월) 23:59 의견마감</span><span class="period">사전규격(예고)</span></td>
+          <td class="c-link"><a class="row-link" href="https://www.j2bid.com/jps-conty/module/g2b/prestd/index.php?cf=view&amp;bizDiv=servc&amp;id=R26BD00319215" target="_blank" rel="noopener" aria-label="2027년 제18기 사회리더 대학생 멘토링 발대식 행사 대행 공고 상세 페이지 열기"><span>상세</span><svg class="glyph" aria-hidden="true"><use href="#glyph-arrow-right"></use></svg></a></td>
         </tr>
         <tr class="bid-row" data-kind="bid" data-kind-text="본공고" hidden tabindex="0" data-id="6" data-region="기타" data-region-detail="해외 — 영국 런던도서전 · 이탈리아 볼로냐아동도서전" data-status="upcoming" data-status-text="접수 예정" data-dday="D-6" data-source="g2b" data-source-text="나라장터" data-amount="397469091" data-budget="440848840" data-price-label="추정가격" data-name="2027년 해외도서전 전시 운영 위탁 용역(재공고)" data-agency="한국출판문화산업진흥원" data-no="R26BK01908209-000" data-period="2026-12-24 10:00 ~ 2026-12-29 10:00" data-deadline="2026-12-29T10:00:00+09:00" data-deadline-text="2026-12-29 (화) 10:00" data-note="재공고. 등록 마감 12-28 18:00. 12-24 10:00 접수 개시" data-url="https://tuchalkorea.com/bids/R26BK01908209-000" data-susp="high" data-susp-label="🔴 패스" data-susp-signals="2년 연속 동일 업체 · 참여사 2개사 이하" data-susp-history="2024: 미확인 / 2025: (주)엠디 인사이트 (수의계약, 643,500,000원) / 2026: (주)엠디 인사이트 (2개사, 657,000,000원)" data-susp-reason="최근 2년 연속 동일 업체 낙찰 + 참여사 2개사 이하: 2025년 사업(R25BK00654086)은 (주)엠디 인사이트가 수의계약(6억 4,350만원), 2026년 사업(R25BK01196835)은 2개사 참여로 같은 (주)엠디 인사이트 낙찰(6억 5,700만원). 2027년은 1차 공고(R26BK01854960, 2026-12-16 개찰)가 유찰돼 12-16 재공고된 건으로, 재공고 자체보다 2년 연속 동일 업체·1~2개사 패턴이 패스 사유. 자격: 행사대행업(9901)+해외건설업(실내건축 4924), 직접생산 2종, 중소기업·소상공인 확인서, 공동이행. (과거 개찰 이력: 2025년 (주)엠디 인사이트 수의계약(643,500,000원) → 2026년 (주)엠디 인사이트(2개사, 657,000,000원) — 2년 연속 동일 업체. 2027년 1차 공고 R26BK01854960은 2026-12-16 유찰.)" data-badges="2회+" data-owner="미확인" data-alio="미확인" data-wd="미확인" data-search="2027년 해외도서전 전시 운영 위탁 용역(재공고) 한국출판문화산업진흥원  R26BK01908209-000 기타 해외 — 영국 런던도서전 · 이탈리아 볼로냐아동도서전 🔴 패스 2년 연속 동일 업체 · 참여사 2개사 이하 2024: 미확인 / 2025: (주)엠디 인사이트 (수의계약, 643,500,000원) / 2026: (주)엠디 인사이트 (2개사, 657,000,000원) 2회+ 미확인 미확인 미확인 본공고 본공고 전시 도서전">
           <td class="c-status"><span class="badge upcoming"><span class="state-dot"></span>접수 예정</span></td>
@@ -1177,6 +1227,26 @@ table.bids th.num { text-align: right; }
           <td class="c-period"><span class="deadline">2027-01-04 (월) 10:00 (개찰 11:00 · 제안서 발표평가 2027-01-08 14:00)</span><span class="period">접수 12-23 09:00 ~ 01-04 10:00</span></td>
           <td class="c-link"><a class="row-link" href="https://ai-bidscan.com/bid/R26BK01919820-000" target="_blank" rel="noopener" aria-label="2026 과학·수학 성과 확산 행사 통합 운영 대행 용역 공고 상세 페이지 열기"><span>상세</span><svg class="glyph" aria-hidden="true"><use href="#glyph-arrow-right"></use></svg></a></td>
         </tr>
+        <tr class="bid-row" data-kind="bid" data-kind-text="본공고" hidden tabindex="0" data-id="67" data-region="기타" data-region-detail="인제군 남면 부평리 빙어호 일원(강원 인제) — 2027-01-23~31 9일간 · 발주 재단법인 인제군 문화재단" data-status="upcoming" data-status-text="접수 예정" data-dday="D-12" data-source="g2b" data-source-text="나라장터" data-amount="542727273" data-budget="597000000" data-price-label="추정가격" data-name="2027 인제빙어축제 행사대행용역 (긴급)" data-agency="재단법인 인제군 문화재단" data-no="R26BK01920641-000" data-period="직찰·방문 접수 — 2027-01-04 10:00 ~ 15:00 (제안서·가격입찰서 직접 제출)" data-deadline="2027-01-04T15:00:00+09:00" data-deadline-text="2027-01-04 (월) 15:00 방문 접수 (인제군문화재단 축제팀, 10:00~15:00) · 평가 01-05 14:00" data-note="제한경쟁·직찰(단일예가)·협상에 의한 계약(기술 80[정량 20·정성 60]:가격 20, 70점 이상), 공동수급 불허, 지역제한 없음. 자격: 9901 + 최근 3년(2023-12-01~2026-11-30) 단일 5억원(VAT 포함) 이상 축제·문화행사(단순 공연 제외) 단독 수행 실적 1건. 과업: 2027 인제빙어축제 행사대행 — 2027-01-23~31(9일간) 강원 인제군 남면 부평리 빙어호 일원, 과업기간 착수~2027-02-26. 계약 특수조건: 빙어호 수위·결빙·기상여건·안전점검 결과에 따라 축제 축소·연기·취소 가능, 계약 전 취소 시 준비 비용 청구 불가. 제안서 평가 2027-01-05 14:00 인제군문화재단." data-url="https://ai-bidscan.com/bid/R26BK01920641-000" data-susp="high" data-susp-label="🔴 패스" data-susp-signals="마감~개최 19일(30일 미만) · 2024~2026 3년 연속 개최 무산(결빙 여건) · 지방 직찰·공동수급 불허 · 단일 5억 이상 축제 실적 요건" data-susp-history="2024: 개최 무산 (동일 사업 입찰 없음) / 2025: 개최 무산 (동일 사업 입찰 없음) / 2026: 개최 무산 (동일 사업 입찰 없음)" data-susp-reason="2027 인제빙어축제 행사대행(2027-01-23~31 9일간, 강원 인제군 남면 부평리 빙어호 일원, 기초금액 5.97억·추정 5.427억, 과업기간 착수~2027-02-26). 빙어호 수위·결빙·기상여건·안전점검 결과에 따라 축제 축소·연기·취소 가능(계약 전 취소 시 준비비용 청구 불가) 특수조건. 제한경쟁·직찰(단일예가)·협상에 의한 계약(기술 80[정량 20·정성 60]:가격 20, 70점 이상), 공동수급 불허, 지역제한 없음. 자격: 9901 + 최근 3년(2023-12-01~2026-11-30) 단일 5억원(VAT 포함) 이상 축제·문화행사(단순 공연 제외) 단독 수행 실적 1건. 입찰 마감 2027-01-04 15:00 → 축제 개막 01-23 = 19일(기준 ④ 마감~행사 30일 미만) + 2024~2026 3년 연속 개최 무산(기후) → 🔴 패스. (과거 개찰 이력: 2022 제23회(20221135963, 추정 5.091억) 2개사 경쟁 → ㈜아이캔컴퍼니 534,250,000원(기술 69.6+가격 20=89.6점), 2위 ㈜엘지헬로비전 552,200,000원(80.15점). 2023년 11월 공고된 2024 인제빙어축제 행사대행(20231142454)은 취소 — 2024·2025·2026 3년 연속 축제 개최 무산(빙어호 결빙 여건 미충족). 2023년이 마지막 개최(제24회, 약 20만 명).)" data-badges="" data-owner="㈜아이캔컴퍼니 — 2022 제23회 인제빙어축제 5.34억 낙찰(2개사). 2024~2026 3년 연속 개최 무산으로 최근 회차 이력 없음." data-alio="미등재 — 지방 출연기관(재단법인 인제군 문화재단, 강원 인제군 출연)" data-wd="미확인" data-search="2027 인제빙어축제 행사대행용역 (긴급) 재단법인 인제군 문화재단 인제군문화재단 공고 제2026-55호 (긴급) · 사전규격 R26BD00316959 R26BK01920641-000 기타 인제군 남면 부평리 빙어호 일원(강원 인제) — 2027-01-23~31 9일간 · 발주 재단법인 인제군 문화재단 🔴 패스 마감~개최 19일(30일 미만) · 2024~2026 3년 연속 개최 무산(결빙 여건) · 지방 직찰·공동수급 불허 · 단일 5억 이상 축제 실적 요건 2024: 개최 무산 (동일 사업 입찰 없음) / 2025: 개최 무산 (동일 사업 입찰 없음) / 2026: 개최 무산 (동일 사업 입찰 없음)  ㈜아이캔컴퍼니 — 2022 제23회 인제빙어축제 5.34억 낙찰(2개사). 2024~2026 3년 연속 개최 무산으로 최근 회차 이력 없음. 미등재 — 지방 출연기관(재단법인 인제군 문화재단, 강원 인제군 출연) 미확인 본공고 본공고 인제빙어축제 축제 행사대행 강원">
+          <td class="c-status"><span class="badge upcoming"><span class="state-dot"></span>접수 예정</span></td>
+          <td class="c-dday"><span class="dday ">D-12</span></td>
+          <td class="c-source"><span class="src"><span class="src-dot g2b"></span>나라장터</span></td>
+          <td class="c-name"><span class="name"><span class="kind-badge bid">본공고</span><span class="susp-badge high">🔴 패스</span>2027 인제빙어축제 행사대행용역 (긴급)</span><span class="name-sub"><span class="region-tag other">기타</span><span class="name-no">R26BK01920641-000</span><span class="taglist">#인제빙어축제 #축제 #행사대행 #강원</span><span class="susp-signals high">마감~개최 19일(30일 미만) · 2024~2026 3년 연속 개최 무산(결빙 여건) · 지방 직찰·공동수급 불허 · 단일 5억 이상 축제 실적 요건</span></span></td>
+          <td class="c-agency">재단법인 인제군 문화재단</td>
+          <td class="c-amount num"><span class="amt-label">추정</span>542,727,273원<span class="amt-sub">부가세 제외</span></td>
+          <td class="c-period"><span class="deadline">2027-01-04 (월) 15:00 방문 접수 (인제군문화재단 축제팀, 10:00~15:00) · 평가 01-05 14:00</span><span class="period">방문 01-04 10:00 ~ 15:00</span></td>
+          <td class="c-link"><a class="row-link" href="https://ai-bidscan.com/bid/R26BK01920641-000" target="_blank" rel="noopener" aria-label="2027 인제빙어축제 행사대행용역 (긴급) 공고 상세 페이지 열기"><span>상세</span><svg class="glyph" aria-hidden="true"><use href="#glyph-arrow-right"></use></svg></a></td>
+        </tr>
+        <tr class="bid-row" data-kind="bid" data-kind-text="본공고" hidden tabindex="0" data-id="64" data-region="기타" data-region-detail="당진종합운동장 일원(충남 당진) — 2027-05-26~29, 개회식 05-27 18:00 · 발주·입찰대행 당진시 / 계약 당진시장애인체육회" data-status="upcoming" data-status-text="접수 예정" data-dday="D-12" data-source="g2b" data-source-text="나라장터" data-amount="813636364" data-budget="895000000" data-price-label="추정가격" data-name="2027 제33회 충청남도장애인체육대회 공개행사 연출대행 용역 (긴급)" data-agency="충청남도 당진시" data-no="R26BK01920471-000" data-period="직찰·방문 접수 — 2027-01-04 10:00 ~ 17:00 (제안서·가격입찰서 직접 제출 · 당진시청 체육진흥과 장애인체전TF팀)" data-deadline="2027-01-04T17:00:00+09:00" data-deadline-text="2027-01-04 (월) 17:00 방문 접수 (당진시청 1층 체육진흥과, 10:00~17:00) · 평가·개찰 01-07 13:00" data-note="제한경쟁(총액)·중소기업제한·실적제한·직찰(비예가)·협상에 의한 계약(기술 90[정량 20·정성 70]:가격 10, 70점 이상), 공동도급 불허. 자격: 9901 + 직접생산확인증명서(기타행사기획및대행서비스 8014199001) + 중소기업확인서 + 최근 5년 단일 3억원(VAT 포함) 이상 행사 1건 이상 대행 실적(단순 기념식·축하공연·농산물 판촉·기공식·준공식·투자유치 협약식 제외). 과업: 2027 제33회 충청남도장애인체육대회 공개행사 — 2027-05-26~29 당진종합운동장 일원(성화봉송 05-26~27, 환영리셉션 05-27 17:30 야외씨름장, 개회식 05-27 18:00~21:30 주경기장 약 2만 명, 폐회식·해단식 05-29 16:00 당진실내체육관, 부대행사), 과업기간 계약~2027-07-02. 제안서 평가위원회 2027-01-07 13:00." data-url="https://ai-bidscan.com/bid/R26BK01920471-000" data-susp="warn" data-susp-label="🟡 검토 필요" data-susp-signals="지방 직찰 5억 이상(8.95억) · 단일 3억 이상 행사 실적 요건 · 공동도급 불허 · 전 차수 취소 후 재공고" data-susp-history="2024: 미확인 (제30회 금산군, 추정 5.909억·일반경쟁) / 2025: 미확인 (제31회 서산시, 추정 5.909억·일반경쟁) / 2026: ㈜아이캔컴퍼니 (제32회 천안시, 2개사, 9.5169억)" data-susp-reason="2027 제33회 충청남도장애인체육대회 공개행사 연출대행(2027-05-26~29 당진종합운동장 일원, 개회식 05-27 18:00~21:30·관람객 약 2만 명, 성화봉송·환영리셉션·폐회식·부대행사). 당진시가 입찰대행(보조사업자 당진시장애인체육회 계약, 지출은 당진시). 제한경쟁(총액)·중소기업제한·실적제한·직찰(비예가)·협상에 의한 계약(기술 90[정량 20·정성 70]:가격 10, 70점 이상), 공동도급 불허. 자격: 9901 + 직접생산확인증명서(기타행사기획및대행서비스 8014199001) + 중소기업확인서 + 최근 5년 단일 3억원(VAT 포함) 이상 행사 대행 실적 1건 이상(단순 기념식·축하공연·농산물 판촉·기공식·준공식·투자유치 협약식 제외). 기초금액 8.95억(추정 8.136억), 과업기간 계약~2027-07-02. 제안서 접수 2027-01-04 10:00~17:00 당진시청 체육진흥과 방문, 평가·개찰 2027-01-07 13:00. 지방 직찰 대형(5억 이상) + 3억 실적 요건 → 🟡 검토 필요. 12-14 공고(R26BK01903372, 002차까지) 취소 후 12-22 새 공고번호로 재공고. (과거 개찰 이력: 2026 제32회(천안시, R26BK01417126, 추정 8.909억·배정 9.8억, 직찰): 2개사 경쟁 → ㈜아이캔컴퍼니 951,690,000원(종합 91.32점, 계약 960,670,000원·2026-06-04). 2025 제31회(서산시, R25BK00571942, 추정 5.909억, 일반경쟁)·2024 제30회(금산군, 20240407322, 추정 5.909억, 일반경쟁) 낙찰사 미확인.)" data-badges="" data-owner="㈜아이캔컴퍼니 — 2026 제32회 천안 대회 9.6억 낙찰(2개사). 2025 제31회(서산)·2024 제30회(금산) 낙찰사 미확인." data-alio="미등재 — 지방자치단체(충청남도 당진시, ALIO 공운법상 공공기관 아님)" data-wd="미확인" data-search="2027 제33회 충청남도장애인체육대회 공개행사 연출대행 용역 (긴급) 충청남도 당진시 당진시 공고 제2026-3166호 (긴급) · 입찰대행: 당진시 / 계약주관: 당진시장애인체육회(보조사업자) · 사전규격 R26BD00310917 · 전 차수(R26BK01903372) 취소 후 재공고 R26BK01920471-000 기타 당진종합운동장 일원(충남 당진) — 2027-05-26~29, 개회식 05-27 18:00 · 발주·입찰대행 당진시 / 계약 당진시장애인체육회 🟡 검토 필요 지방 직찰 5억 이상(8.95억) · 단일 3억 이상 행사 실적 요건 · 공동도급 불허 · 전 차수 취소 후 재공고 2024: 미확인 (제30회 금산군, 추정 5.909억·일반경쟁) / 2025: 미확인 (제31회 서산시, 추정 5.909억·일반경쟁) / 2026: ㈜아이캔컴퍼니 (제32회 천안시, 2개사, 9.5169억)  ㈜아이캔컴퍼니 — 2026 제32회 천안 대회 9.6억 낙찰(2개사). 2025 제31회(서산)·2024 제30회(금산) 낙찰사 미확인. 미등재 — 지방자치단체(충청남도 당진시, ALIO 공운법상 공공기관 아님) 미확인 본공고 본공고 장애인체육대회 개회식 연출대행 충남 당진">
+          <td class="c-status"><span class="badge upcoming"><span class="state-dot"></span>접수 예정</span></td>
+          <td class="c-dday"><span class="dday ">D-12</span></td>
+          <td class="c-source"><span class="src"><span class="src-dot g2b"></span>나라장터</span></td>
+          <td class="c-name"><span class="name"><span class="kind-badge bid">본공고</span><span class="susp-badge warn">🟡 검토 필요</span>2027 제33회 충청남도장애인체육대회 공개행사 연출대행 용역 (긴급)</span><span class="name-sub"><span class="region-tag other">기타</span><span class="name-no">R26BK01920471-000</span><span class="taglist">#장애인체육대회 #개회식 #연출대행 #충남 #당진</span><span class="susp-signals warn">지방 직찰 5억 이상(8.95억) · 단일 3억 이상 행사 실적 요건 · 공동도급 불허 · 전 차수 취소 후 재공고</span></span></td>
+          <td class="c-agency">충청남도 당진시</td>
+          <td class="c-amount num"><span class="amt-label">추정</span>813,636,364원<span class="amt-sub">부가세 제외</span></td>
+          <td class="c-period"><span class="deadline">2027-01-04 (월) 17:00 방문 접수 (당진시청 1층 체육진흥과, 10:00~17:00) · 평가·개찰 01-07 13:00</span><span class="period">방문 01-04 10:00 ~ 17:00</span></td>
+          <td class="c-link"><a class="row-link" href="https://ai-bidscan.com/bid/R26BK01920471-000" target="_blank" rel="noopener" aria-label="2027 제33회 충청남도장애인체육대회 공개행사 연출대행 용역 (긴급) 공고 상세 페이지 열기"><span>상세</span><svg class="glyph" aria-hidden="true"><use href="#glyph-arrow-right"></use></svg></a></td>
+        </tr>
         <tr class="bid-row" data-kind="bid" data-kind-text="본공고" hidden tabindex="0" data-id="28" data-region="기타" data-region-detail="국가유산 방문코스 전역 (수요기관 국가유산진흥원 서울 강남)" data-status="open" data-status-text="지금 접수 중" data-dday="D-14" data-source="g2b" data-source-text="나라장터" data-amount="2636000000" data-budget="2899600000" data-price-label="추정가격" data-name="2027년 국가유산 방문코스 방문자 여권 투어 운영" data-agency="국가유산진흥원" data-no="R26BK01857660-000" data-period="2026-11-26 13:00 ~ 2027-01-06 10:00" data-deadline="2027-01-06T10:00:00+09:00" data-deadline-text="2027-01-06 (수) 10:00" data-note="전자입찰·일반경쟁·협상에 의한 계약(기술 90:가격 10), 기타자유업(행사대행업) 9901, 공동수급 불허. 등록 마감 2027-01-05 18:00, 개찰 2027-01-11 11:00. 과업장소: 국가유산 방문코스 전역. 용역기간 ~2027-12-29" data-url="https://tuchalkorea.com/bids/R26BK01857660-000" data-susp="warn" data-susp-label="🟡 검토 필요" data-susp-signals="전년 7개사 경쟁 · 2년 연속 동일 업체(앤다)" data-susp-history="2024: 미확인 / 2025: 주식회사 앤다 (18.4억원) / 2026: 주식회사 앤다 (7개사, 계약 24.0억원)" data-susp-reason="2025년 사업(2024-12-30 낙찰, 18.4억)과 2026년 사업(R25BK01177672, 7개사 참여, 계약 24.0억) 모두 주식회사 앤다 낙찰로 2년 연속 동일 업체이나, 전년도 7개사가 경쟁해 내정 단정 안 함. 비긴급·전자입찰·공고~마감 41일, 행사대행업(9901) 등록, 공동수급 불허. (과거 개찰 이력: 2025년(18.4억)·2026년(7개사, 계약 2,400,990,000원, 계약일 2026-12-11) 모두 주식회사 앤다 낙찰(2회 연속).)" data-badges="★ 위드컬처 2회+" data-owner="㈜앤다 2025·2026 2년 연속(2025 18.4억 → 2026 24.0억, 7개사). 진흥원(한국문화재재단 포함) 이벤트성 126건 707.7억 — ㈜아트카오스 7건 85.3억(금액 1위, 궁중문화축전·창덕궁 달빛기행 등 궁궐·궁중 행사 집중) / ㈜향앤에이엠에스 5건 38.11억(밤의 석조전 3년 연속·방문코스 거점프로그램 2년 연속) / ㈜비스킷타운 2건 10.08억(고궁음악회 2년 연속). 플랜디앤에이 7건 77.2억(건수 1위)." data-alio="미확인" data-wd="2024년 ‘세계유산축전 및 국가유산 미디어아트 통합 홍보 대행’ 5.3933억 수주(일반경쟁)" data-search="2027년 국가유산 방문코스 방문자 여권 투어 운영 국가유산진흥원 국가유산진흥원 공고 제2026-235호 R26BK01857660-000 기타 국가유산 방문코스 전역 (수요기관 국가유산진흥원 서울 강남) 🟡 검토 필요 전년 7개사 경쟁 · 2년 연속 동일 업체(앤다) 2024: 미확인 / 2025: 주식회사 앤다 (18.4억원) / 2026: 주식회사 앤다 (7개사, 계약 24.0억원) ★ 위드컬처 2회+ ㈜앤다 2025·2026 2년 연속(2025 18.4억 → 2026 24.0억, 7개사). 진흥원(한국문화재재단 포함) 이벤트성 126건 707.7억 — ㈜아트카오스 7건 85.3억(금액 1위, 궁중문화축전·창덕궁 달빛기행 등 궁궐·궁중 행사 집중) / ㈜향앤에이엠에스 5건 38.11억(밤의 석조전 3년 연속·방문코스 거점프로그램 2년 연속) / ㈜비스킷타운 2건 10.08억(고궁음악회 2년 연속). 플랜디앤에이 7건 77.2억(건수 1위). 미확인 2024년 ‘세계유산축전 및 국가유산 미디어아트 통합 홍보 대행’ 5.3933억 수주(일반경쟁) 본공고 본공고 투어 국가유산 운영대행">
           <td class="c-status"><span class="badge open"><span class="state-dot"></span>지금 접수 중</span></td>
           <td class="c-dday"><span class="dday ">D-14</span></td>
@@ -1187,11 +1257,11 @@ table.bids th.num { text-align: right; }
           <td class="c-period"><span class="deadline">2027-01-06 (수) 10:00</span><span class="period">접수 11-26 13:00 ~ 01-06 10:00</span></td>
           <td class="c-link"><a class="row-link" href="https://tuchalkorea.com/bids/R26BK01857660-000" target="_blank" rel="noopener" aria-label="2027년 국가유산 방문코스 방문자 여권 투어 운영 공고 상세 페이지 열기"><span>상세</span><svg class="glyph" aria-hidden="true"><use href="#glyph-arrow-right"></use></svg></a></td>
         </tr>
-        <tr class="bid-row" data-kind="bid" data-kind-text="본공고" tabindex="0" data-id="47" data-region="서울" data-region-detail="자살예방의 날 기념식 웨스틴조선호텔 서울 예정(2027-09-10) · 수요기관 한국생명존중희망재단(서울)" data-status="upcoming" data-status-text="접수 예정" data-dday="D-14" data-source="g2b" data-source-text="나라장터" data-amount="509090909" data-budget="560000000" data-price-label="추정가격" data-name="2027년 자살예방 홍보 운영" data-agency="한국생명존중희망재단" data-no="R26BK01917804-000" data-period="전자입찰·온라인 제안서 — 2026-12-24 10:00 ~ 2027-01-06 10:00 (참가등록 01-05 18:00)" data-deadline="2027-01-06T10:00:00+09:00" data-deadline-text="2027-01-06 (수) 10:00 (개찰 11:00)" data-note="긴급 입찰(회계연도 개시 전 계약, 예산 미확정 시 계약 효력 없음). 제한경쟁·협상에 의한 계약(기술 90:가격 10, 기술배점 90점의 85%=76.5점 이상 협상적격), 공동수급 불허. 자격: 기타자유업(행사대행업) 9901 + 중소기업·소상공인확인서 + 직접생산확인증명서 2종(기타행사기획및대행서비스 80141990·디자인서비스 82141502), 실적·지역 제한 없음. 과업(RFP: &#x27;오프라인 홍보 및 콘텐츠 제작&#x27;): 자살예방의 날 기념식(2027-09-10 웨스틴조선호텔 서울 예정), 민관협업 캠페인 3회(LG 트윈스 생명지킴데이 등), 전국 17개 시도 온정 캠페인(찾아가는 커피차), 사건기자 대상 세미나(11월) + SNS·유튜브 콘텐츠 제작·운영. 예산 내역: 오프라인 홍보 3.3억(59%) / 뉴미디어 0.8억 / 콘텐츠·평가 1.5억." data-url="https://ai-bidscan.com/bid/R26BK01917804-000" data-susp="normal" data-susp-label="🟢 정상" data-susp-signals="3년간 3사 교체 · 매년 4~9개사 경쟁 · 기술 90:가격 10" data-susp-history="2024: ㈜유브레인커뮤니케이션즈 (한국언론진흥재단 발주, 금액·참가수 미확인) / 2025: ㈜엔씨씨애드 (9개사, 2.8억 — 한국언론진흥재단 발주) / 2026: ㈜레인보우커뮤니케이션 (4개사, 4.431억)" data-susp-reason="전자입찰·공고~마감 16일(12-21→01-06, 긴급 — 연말연초 관행적 긴급 범위 10일 이상으로 초단기 아님). 제한경쟁·협상에 의한 계약(기술 90:가격 10, 기술 76.5점 이상 협상적격). 자격은 행사대행업(9901)+중소기업·소상공인확인서+직접생산확인증명서 2종(기타행사기획및대행서비스·디자인서비스)으로 표준 수준, 실적·지역 제한 없음, 공동수급 불허. 3년간 2024 ㈜유브레인커뮤니케이션즈 → 2025 ㈜엔씨씨애드(9개사, 2.8억) → 2026 ㈜레인보우커뮤니케이션(4개사, 4.431억)으로 매년 낙찰사가 바뀌고 4~9개사가 경쟁 — 고정 사업자 없음. 위드컬처는 2025-05-16 재단 ‘같이 살자, 같생 서포터즈 4기 운영’ 5,064만원 수의계약 거래 이력 보유. 오프라인 홍보 59%+온라인 콘텐츠 41% 복합 사업, 회계연도 개시 전 계약으로 예산 미확정 시 계약 효력 없음. (과거 개찰 이력: 2024년 한국언론진흥재단 발주(20240221188, 추정 4.5955억) ㈜유브레인커뮤니케이션즈 → 2025년 한국언론진흥재단 발주(R25BK00973838, 9개사·4개사 통과) ㈜엔씨씨애드 2.8억 → 2026년 한국생명존중희망재단 발주(R26BK01361497, 4개사) ㈜레인보우커뮤니케이션 443,100,000원 — 3년간 3사 전부 교체, 매년 4~9개사 경쟁.)" data-badges="★ 위드컬처" data-owner="한국생명존중희망재단 이벤트성 18건 12.1억 — 커넥티움 2건 2.1억(콘퍼런스, 유일 2건) 외 레인보우커뮤니케이션 4.43억·열림협동조합 0.76억·비전앤커뮤니케이션 0.71억·팀플기획 0.6억·가인기획 0.6억·위드컬처 0.506억·유브레인 0.5억 각 1건 — 단일 업체 독점 없음." data-alio="미확인" data-wd="2025-05-16 ‘같이 살자, 같생 서포터즈 4기 운영’ 5,064만원 수의계약" data-search="2027년 자살예방 홍보 운영 한국생명존중희망재단 한국생명존중희망재단 공고 제2026-037호 (긴급) R26BK01917804-000 서울 자살예방의 날 기념식 웨스틴조선호텔 서울 예정(2027-09-10) · 수요기관 한국생명존중희망재단(서울) 🟢 정상 3년간 3사 교체 · 매년 4~9개사 경쟁 · 기술 90:가격 10 2024: ㈜유브레인커뮤니케이션즈 (한국언론진흥재단 발주, 금액·참가수 미확인) / 2025: ㈜엔씨씨애드 (9개사, 2.8억 — 한국언론진흥재단 발주) / 2026: ㈜레인보우커뮤니케이션 (4개사, 4.431억) ★ 위드컬처 한국생명존중희망재단 이벤트성 18건 12.1억 — 커넥티움 2건 2.1억(콘퍼런스, 유일 2건) 외 레인보우커뮤니케이션 4.43억·열림협동조합 0.76억·비전앤커뮤니케이션 0.71억·팀플기획 0.6억·가인기획 0.6억·위드컬처 0.506억·유브레인 0.5억 각 1건 — 단일 업체 독점 없음. 미확인 2025-05-16 ‘같이 살자, 같생 서포터즈 4기 운영’ 5,064만원 수의계약 본공고 본공고 캠페인 기념식 홍보운영 공익캠페인">
+        <tr class="bid-row" data-kind="bid" data-kind-text="본공고" tabindex="0" data-id="47" data-region="서울" data-region-detail="자살예방의 날 기념식 웨스틴조선호텔 서울 예정(2027-09-10) · 수요기관 한국생명존중희망재단(서울)" data-status="upcoming" data-status-text="접수 예정" data-dday="D-14" data-source="g2b" data-source-text="나라장터" data-amount="509090909" data-budget="560000000" data-price-label="추정가격" data-name="2027년 자살예방 홍보 운영" data-agency="한국생명존중희망재단" data-no="R26BK01917804-000" data-period="전자입찰·온라인 제안서 — 2026-12-24 10:00 ~ 2027-01-06 10:00 (참가등록 01-05 18:00)" data-deadline="2027-01-06T10:00:00+09:00" data-deadline-text="2027-01-06 (수) 10:00 (개찰 11:00)" data-note="긴급 입찰(회계연도 개시 전 계약, 예산 미확정 시 계약 효력 없음). 제한경쟁·협상에 의한 계약(기술 90:가격 10, 기술배점 90점의 85%=76.5점 이상 협상적격), 공동수급 불허. 자격: 기타자유업(행사대행업) 9901 + 중소기업·소상공인확인서 + 직접생산확인증명서 2종(기타행사기획및대행서비스 80141990·디자인서비스 82141502), 실적·지역 제한 없음. 과업(RFP: &#x27;오프라인 홍보 및 콘텐츠 제작&#x27;): 자살예방의 날 기념식(2027-09-10 웨스틴조선호텔 서울 예정), 민관협업 캠페인 3회(LG 트윈스 생명지킴데이 등), 전국 17개 시도 온정 캠페인(찾아가는 커피차), 사건기자 대상 세미나(11월) + SNS·유튜브 콘텐츠 제작·운영. 예산 내역: 오프라인 홍보 3.3억(59%) / 뉴미디어 0.8억 / 콘텐츠·평가 1.5억." data-url="https://ai-bidscan.com/bid/R26BK01917804-000" data-susp="high" data-susp-label="🔴 패스" data-susp-signals="위드컬처 내부 피드백 — 발주처 대응 리스크(패스) · 3년간 3사 교체 · 매년 4~9개사 경쟁 · 기술 90:가격 10" data-susp-history="2024: ㈜유브레인커뮤니케이션즈 (한국언론진흥재단 발주, 금액·참가수 미확인) / 2025: ㈜엔씨씨애드 (9개사, 2.8억 — 한국언론진흥재단 발주) / 2026: ㈜레인보우커뮤니케이션 (4개사, 4.431억)" data-susp-reason="위드컬처 내부 피드백(2026-12-23): 2025년 수행 시 발주처 대응이 매우 안 좋아 담당자 전원 퇴사(&#x27;악명 높은 곳&#x27;) → 내부 패스. 3년 연속 낙찰사 교체가 단순 경쟁이 아닌 발주처 리스크에 기인함. — 전자입찰·공고~마감 16일(12-21→01-06, 긴급 — 연말연초 관행적 긴급 범위 10일 이상으로 초단기 아님). 제한경쟁·협상에 의한 계약(기술 90:가격 10, 기술 76.5점 이상 협상적격). 자격은 행사대행업(9901)+중소기업·소상공인확인서+직접생산확인증명서 2종(기타행사기획및대행서비스·디자인서비스)으로 표준 수준, 실적·지역 제한 없음, 공동수급 불허. 3년간 2024 ㈜유브레인커뮤니케이션즈 → 2025 ㈜엔씨씨애드(9개사, 2.8억) → 2026 ㈜레인보우커뮤니케이션(4개사, 4.431억)으로 매년 낙찰사가 바뀌고 4~9개사가 경쟁 — 고정 사업자 없음. 위드컬처는 2025-05-16 재단 ‘같이 살자, 같생 서포터즈 4기 운영’ 5,064만원 수의계약 거래 이력 보유. 오프라인 홍보 59%+온라인 콘텐츠 41% 복합 사업, 회계연도 개시 전 계약으로 예산 미확정 시 계약 효력 없음. (과거 개찰 이력: 2024년 한국언론진흥재단 발주(20240221188, 추정 4.5955억) ㈜유브레인커뮤니케이션즈 → 2025년 한국언론진흥재단 발주(R25BK00973838, 9개사·4개사 통과) ㈜엔씨씨애드 2.8억 → 2026년 한국생명존중희망재단 발주(R26BK01361497, 4개사) ㈜레인보우커뮤니케이션 443,100,000원 — 3년간 3사 전부 교체, 매년 4~9개사 경쟁.)" data-badges="★ 위드컬처" data-owner="한국생명존중희망재단 이벤트성 18건 12.1억 — 커넥티움 2건 2.1억(콘퍼런스, 유일 2건) 외 레인보우커뮤니케이션 4.43억·열림협동조합 0.76억·비전앤커뮤니케이션 0.71억·팀플기획 0.6억·가인기획 0.6억·위드컬처 0.506억·유브레인 0.5억 각 1건 — 단일 업체 독점 없음." data-alio="미확인" data-wd="2025-05-16 ‘같이 살자, 같생 서포터즈 4기 운영’ 5,064만원 수의계약" data-search="2027년 자살예방 홍보 운영 한국생명존중희망재단 한국생명존중희망재단 공고 제2026-037호 (긴급) R26BK01917804-000 서울 자살예방의 날 기념식 웨스틴조선호텔 서울 예정(2027-09-10) · 수요기관 한국생명존중희망재단(서울) 🔴 패스 위드컬처 내부 피드백 — 발주처 대응 리스크(패스) · 3년간 3사 교체 · 매년 4~9개사 경쟁 · 기술 90:가격 10 2024: ㈜유브레인커뮤니케이션즈 (한국언론진흥재단 발주, 금액·참가수 미확인) / 2025: ㈜엔씨씨애드 (9개사, 2.8억 — 한국언론진흥재단 발주) / 2026: ㈜레인보우커뮤니케이션 (4개사, 4.431억) ★ 위드컬처 한국생명존중희망재단 이벤트성 18건 12.1억 — 커넥티움 2건 2.1억(콘퍼런스, 유일 2건) 외 레인보우커뮤니케이션 4.43억·열림협동조합 0.76억·비전앤커뮤니케이션 0.71억·팀플기획 0.6억·가인기획 0.6억·위드컬처 0.506억·유브레인 0.5억 각 1건 — 단일 업체 독점 없음. 미확인 2025-05-16 ‘같이 살자, 같생 서포터즈 4기 운영’ 5,064만원 수의계약 본공고 본공고 캠페인 기념식 홍보운영 공익캠페인">
           <td class="c-status"><span class="badge upcoming"><span class="state-dot"></span>접수 예정</span></td>
           <td class="c-dday"><span class="dday ">D-14</span></td>
           <td class="c-source"><span class="src"><span class="src-dot g2b"></span>나라장터</span></td>
-          <td class="c-name"><span class="name"><span class="kind-badge bid">본공고</span><span class="susp-badge normal">🟢 정상</span>2027년 자살예방 홍보 운영</span><span class="name-sub"><span class="region-tag seoul">서울</span><span class="name-no">R26BK01917804-000</span><span class="taglist">#캠페인 #기념식 #홍보운영 #공익캠페인</span><span class="susp-signals normal">3년간 3사 교체 · 매년 4~9개사 경쟁 · 기술 90:가격 10</span></span></td>
+          <td class="c-name"><span class="name"><span class="kind-badge bid">본공고</span><span class="susp-badge high">🔴 패스</span>2027년 자살예방 홍보 운영</span><span class="name-sub"><span class="region-tag seoul">서울</span><span class="name-no">R26BK01917804-000</span><span class="taglist">#캠페인 #기념식 #홍보운영 #공익캠페인</span><span class="susp-signals high">위드컬처 내부 피드백 — 발주처 대응 리스크(패스) · 3년간 3사 교체 · 매년 4~9개사 경쟁 · 기술 90:가격 10</span></span></td>
           <td class="c-agency">한국생명존중희망재단</td>
           <td class="c-amount num"><span class="amt-label">추정</span>509,090,909원<span class="amt-sub">부가세 제외</span></td>
           <td class="c-period"><span class="deadline">2027-01-06 (수) 10:00 (개찰 11:00)</span><span class="period">접수 12-24 10:00 ~ 01-06 10:00</span></td>
@@ -1287,6 +1357,16 @@ table.bids th.num { text-align: right; }
           <td class="c-period"><span class="deadline">2027-01-12 (화) 10:00</span><span class="period">접수 12-02 16:00 ~ 01-12 10:00</span></td>
           <td class="c-link"><a class="row-link" href="https://tuchalkorea.com/bids/R26BK01873477-000" target="_blank" rel="noopener" aria-label="2027년 국가유산 방문코스 활성화 프로그램 운영 대행 공고 상세 페이지 열기"><span>상세</span><svg class="glyph" aria-hidden="true"><use href="#glyph-arrow-right"></use></svg></a></td>
         </tr>
+        <tr class="bid-row" data-kind="bid" data-kind-text="본공고" hidden tabindex="0" data-id="63" data-region="기타" data-region-detail="충청권역(대전·세종·충북·충남) — 웨비나 2027년 2월, 사전 선수단장 회의 2027-04-13~16 · 발주·평가 조직위원회(세종)" data-status="upcoming" data-status-text="접수 예정" data-dday="D-20" data-source="g2b" data-source-text="나라장터" data-amount="290909091" data-budget="320000000" data-price-label="추정가격" data-name="2027 충청권 하계세계대학경기대회 사전 선수단장 회의 대행 용역" data-agency="재단법인2027충청권하계세계대학경기대회조직위원회" data-no="R26BK01919928-000" data-period="전자입찰·온라인 제안서 — 2027-01-08 10:00 ~ 2027-01-12 10:00 (참가등록 01-11 18:00)" data-deadline="2027-01-12T10:00:00+09:00" data-deadline-text="2027-01-12 (화) 10:00 (개찰 17:00 · 발표평가 일시 미정·조직위 대회의실)" data-note="제한경쟁(중소기업자간 경쟁)·전자입찰·총액·단독이행·협상에 의한 계약(기술 90[정량 20·정성 70]:가격 10, 기술 85% 이상 협상적격), 공동계약 불허. 자격: 국제회의기획업 5720 + 직접생산확인증명서(국제행사기획및대행서비스 8014198901) + 중소기업 확인서. 정량: 전문인력 7·경영상태 6·사업수행실적 7(최근 3년 단일 8천만원 이상 국제행사 건수), 발표 30분(발표 20·질의 10)·PM 발표. 과업: ① 온라인 웨비나(2027년 2월 중 1일·2회, 약 50개국 100여 명) ② 사전 선수단장 회의(2027-04-13~16, 충청권역, 약 60개국 150여 명 — 대회 브리핑·FA별 회의·베뉴 투어·개회식·환영 만찬·VIP 의전·공항 영접). 계약기간 계약~2027-05-31. 발표평가는 조직위 대회의실(세종 한누리대로 411 6층)." data-url="https://ai-bidscan.com/bid/R26BK01919928-000" data-susp="normal" data-susp-label="🟢 정상" data-susp-signals="신규 1회성(제1회 대회) · 전자입찰 21일 · 국제회의기획업 5720·국제행사 직접생산 · 공동수급 불허" data-susp-history="2024: 해당 없음 (제1회 대회 신규 사업) / 2025: 해당 없음 / 2026: 해당 없음 (2027-04 행사)" data-susp-reason="2027 충청권 하계세계대학경기대회 사전 선수단장 회의 대행 — ① 온라인 웨비나(2027년 2월 중 1일·2회, 약 50개국 100여 명) ② 사전 선수단장 회의(2027-04-13~16, 충청권역, 약 60개국 150여 명 — 대회 브리핑·FA별 회의·베뉴 투어·개회식·환영 만찬·VIP 의전·공항 영접). 제1회 대회 신규 1회성 사업으로 전년도 이력 없음 → 🟢 정상. 제한경쟁(중소기업자간 경쟁)·전자입찰·총액·단독이행·협상에 의한 계약(기술 90[정량 20·정성 70]:가격 10, 기술 85% 이상 협상적격), 공동계약 불허. 자격: 국제회의기획업 5720 + 직접생산확인증명서(국제행사기획및대행서비스 8014198901) + 중소기업 확인서 — 표준 면허. 정량: 전문인력 7·경영상태 6·사업수행실적 7(최근 3년 단일 8천만원 이상 국제행사 건수), 발표 30분(발표 20·질의 10)·PM 발표. 공고 12-22 15:17 → 마감 2027-01-12 10:00(21일), 개찰 01-12 17:00. 계약기간 계약~2027-05-31. 사전규격 R26BD00315815의 본공고 전환. (과거 개찰 이력: 동일 사업 이력 없음 — 제1회 대회(2027) 신규 사업. 참고: 2025 제106회 전국체육대회(부산시) 성화 채화·봉송 R25BK00701093(추정 5.27억, 제한경쟁) 등 유사 국제·전국 규모 대회 대행 발주 사례 존재.)" data-badges="" data-owner="미확인 — 2027 충청권 하계세계대학경기대회 조직위원회의 사전 선수단장 회의 첫 발주(제1회 대회)." data-alio="미확인" data-wd="미확인" data-search="2027 충청권 하계세계대학경기대회 사전 선수단장 회의 대행 용역 재단법인2027충청권하계세계대학경기대회조직위원회 공고 제2026-56호 (긴급) · 사전규격 R26BD00315815 본공고 전환 R26BK01919928-000 기타 충청권역(대전·세종·충북·충남) — 웨비나 2027년 2월, 사전 선수단장 회의 2027-04-13~16 · 발주·평가 조직위원회(세종) 🟢 정상 신규 1회성(제1회 대회) · 전자입찰 21일 · 국제회의기획업 5720·국제행사 직접생산 · 공동수급 불허 2024: 해당 없음 (제1회 대회 신규 사업) / 2025: 해당 없음 / 2026: 해당 없음 (2027-04 행사)  미확인 — 2027 충청권 하계세계대학경기대회 조직위원회의 사전 선수단장 회의 첫 발주(제1회 대회). 미확인 미확인 본공고 본공고 선수단장회의 국제행사 웨비나 하계세계대학경기대회">
+          <td class="c-status"><span class="badge upcoming"><span class="state-dot"></span>접수 예정</span></td>
+          <td class="c-dday"><span class="dday ">D-20</span></td>
+          <td class="c-source"><span class="src"><span class="src-dot g2b"></span>나라장터</span></td>
+          <td class="c-name"><span class="name"><span class="kind-badge bid">본공고</span><span class="susp-badge normal">🟢 정상</span>2027 충청권 하계세계대학경기대회 사전 선수단장 회의 대행 용역</span><span class="name-sub"><span class="region-tag other">기타</span><span class="name-no">R26BK01919928-000</span><span class="taglist">#선수단장회의 #국제행사 #웨비나 #하계세계대학경기대회</span><span class="susp-signals normal">신규 1회성(제1회 대회) · 전자입찰 21일 · 국제회의기획업 5720·국제행사 직접생산 · 공동수급 불허</span></span></td>
+          <td class="c-agency">재단법인2027충청권하계세계대학경기대회조직위원회</td>
+          <td class="c-amount num"><span class="amt-label">추정</span>290,909,091원<span class="amt-sub">부가세 제외</span></td>
+          <td class="c-period"><span class="deadline">2027-01-12 (화) 10:00 (개찰 17:00 · 발표평가 일시 미정·조직위 대회의실)</span><span class="period">접수 01-08 10:00 ~ 01-12 10:00</span></td>
+          <td class="c-link"><a class="row-link" href="https://ai-bidscan.com/bid/R26BK01919928-000" target="_blank" rel="noopener" aria-label="2027 충청권 하계세계대학경기대회 사전 선수단장 회의 대행 용역 공고 상세 페이지 열기"><span>상세</span><svg class="glyph" aria-hidden="true"><use href="#glyph-arrow-right"></use></svg></a></td>
+        </tr>
         <tr class="bid-row" data-kind="bid" data-kind-text="본공고" tabindex="0" data-id="32" data-region="서울" data-region-detail="여의도공원 문화의 마당 일대 및 한강공원 마라톤 코스 (2027-03-13) · 발주 (주)한국거래소 서울사옥" data-status="open" data-status-text="지금 접수 중" data-dday="D-20" data-source="g2b" data-source-text="나라장터" data-amount="709090909" data-budget="780000000" data-price-label="추정가격" data-name="제18회 금융투자인 마라톤 대회(2027 Bulls Race) 대행 용역" data-agency="(주)한국거래소" data-no="R26BK01864288-000" data-period="전자입찰 — 2026-11-30 18:00 ~ 2027-01-12 14:00 (참가신청 마감 2027-01-11 14:00)" data-deadline="2027-01-12T14:00:00+09:00" data-deadline-text="2027-01-12 (화) 14:00 (개찰 15:00)" data-note="전자입찰·제한경쟁·협상에 의한 계약(기술 90:가격 10), 공동수급 불허. 자격: 최근 3년간 단일 건 2억원(부가세 포함) 이상 마라톤대회 종합대행(10km 이상 종목 포함) 실적 + 한국거래소 서울사옥(여의도) 내 사무국 상주 가능한 업체(3인 이상). 행사: 2027-03-13(토) 07:30~11:00 여의도공원 문화의 마당 일대 및 한강공원 마라톤 코스(3개 코스). 사업기간 ~2027-04-30(결과보고·정산)." data-url="https://tuchalkorea.com/bids/R26BK01864288-000" data-susp="warn" data-susp-label="🟡 검토 필요" data-susp-signals="전년 4개사 경쟁 · 마라톤 실적·사옥 상주 조건" data-susp-history="2024: 미확인 / 2025: 미확인 / 2026: 주식회사 아트카오스 (4개사, 8.3억원)" data-susp-reason="서울 여의도(2027-03-13) 마라톤 대행, 전자입찰·제한경쟁·협상에 의한 계약(기술 90:가격 10), 공고~마감 43일(11-30→01-12), 마감~행사 60일. 자격: 최근 3년 단일 2억원 이상 마라톤대회 종합대행(10km 포함) 실적 + 한국거래소 서울사옥(여의도) 내 사무국 상주 가능한 업체(3인 이상), 공동수급 불허. 전년도(제17회) 4개사가 경쟁한 연례 사업이고, 마라톤 특화 실적·사옥 상주 조건은 충족 여부 확인 필요. (과거 개찰 이력: 2026년 제17회 사업(R25BK01165169, 2026-01-07 개찰)은 4개사 참여, 주식회사 아트카오스 낙찰(8.3억원, 2위 런코리아·3·4위 협상평가부적격). 2025년 이전 이력은 미확인.)" data-badges="" data-owner="미확인" data-alio="미확인" data-wd="미확인" data-search="제18회 금융투자인 마라톤 대회(2027 Bulls Race) 대행 용역 (주)한국거래소 한국거래소 공고 한소공고 제2026-121호 R26BK01864288-000 서울 여의도공원 문화의 마당 일대 및 한강공원 마라톤 코스 (2027-03-13) · 발주 (주)한국거래소 서울사옥 🟡 검토 필요 전년 4개사 경쟁 · 마라톤 실적·사옥 상주 조건 2024: 미확인 / 2025: 미확인 / 2026: 주식회사 아트카오스 (4개사, 8.3억원)  미확인 미확인 미확인 본공고 본공고 마라톤 스포츠행사 행사대행">
           <td class="c-status"><span class="badge open"><span class="state-dot"></span>지금 접수 중</span></td>
           <td class="c-dday"><span class="dday ">D-20</span></td>
@@ -1307,6 +1387,26 @@ table.bids th.num { text-align: right; }
           <td class="c-period"><span class="deadline">2027-01-12 (화) 16:00 방문 접수 (완도군청, 13:00~16:00)</span><span class="period">방문 01-12 13:00 ~ 16:00</span></td>
           <td class="c-link"><a class="row-link" href="https://ai-bidscan.com/bid/R26BK01918495-000" target="_blank" rel="noopener" aria-label="2027 청산도 슬로걷기축제 기획 및 운영 대행 용역(협상에 의한 계약) 공고 상세 페이지 열기"><span>상세</span><svg class="glyph" aria-hidden="true"><use href="#glyph-arrow-right"></use></svg></a></td>
         </tr>
+        <tr class="bid-row" data-kind="bid" data-kind-text="본공고" hidden tabindex="0" data-id="65" data-region="기타" data-region-detail="광안리해변 및 수영사적공원 일원(부산 수영구) — 2027-05-14~16 · 발주 부산광역시 수영구(축제위원회) · 지역제한: 부산 본점" data-status="upcoming" data-status-text="접수 예정" data-dday="D-20" data-source="g2b" data-source-text="나라장터" data-amount="211818182" data-budget="233000000" data-price-label="추정가격" data-name="제25회 광안리어방축제 일반행사 대행 용역" data-agency="부산광역시 수영구" data-no="R26BK01920415-000" data-period="직찰·방문 접수 — 2027-01-12 10:00 ~ 17:00 (제안서·가격제안서 직접 제출)" data-deadline="2027-01-12T17:00:00+09:00" data-deadline-text="2027-01-12 (화) 17:00 방문 접수 (수영구청 3층 문화예술과, 10:00~17:00) · 평가 01-15 14:00" data-note="제한경쟁(지역제한·중소기업제한)·직찰·협상에 의한 계약(기술 90[정량 20·정성 70]:가격 10, 70점 이상), 공동수급·제3자 재용역 불허. 자격: 공고일 180일 전부터 입찰일까지 법인등기부상 본점 소재지가 부산광역시(부산 지역제한) + 9901 + 축제기획 및 대행서비스(9015189001) 직접생산확인증명서 + 중소기업 확인서. 과업: 제25회 광안리어방축제 일반행사 대행 — 2027-05-14~16(3일간) 광안리해변 및 수영사적공원 일원, 축제장 조성·축제프로그램 기획·진행, 용역기간 계약~2027-06-15. 발주 수영구축제위원회(수영구 문화예술과 051-610-4212). 제안서 평가 2027-01-15 14:00 수영구청." data-url="https://ai-bidscan.com/bid/R26BK01920415-000" data-susp="high" data-susp-label="🔴 패스" data-susp-signals="타 시도 지역제한(부산 본점 180일+) · 공동수급 불허·직찰 · 전 차수 취소 후 재공고" data-susp-history="2024: 미확인 (제22회, 추정 2.045억·지역제한) / 2025: 미확인 (제23회, 추정 2.045억·지역제한) / 2026: 미확인 (제24회, 추정 2.091억·지역제한)" data-susp-reason="제25회 광안리어방축제 일반행사 대행(2027-05-14~16 광안리해변·수영사적공원). 제한경쟁(지역제한·중소기업제한)·직찰·협상에 의한 계약(기술 90[정량 20·정성 70]:가격 10, 70점 이상), 공동수급·제3자 재용역 불허. 자격: 공고일 180일 전부터 입찰일까지 법인등기부상 본점 소재지가 부산광역시 + 9901 + 축제기획 및 대행서비스(9015189001) 직접생산확인증명서 + 중소기업 확인서 — 서울 소재 업체는 입찰 불가한 부산 지역제한 공고 → 🔴 패스. 예산 2.33억(추정 2.118억), 제안서 접수 2027-01-12 10:00~17:00 수영구청 3층 문화예술과 방문, 평가 2027-01-15 14:00. 12-15 공고(R26BK01898749, 001차) 취소 후 12-22 재공고. (과거 개찰 이력: 2024 제22회(20231228864, 추정 2.045억)·2025 제23회(20241236053, 추정 2.045억)·2026 제24회(R25BK01242570, 추정 2.091억·배정 2.3억) 모두 수영구 제한경쟁(지역제한·부산 본점) 발주 — 낙찰사 미확인(부산 지역업체만 참여).)" data-badges="" data-owner="미확인 — 2024~2026 회차 모두 부산 지역제한(본점 부산) 발주로 낙찰사 미조회." data-alio="미등재 — 지방자치단체(부산광역시 수영구, ALIO 공운법상 공공기관 아님)" data-wd="미확인" data-search="제25회 광안리어방축제 일반행사 대행 용역 부산광역시 수영구 수영구 공고 제2026-1602호 · 사전규격 R26BD00316937 · 전 차수(R26BK01898749) 취소 후 재공고 R26BK01920415-000 기타 광안리해변 및 수영사적공원 일원(부산 수영구) — 2027-05-14~16 · 발주 부산광역시 수영구(축제위원회) · 지역제한: 부산 본점 🔴 패스 타 시도 지역제한(부산 본점 180일+) · 공동수급 불허·직찰 · 전 차수 취소 후 재공고 2024: 미확인 (제22회, 추정 2.045억·지역제한) / 2025: 미확인 (제23회, 추정 2.045억·지역제한) / 2026: 미확인 (제24회, 추정 2.091억·지역제한)  미확인 — 2024~2026 회차 모두 부산 지역제한(본점 부산) 발주로 낙찰사 미조회. 미등재 — 지방자치단체(부산광역시 수영구, ALIO 공운법상 공공기관 아님) 미확인 본공고 본공고 광안리어방축제 축제 행사대행 부산">
+          <td class="c-status"><span class="badge upcoming"><span class="state-dot"></span>접수 예정</span></td>
+          <td class="c-dday"><span class="dday ">D-20</span></td>
+          <td class="c-source"><span class="src"><span class="src-dot g2b"></span>나라장터</span></td>
+          <td class="c-name"><span class="name"><span class="kind-badge bid">본공고</span><span class="susp-badge high">🔴 패스</span>제25회 광안리어방축제 일반행사 대행 용역</span><span class="name-sub"><span class="region-tag other">기타</span><span class="name-no">R26BK01920415-000</span><span class="taglist">#광안리어방축제 #축제 #행사대행 #부산</span><span class="susp-signals high">타 시도 지역제한(부산 본점 180일+) · 공동수급 불허·직찰 · 전 차수 취소 후 재공고</span></span></td>
+          <td class="c-agency">부산광역시 수영구</td>
+          <td class="c-amount num"><span class="amt-label">추정</span>211,818,182원<span class="amt-sub">부가세 제외</span></td>
+          <td class="c-period"><span class="deadline">2027-01-12 (화) 17:00 방문 접수 (수영구청 3층 문화예술과, 10:00~17:00) · 평가 01-15 14:00</span><span class="period">방문 01-12 10:00 ~ 17:00</span></td>
+          <td class="c-link"><a class="row-link" href="https://ai-bidscan.com/bid/R26BK01920415-000" target="_blank" rel="noopener" aria-label="제25회 광안리어방축제 일반행사 대행 용역 공고 상세 페이지 열기"><span>상세</span><svg class="glyph" aria-hidden="true"><use href="#glyph-arrow-right"></use></svg></a></td>
+        </tr>
+        <tr class="bid-row" data-kind="bid" data-kind-text="본공고" hidden tabindex="0" data-id="66" data-region="기타" data-region-detail="광안리해변 및 수영사적공원 일원(부산 수영구) — 2027-05-14~16 · 발주 부산광역시 수영구(축제위원회) · 지역제한: 부산 본점" data-status="upcoming" data-status-text="접수 예정" data-dday="D-20" data-source="g2b" data-source-text="나라장터" data-amount="200000000" data-budget="220000000" data-price-label="추정가격" data-name="제25회 광안리어방축제 어방민속마을 조성 및 운영 대행 용역" data-agency="부산광역시 수영구" data-no="R26BK01920481-000" data-period="직찰·방문 접수 — 2027-01-12 10:00 ~ 17:00 (제안서·가격제안서 직접 제출)" data-deadline="2027-01-12T17:00:00+09:00" data-deadline-text="2027-01-12 (화) 17:00 방문 접수 (수영구청 3층 문화예술과, 10:00~17:00) · 평가 01-15 14:00" data-note="제한경쟁(지역제한·중소기업제한)·직찰·협상에 의한 계약(기술 90[정량 20·정성 70]:가격 10, 70점 이상), 공동수급 불허. 자격: 공고일 180일 전부터 입찰일까지 법인등기부상 본점 소재지가 부산광역시(부산 지역제한) + 무대디자인·인테리어 등 종목 사업자등록 + 9901 + 축제기획 및 대행서비스(9015189001) 직접생산확인증명서 + 중소기업 확인서. 과업: 제25회 광안리어방축제 어방민속마을 조성 및 운영 대행 — 2027-05-14~16 광안리해변 및 수영사적공원 일원, 조선시대 전통 어촌마을·수군병영 재현, 전시·체험 프로그램 운영, 용역기간 계약~2027-06-15. 발주 수영구축제위원회." data-url="https://ai-bidscan.com/bid/R26BK01920481-000" data-susp="high" data-susp-label="🔴 패스" data-susp-signals="타 시도 지역제한(부산 본점 180일+) · 공동수급 불허·직찰 · 전 차수 취소 후 재공고" data-susp-history="2024: 미확인 (제22회, 추정 1.182억·지역제한) / 2025: 미확인 (제23회, 추정 2.0억·지역제한) / 2026: 미확인 (제24회, 추정 2.0억·지역제한)" data-susp-reason="제25회 광안리어방축제 어방민속마을 조성 및 운영 대행(2027-05-14~16 광안리해변·수영사적공원 — 조선시대 어촌마을·수군병영 재현, 전시·체험 프로그램). 제한경쟁(지역제한·중소기업제한)·직찰·협상에 의한 계약(기술 90[정량 20·정성 70]:가격 10, 70점 이상), 공동수급 불허. 자격: 공고일 180일 전부터 입찰일까지 법인등기부상 본점 소재지가 부산광역시 + 무대디자인·인테리어 등 종목 사업자등록 + 9901 + 축제기획 및 대행서비스(9015189001) 직접생산확인증명서 + 중소기업 확인서 — 부산 지역제한 공고 → 🔴 패스. 예산 2.2억(추정 2.0억), 제안서 접수 2027-01-12 10:00~17:00 수영구청 방문, 평가 2027-01-15 14:00. 12-15 공고(R26BK01899002, 001차) 취소 후 12-22 재공고. (과거 개찰 이력: 2024 제22회(20231228914, 추정 1.182억 — 2억 미만)·2025 제23회(20241236030, 추정 2.0억)·2026 제24회(R25BK01243200, 추정 2.0억) 모두 수영구 제한경쟁(지역제한) 발주 — 낙찰사 미확인.)" data-badges="" data-owner="미확인 — 2024~2026 회차 모두 부산 지역제한(본점 부산) 발주로 낙찰사 미조회." data-alio="미등재 — 지방자치단체(부산광역시 수영구, ALIO 공운법상 공공기관 아님)" data-wd="미확인" data-search="제25회 광안리어방축제 어방민속마을 조성 및 운영 대행 용역 부산광역시 수영구 수영구 공고 제2026-1603호 · 사전규격 R26BD00316934 · 전 차수(R26BK01899002) 취소 후 재공고 R26BK01920481-000 기타 광안리해변 및 수영사적공원 일원(부산 수영구) — 2027-05-14~16 · 발주 부산광역시 수영구(축제위원회) · 지역제한: 부산 본점 🔴 패스 타 시도 지역제한(부산 본점 180일+) · 공동수급 불허·직찰 · 전 차수 취소 후 재공고 2024: 미확인 (제22회, 추정 1.182억·지역제한) / 2025: 미확인 (제23회, 추정 2.0억·지역제한) / 2026: 미확인 (제24회, 추정 2.0억·지역제한)  미확인 — 2024~2026 회차 모두 부산 지역제한(본점 부산) 발주로 낙찰사 미조회. 미등재 — 지방자치단체(부산광역시 수영구, ALIO 공운법상 공공기관 아님) 미확인 본공고 본공고 광안리어방축제 어방민속마을 축제 부산">
+          <td class="c-status"><span class="badge upcoming"><span class="state-dot"></span>접수 예정</span></td>
+          <td class="c-dday"><span class="dday ">D-20</span></td>
+          <td class="c-source"><span class="src"><span class="src-dot g2b"></span>나라장터</span></td>
+          <td class="c-name"><span class="name"><span class="kind-badge bid">본공고</span><span class="susp-badge high">🔴 패스</span>제25회 광안리어방축제 어방민속마을 조성 및 운영 대행 용역</span><span class="name-sub"><span class="region-tag other">기타</span><span class="name-no">R26BK01920481-000</span><span class="taglist">#광안리어방축제 #어방민속마을 #축제 #부산</span><span class="susp-signals high">타 시도 지역제한(부산 본점 180일+) · 공동수급 불허·직찰 · 전 차수 취소 후 재공고</span></span></td>
+          <td class="c-agency">부산광역시 수영구</td>
+          <td class="c-amount num"><span class="amt-label">추정</span>200,000,000원<span class="amt-sub">부가세 제외</span></td>
+          <td class="c-period"><span class="deadline">2027-01-12 (화) 17:00 방문 접수 (수영구청 3층 문화예술과, 10:00~17:00) · 평가 01-15 14:00</span><span class="period">방문 01-12 10:00 ~ 17:00</span></td>
+          <td class="c-link"><a class="row-link" href="https://ai-bidscan.com/bid/R26BK01920481-000" target="_blank" rel="noopener" aria-label="제25회 광안리어방축제 어방민속마을 조성 및 운영 대행 용역 공고 상세 페이지 열기"><span>상세</span><svg class="glyph" aria-hidden="true"><use href="#glyph-arrow-right"></use></svg></a></td>
+        </tr>
         <tr class="bid-row" data-kind="bid" data-kind-text="본공고" tabindex="0" data-id="4" data-region="서울" data-region-detail="경복궁·광화문·인사동 일원 (서울 종로구)" data-status="open" data-status-text="지금 접수 중" data-dday="D-21" data-source="g2b" data-source-text="나라장터" data-amount="1190100000" data-budget="1309110000" data-price-label="추정가격" data-name="2027년 수문장 교대의식 행사 운영 대행" data-agency="국가유산진흥원" data-no="R26BK01872194-000" data-period="2026-12-02 11:00 ~ 2027-01-13 10:00" data-deadline="2027-01-13T10:00:00+09:00" data-deadline-text="2027-01-13 (수) 10:00" data-note="등록 마감 2027-01-12 18:00, 개찰 2027-01-15 15:00" data-url="https://tuchalkorea.com/bids/R26BK01872194-000" data-susp="warn" data-susp-label="🟡 검토 필요" data-susp-signals="전년 4개사 경쟁 · 2년 연속 동일 업체(엠케이프로모션)" data-susp-history="2024: 미확인 / 2025: 주식회사 엠케이프로모션 (2개사, 9.659억원) / 2026: 주식회사 엠케이프로모션 (4개사, 8.316억원)" data-susp-reason="2026년 사업(R25BK01187449)은 4개사 참여, 주식회사 엠케이프로모션 낙찰(8.316억원), 2025년 사업은 2개사 참여·같은 업체 낙찰(9.659억원) — 2년 연속 동일 업체이나 전년도 4개사가 경쟁했으므로 내정 단정 대신 조건 확인. 전자입찰·공고~마감 42일, 행사대행업(9901) 등록, 공동수급 불허. 국가유산진흥원 이벤트성 최다 수주는 ㈜아트카오스(7건 85.3억)이나 전부 궁궐·궁중 행사(궁중문화축전·창덕궁 달빛기행 등)에 집중돼 수문장 교대의식 수주는 확인되지 않음 — 2년 연속 동일 업체·진흥원 텃밭 주의. (과거 개찰 이력: 2025년(2개사) → 2026년(4개사) 모두 주식회사 엠케이프로모션 낙찰(2회 연속, 9.659억원·8.316억원). 진흥원 이벤트성 최다 업체는 ㈜아트카오스(7건 85.3억 — 궁궐·궁중 행사 집중)이나 수문장 교대의식 수주 이력은 확인되지 않음.)" data-badges="★ 위드컬처 터줏대감" data-owner="2025·2026년 ㈜엠케이프로모션 2년 연속(2025 9.659억·2개사, 2026 8.316억·4개사). 진흥원(한국문화재재단 포함) 이벤트성 126건 707.7억 — ㈜아트카오스 7건 85.3억(금액 1위, 궁중문화축전·창덕궁 달빛기행 등 궁궐·궁중 행사 집중) / ㈜향앤에이엠에스 5건 38.11억(밤의 석조전 3년 연속·방문코스 거점프로그램 2년 연속) / ㈜비스킷타운 2건 10.08억(고궁음악회 2년 연속). 플랜디앤에이 7건 77.2억(건수 1위). — 아트카오스의 수문장 교대의식 수주는 확인되지 않음." data-alio="미확인" data-wd="2024년 ‘세계유산축전 및 국가유산 미디어아트 통합 홍보 대행’ 5.3933억 수주(일반경쟁)" data-search="2027년 수문장 교대의식 행사 운영 대행 국가유산진흥원  R26BK01872194-000 서울 경복궁·광화문·인사동 일원 (서울 종로구) 🟡 검토 필요 전년 4개사 경쟁 · 2년 연속 동일 업체(엠케이프로모션) 2024: 미확인 / 2025: 주식회사 엠케이프로모션 (2개사, 9.659억원) / 2026: 주식회사 엠케이프로모션 (4개사, 8.316억원) ★ 위드컬처 터줏대감 2025·2026년 ㈜엠케이프로모션 2년 연속(2025 9.659억·2개사, 2026 8.316억·4개사). 진흥원(한국문화재재단 포함) 이벤트성 126건 707.7억 — ㈜아트카오스 7건 85.3억(금액 1위, 궁중문화축전·창덕궁 달빛기행 등 궁궐·궁중 행사 집중) / ㈜향앤에이엠에스 5건 38.11억(밤의 석조전 3년 연속·방문코스 거점프로그램 2년 연속) / ㈜비스킷타운 2건 10.08억(고궁음악회 2년 연속). 플랜디앤에이 7건 77.2억(건수 1위). — 아트카오스의 수문장 교대의식 수주는 확인되지 않음. 미확인 2024년 ‘세계유산축전 및 국가유산 미디어아트 통합 홍보 대행’ 5.3933억 수주(일반경쟁) 본공고 본공고 행사대행 전통문화">
           <td class="c-status"><span class="badge open"><span class="state-dot"></span>지금 접수 중</span></td>
           <td class="c-dday"><span class="dday ">D-21</span></td>
@@ -1316,6 +1416,16 @@ table.bids th.num { text-align: right; }
           <td class="c-amount num"><span class="amt-label">추정</span>1,190,100,000원</td>
           <td class="c-period"><span class="deadline">2027-01-13 (수) 10:00</span><span class="period">접수 12-02 11:00 ~ 01-13 10:00</span></td>
           <td class="c-link"><a class="row-link" href="https://tuchalkorea.com/bids/R26BK01872194-000" target="_blank" rel="noopener" aria-label="2027년 수문장 교대의식 행사 운영 대행 공고 상세 페이지 열기"><span>상세</span><svg class="glyph" aria-hidden="true"><use href="#glyph-arrow-right"></use></svg></a></td>
+        </tr>
+        <tr class="bid-row" data-kind="bid" data-kind-text="본공고" hidden tabindex="0" data-id="62" data-region="기타" data-region-detail="충청권 4개 시·도(대전·세종·충북·충남) — 2027-08-01~12 하계세계대학경기대회 성화 채화·봉송 · 발주 조직위원회(세종) · 공고기관 조달청" data-status="upcoming" data-status-text="접수 예정" data-dday="D-21" data-source="g2b" data-source-text="나라장터" data-amount="723636364" data-budget="796000000" data-price-label="추정가격" data-name="2027 충청권 하계세계대학경기대회 성화 채화 및 봉송 운영 대행용역" data-agency="재단법인2027충청권하계세계대학경기대회조직위원회" data-no="R26BK01921207-000" data-period="전자입찰·온라인 제안서 — 2027-01-11 10:00 ~ 2027-01-13 10:00 (참가등록·공동수급협정 01-12 18:00)" data-deadline="2027-01-13T10:00:00+09:00" data-deadline-text="2027-01-13 (수) 10:00 (개찰 11:00 · 온라인 발표평가 01-18 13:00)" data-note="제한경쟁(총액)·전자입찰·협상에 의한 계약(기술 90:가격 10, 기술 85% 이상 협상적격), 공동수급(공동이행·5개사 이내·구성원별 10% 이상) 허용, 하도급 사전승인. 자격: 기타자유업(행사대행업) 9901 + 직접생산확인증명서(기타행사기획및대행서비스 8014199001) + 중소기업·소상공인 확인서(실적·지역 제한 없음). 과업: 2027 충청권 하계세계대학경기대회(2027-08-01~12, 충청권 4개 시·도, 150개국 15,000여 명, 18개 종목) 성화 채화 및 봉송 운영 대행 — 구체 과업내용서는 공고문에 미첨부(발주처 성화봉송팀 044-960-5856). 온라인 화상 발표평가 2027-01-18 13:00. 납품기한 2027-08-31." data-url="https://ai-bidscan.com/bid/R26BK01921207-000" data-susp="normal" data-susp-label="🟢 정상" data-susp-signals="신규 1회성(제1회 대회) · 전자입찰 21일 · 공동이행 허용(최대 5개사) · 긴급공고 표기(21일)" data-susp-history="2024: 해당 없음 (제1회 대회 신규 사업) / 2025: 해당 없음 / 2026: 해당 없음 (2027-08 대회)" data-susp-reason="2027 충청권 하계세계대학경기대회(2027-08-01~12, 대전·세종·충북·충남, 150개국 15,000여 명, 18개 종목) 성화 채화 및 봉송 운영 대행. 제1회 대회 신규 1회성 사업으로 전년도 동일 사업·낙찰 이력 없음 → 🟢 정상. 조달청 계약(수요기관 조직위원회), 제한경쟁(총액)·전자입찰·협상에 의한 계약(기술 90:가격 10, 기술 85% 이상 협상적격), 공동수급(공동이행·5개사 이내·구성원별 10% 이상) 허용, 하도급 사전승인. 자격: 기타자유업(행사대행업) 9901 + 직접생산확인증명서(기타행사기획및대행서비스 8014199001) + 중소기업·소상공인 확인서 — 실적·지역 제한 없음, 표준 면허. 공고 12-23 13:55 → 마감 2027-01-13 10:00(약 21일), 개찰 01-13 11:00, 온라인 화상 발표평가 2027-01-18 13:00. 납품기한 2027-08-31. 사전규격 R26BD00306884의 본공고 전환. (과거 개찰 이력: 동일 사업 이력 없음 — 2027 충청권 하계세계대학경기대회(제1회·신규) 2027-08-01~12 개최. 사전규격 R26BD00306884의 본공고 전환. 참고(별개 사업): 2025 제106회 전국체육대회(부산시) 성화 채화 및 봉송 운영 대행 R25BK00701093(추정 5.27억, 제한경쟁).)" data-badges="" data-owner="미확인 — 2027 충청권 하계세계대학경기대회 조직위원회의 성화 채화·봉송 첫 발주(제1회 대회)." data-alio="미확인" data-wd="미확인" data-search="2027 충청권 하계세계대학경기대회 성화 채화 및 봉송 운영 대행용역 재단법인2027충청권하계세계대학경기대회조직위원회 공고기관: 조달청 · 사전규격 R26BD00306884 본공고 전환 · 긴급공고 표기 R26BK01921207-000 기타 충청권 4개 시·도(대전·세종·충북·충남) — 2027-08-01~12 하계세계대학경기대회 성화 채화·봉송 · 발주 조직위원회(세종) · 공고기관 조달청 🟢 정상 신규 1회성(제1회 대회) · 전자입찰 21일 · 공동이행 허용(최대 5개사) · 긴급공고 표기(21일) 2024: 해당 없음 (제1회 대회 신규 사업) / 2025: 해당 없음 / 2026: 해당 없음 (2027-08 대회)  미확인 — 2027 충청권 하계세계대학경기대회 조직위원회의 성화 채화·봉송 첫 발주(제1회 대회). 미확인 미확인 본공고 본공고 성화봉송 하계세계대학경기대회 충청권 행사대행">
+          <td class="c-status"><span class="badge upcoming"><span class="state-dot"></span>접수 예정</span></td>
+          <td class="c-dday"><span class="dday ">D-21</span></td>
+          <td class="c-source"><span class="src"><span class="src-dot g2b"></span>나라장터</span></td>
+          <td class="c-name"><span class="name"><span class="kind-badge bid">본공고</span><span class="susp-badge normal">🟢 정상</span>2027 충청권 하계세계대학경기대회 성화 채화 및 봉송 운영 대행용역</span><span class="name-sub"><span class="region-tag other">기타</span><span class="name-no">R26BK01921207-000</span><span class="taglist">#성화봉송 #하계세계대학경기대회 #충청권 #행사대행</span><span class="susp-signals normal">신규 1회성(제1회 대회) · 전자입찰 21일 · 공동이행 허용(최대 5개사) · 긴급공고 표기(21일)</span></span></td>
+          <td class="c-agency">재단법인2027충청권하계세계대학경기대회조직위원회</td>
+          <td class="c-amount num"><span class="amt-label">추정</span>723,636,364원<span class="amt-sub">부가세 제외</span></td>
+          <td class="c-period"><span class="deadline">2027-01-13 (수) 10:00 (개찰 11:00 · 온라인 발표평가 01-18 13:00)</span><span class="period">접수 01-11 10:00 ~ 01-13 10:00</span></td>
+          <td class="c-link"><a class="row-link" href="https://ai-bidscan.com/bid/R26BK01921207-000" target="_blank" rel="noopener" aria-label="2027 충청권 하계세계대학경기대회 성화 채화 및 봉송 운영 대행용역 공고 상세 페이지 열기"><span>상세</span><svg class="glyph" aria-hidden="true"><use href="#glyph-arrow-right"></use></svg></a></td>
         </tr>
         <tr class="bid-row" data-kind="bid" data-kind-text="본공고" tabindex="0" data-id="10" data-region="서울" data-region-detail="국립서울현충원 겨레의 마당 (서울 동작구)" data-status="upcoming" data-status-text="접수 예정" data-dday="D-21" data-source="g2b" data-source-text="나라장터" data-amount="318181818" data-budget="352970000" data-price-label="추정가격" data-name="제72회 현충일 추념식 대행용역" data-agency="국가보훈부(조달청)" data-no="R26BK01862818-000" data-period="2027-01-11 10:00 ~ 2027-01-13 10:00" data-deadline="2027-01-13T10:00:00+09:00" data-deadline-text="2027-01-13 (수) 10:00" data-note="등록 마감 2027-01-12 18:00. 2027-01-11 10:00 접수 개시" data-url="https://tuchalkorea.com/bids/R26BK01862818-000" data-susp="warn" data-susp-label="🟡 검토 필요" data-susp-signals="격년 재낙찰(2024·2026 메가온) · 보훈부 텃밭 주의 · 공동이행 허용" data-susp-history="2024: ㈜메가온 (제69회) / 2025: ㈜세원 (제70회) / 2026: ㈜메가온 (제71회)" data-susp-reason="비긴급·전자입찰·공고~마감 41일. 자격은 행사대행업(9901)+직접생산확인증명서(기타행사기획및대행서비스)+중소기업 확인서, 공동이행 허용 — 표준 조건. 다만 최근 3년 제69회(2024) ㈜메가온 → 제70회(2025) ㈜세원 → 제71회(2026) ㈜메가온으로 격년 재낙찰(메가온 2회)됐고, 국가보훈부 기념사업에서 ㈜메가온이 21건을 수주한 텃밭 이력이 있어 🟡 검토 필요로 하향. 공동이행 허용(5개사 이내·각 10% 이상)으로 컨소시엄 참여는 가능하나 보훈부 기념식 텃밭 주의. (과거 개찰 이력: 제69회(2024년) 주식회사 메가온 → 제70회(2025년) 주식회사 세원 → 제71회(2026년) 주식회사 메가온 낙찰 — 격년 재낙찰 패턴. 국가보훈부 기념사업에서 ㈜메가온 수주 21건(보훈부 텃밭).)" data-badges="2회+ 터줏대감" data-owner="국가보훈부 기념사업 — ㈜메가온 21건 수주(보훈부 텃밭). 현충일 추념식 2024 ㈜메가온 → 2025 ㈜세원 → 2026 ㈜메가온 격년 재낙찰. 공동이행 허용(5개사 이내·각 10% 이상)." data-alio="미확인" data-wd="미확인" data-search="제72회 현충일 추념식 대행용역 국가보훈부(조달청)  R26BK01862818-000 서울 국립서울현충원 겨레의 마당 (서울 동작구) 🟡 검토 필요 격년 재낙찰(2024·2026 메가온) · 보훈부 텃밭 주의 · 공동이행 허용 2024: ㈜메가온 (제69회) / 2025: ㈜세원 (제70회) / 2026: ㈜메가온 (제71회) 2회+ 터줏대감 국가보훈부 기념사업 — ㈜메가온 21건 수주(보훈부 텃밭). 현충일 추념식 2024 ㈜메가온 → 2025 ㈜세원 → 2026 ㈜메가온 격년 재낙찰. 공동이행 허용(5개사 이내·각 10% 이상). 미확인 미확인 본공고 본공고 기념식 행사대행">
           <td class="c-status"><span class="badge upcoming"><span class="state-dot"></span>접수 예정</span></td>
@@ -1484,7 +1594,7 @@ table.bids th.num { text-align: right; }
   </section>
 
   <footer class="foot">
-    <p class="foot-meta">2026-12-23 15:00 기준 · 전체 61건(수도권 36건) · 출처 나라장터·누리장터·정파사(사전규격)</p>
+    <p class="foot-meta">2026-12-23 18:00 기준 · 전체 72건(수도권 36건) · 출처 나라장터·누리장터·정파사(사전규격)</p>
     <p class="foot-legend"><span class="susp-badge normal">🟢 정상</span><span class="susp-badge warn">🟡 검토 필요</span><span class="susp-badge high">🔴 패스</span><span class="foot-tags"><span class="foot-tags-label">보조 태그</span><span class="bid-tag owner">터줏대감</span><span class="bid-tag repeat">2회+</span><span class="bid-tag streak">3년 연속</span><span class="bid-tag alio">ALIO 확인</span></span></p>
     <details class="foot-rules">
       <summary><span>판정 기준 보기</span><svg class="glyph" aria-hidden="true"><use href="#glyph-chevron-down"></use></svg></summary>
@@ -1494,7 +1604,7 @@ table.bids th.num { text-align: right; }
         <li><span class="susp-badge normal">🟢 정상</span>신규·격년/순회 사업 · 전자입찰+공고 15일 이상 · 자격 무난한 유찰 재공고 · 낙찰사가 해마다 바뀌는 사업</li>
         <li><strong>과잉 판정 금지</strong> — 관행적 긴급공고(10~15일+), 표준 면허(중소기업확인서·직접생산확인증명서), 단순 재공고·직찰만으로 🔴로 보지 않음.</li>
         <li><strong>3년 이력</strong> — 연속·연례 사업은 최근 3년(2024~2026) 낙찰사·참여사·금액, 발주기관 터줏대감(기관 텃밭), 재단·비영리 법인의 ALIO 공공기관 등재 여부를 조사하고 미확인은 추측하지 않음. 보조 태그는 터줏대감·2회+(최근 2회 이상 낙찰)·3년 연속·ALIO 확인(미등재)을 뜻함.</li>
-        <li><strong>범위·금액</strong> — 추정가격 또는 배정예산(부가세 포함) 2억 원 이상 수도권 행사·전시·축제·기념식·컨퍼런스 기획·운영 공고. 금액·일정은 2026-12-23 15:00 스냅샷이며, 투찰 전 나라장터·누리장터 원문 공고문을 확인하세요.</li>
+        <li><strong>범위·금액</strong> — 추정가격 또는 배정예산(부가세 포함) 2억 원 이상 전국(서울·경기·인천 + 지방·해외) 행사·전시·축제·기념식·컨퍼런스 기획·운영 공고. 기본 화면은 서울·경기·인천 수도권 필터이며, 지역 칩 <strong>전체</strong>에서 지방·해외 공고까지 봅니다. 금액·일정은 2026-12-23 18:00 스냅샷이며, 투찰 전 나라장터·누리장터 원문 공고문을 확인하세요.</li>
       </ul>
     </details>
   </footer>
@@ -3460,11 +3570,11 @@ table.bids th.num { text-align: right; }
       </div>
       <h2 class="detail-title" id="detailTitle-47">2027년 자살예방 홍보 운영</h2>
       
-      <section class="susp-box normal" aria-label="실전 판정 (5대 기준)">
-        <h3 class="susp-title"><span class="susp-badge normal">🟢 정상</span><span>실전 판정 (5대 기준)</span></h3>
-        <div class="susp-chips"><span class="bid-tag wd">★ 위드컬처</span><span class="susp-chip">3년간 3사 교체</span><span class="susp-chip">매년 4~9개사 경쟁</span><span class="susp-chip">기술 90:가격 10</span></div>
+      <section class="susp-box high" aria-label="실전 판정 (5대 기준)">
+        <h3 class="susp-title"><span class="susp-badge high">🔴 패스</span><span>실전 판정 (5대 기준)</span></h3>
+        <div class="susp-chips"><span class="bid-tag wd">★ 위드컬처</span><span class="susp-chip">위드컬처 내부 피드백 — 발주처 대응 리스크(패스)</span><span class="susp-chip">3년간 3사 교체</span><span class="susp-chip">매년 4~9개사 경쟁</span><span class="susp-chip">기술 90:가격 10</span></div>
         <dl class="susp-facts">
-          <dt>판정 근거</dt><dd>전자입찰·공고~마감 16일(12-21→01-06, 긴급 — 연말연초 관행적 긴급 범위 10일 이상으로 초단기 아님). 제한경쟁·협상에 의한 계약(기술 90:가격 10, 기술 76.5점 이상 협상적격). 자격은 행사대행업(9901)+중소기업·소상공인확인서+직접생산확인증명서 2종(기타행사기획및대행서비스·디자인서비스)으로 표준 수준, 실적·지역 제한 없음, 공동수급 불허. 3년간 2024 ㈜유브레인커뮤니케이션즈 → 2025 ㈜엔씨씨애드(9개사, 2.8억) → 2026 ㈜레인보우커뮤니케이션(4개사, 4.431억)으로 매년 낙찰사가 바뀌고 4~9개사가 경쟁 — 고정 사업자 없음. 위드컬처는 2025-05-16 재단 ‘같이 살자, 같생 서포터즈 4기 운영’ 5,064만원 수의계약 거래 이력 보유. 오프라인 홍보 59%+온라인 콘텐츠 41% 복합 사업, 회계연도 개시 전 계약으로 예산 미확정 시 계약 효력 없음.</dd>
+          <dt>판정 근거</dt><dd>위드컬처 내부 피드백(2026-12-23): 2025년 수행 시 발주처 대응이 매우 안 좋아 담당자 전원 퇴사(&#x27;악명 높은 곳&#x27;) → 내부 패스. 3년 연속 낙찰사 교체가 단순 경쟁이 아닌 발주처 리스크에 기인함. — 전자입찰·공고~마감 16일(12-21→01-06, 긴급 — 연말연초 관행적 긴급 범위 10일 이상으로 초단기 아님). 제한경쟁·협상에 의한 계약(기술 90:가격 10, 기술 76.5점 이상 협상적격). 자격은 행사대행업(9901)+중소기업·소상공인확인서+직접생산확인증명서 2종(기타행사기획및대행서비스·디자인서비스)으로 표준 수준, 실적·지역 제한 없음, 공동수급 불허. 3년간 2024 ㈜유브레인커뮤니케이션즈 → 2025 ㈜엔씨씨애드(9개사, 2.8억) → 2026 ㈜레인보우커뮤니케이션(4개사, 4.431억)으로 매년 낙찰사가 바뀌고 4~9개사가 경쟁 — 고정 사업자 없음. 위드컬처는 2025-05-16 재단 ‘같이 살자, 같생 서포터즈 4기 운영’ 5,064만원 수의계약 거래 이력 보유. 오프라인 홍보 59%+온라인 콘텐츠 41% 복합 사업, 회계연도 개시 전 계약으로 예산 미확정 시 계약 효력 없음.</dd>
           <dt>최근 3년 1등 낙찰 기업</dt><dd><ul class="history-list" aria-label="최근 3년 1등 낙찰 기업 (2024·2025·2026)">
             <li><span class="history-year">2024</span><span class="history-winner">㈜유브레인커뮤니케이션즈 (한국언론진흥재단 발주, 금액·참가수 미확인)</span></li>
             <li><span class="history-year">2025</span><span class="history-winner">㈜엔씨씨애드 (9개사, 2.8억 — 한국언론진흥재단 발주)</span></li>
@@ -4102,6 +4212,480 @@ table.bids th.num { text-align: right; }
     <a class="btn secondary" href="https://www.modoobid.co.kr/spec/R26BD00319192" target="_blank" rel="noopener">모두입찰 사전규격 <svg class="glyph" aria-hidden="true"><use href="#glyph-link"></use></svg></a>
       </div>
     </article>
+    <article class="detail" data-id="62" data-kind="bid" hidden>
+      <div class="detail-top">
+        <span class="kind-badge bid">본공고</span>
+        <span class="badge upcoming"><span class="state-dot"></span>접수 예정</span>
+        <span class="dday ">D-21</span>
+        <span class="src"><span class="src-dot g2b"></span>나라장터</span>
+      </div>
+      <h2 class="detail-title" id="detailTitle-62">2027 충청권 하계세계대학경기대회 성화 채화 및 봉송 운영 대행용역</h2>
+      
+      <section class="susp-box normal" aria-label="실전 판정 (5대 기준)">
+        <h3 class="susp-title"><span class="susp-badge normal">🟢 정상</span><span>실전 판정 (5대 기준)</span></h3>
+        <div class="susp-chips"><span class="susp-chip">신규 1회성(제1회 대회)</span><span class="susp-chip">전자입찰 21일</span><span class="susp-chip">공동이행 허용(최대 5개사)</span><span class="susp-chip">긴급공고 표기(21일)</span></div>
+        <dl class="susp-facts">
+          <dt>판정 근거</dt><dd>2027 충청권 하계세계대학경기대회(2027-08-01~12, 대전·세종·충북·충남, 150개국 15,000여 명, 18개 종목) 성화 채화 및 봉송 운영 대행. 제1회 대회 신규 1회성 사업으로 전년도 동일 사업·낙찰 이력 없음 → 🟢 정상. 조달청 계약(수요기관 조직위원회), 제한경쟁(총액)·전자입찰·협상에 의한 계약(기술 90:가격 10, 기술 85% 이상 협상적격), 공동수급(공동이행·5개사 이내·구성원별 10% 이상) 허용, 하도급 사전승인. 자격: 기타자유업(행사대행업) 9901 + 직접생산확인증명서(기타행사기획및대행서비스 8014199001) + 중소기업·소상공인 확인서 — 실적·지역 제한 없음, 표준 면허. 공고 12-23 13:55 → 마감 2027-01-13 10:00(약 21일), 개찰 01-13 11:00, 온라인 화상 발표평가 2027-01-18 13:00. 납품기한 2027-08-31. 사전규격 R26BD00306884의 본공고 전환.</dd>
+          <dt>최근 3년 1등 낙찰 기업</dt><dd><ul class="history-list" aria-label="최근 3년 1등 낙찰 기업 (2024·2025·2026)">
+            <li><span class="history-year">2024</span><span class="history-winner">해당 없음 (제1회 대회 신규 사업)</span></li>
+            <li><span class="history-year">2025</span><span class="history-winner">해당 없음</span></li>
+            <li><span class="history-year">2026</span><span class="history-winner">해당 없음 (2027-08 대회)</span></li>
+          </ul>
+            <span class="history-note">충청권 하계세계대학경기대회는 2027년 첫 개최(제1회) — 전년도 동일 사업 없음. 조직위원회의 다른 발주(수송·오버레이·시상 등)는 별개 용역.</span></dd>
+          <dt>발주기관 터줏대감</dt><dd>미확인 — 2027 충청권 하계세계대학경기대회 조직위원회의 성화 채화·봉송 첫 발주(제1회 대회).</dd>
+          <dt>ALIO 공공기관 여부</dt><dd>미확인</dd>
+          <dt>위드컬처 기존 거래 이력</dt><dd>미확인</dd>
+          <dt>과거 개찰 이력</dt><dd>동일 사업 이력 없음 — 2027 충청권 하계세계대학경기대회(제1회·신규) 2027-08-01~12 개최. 사전규격 R26BD00306884의 본공고 전환. 참고(별개 사업): 2025 제106회 전국체육대회(부산시) 성화 채화 및 봉송 운영 대행 R25BK00701093(추정 5.27억, 제한경쟁).</dd>
+        </dl>
+        <p class="susp-caveat">내정 여부를 확정한 것이 아니라, 공고문·개찰결과에서 확인된 객관적 기준(5대 실전 기준 + 자조금 기관 패스 + 위드컬처·터줏대감 보조 표시)으로 분류한 것입니다.</p>
+      </section>
+      <dl class="facts">
+      <dt>공고번호</dt><dd><span class="no-line"><span class="no-text"><span class="no-base">R26BK01921207</span><span class="no-ord">-000</span></span><button type="button" class="copy-btn" data-copy="R26BK01921207" aria-label="공고번호 R26BK01921207 복사" title="공고번호 R26BK01921207 복사"><svg class="glyph" aria-hidden="true"><use href="#glyph-copy"></use></svg><span class="copy-label">복사</span></button></span><span class="sub">공고 2026-12-23 13:55</span></dd>
+      <dt>지역</dt><dd><span class="region-tag other">기타</span> <span class="region-detail">충청권 4개 시·도(대전·세종·충북·충남) — 2027-08-01~12 하계세계대학경기대회 성화 채화·봉송 · 발주 조직위원회(세종) · 공고기관 조달청</span></dd>
+      <dt>출처·발주기관</dt><dd>나라장터 · 재단법인2027충청권하계세계대학경기대회조직위원회<span class="sub">공고기관: 조달청 · 사전규격 R26BD00306884 본공고 전환 · 긴급공고 표기</span></dd>
+      <dt>추정가격</dt><dd><span class="big">723,636,364원</span><span class="sub">부가세 제외</span></dd>
+      <dt>배정예산</dt><dd>796,000,000원<span class="sub">사업금액 796,000,000원 (VAT 포함)</span></dd>
+      <dt>접수기간</dt><dd>전자입찰·온라인 제안서 — 2027-01-11 10:00 ~ 2027-01-13 10:00 (참가등록·공동수급협정 01-12 18:00)</dd>
+      <dt>마감일시</dt><dd>2027-01-13 (수) 10:00 (개찰 11:00 · 온라인 발표평가 01-18 13:00)</dd>
+      <dt>입찰방식·비고</dt><dd>제한경쟁(총액)·전자입찰·협상에 의한 계약(기술 90:가격 10, 기술 85% 이상 협상적격), 공동수급(공동이행·5개사 이내·구성원별 10% 이상) 허용, 하도급 사전승인. 자격: 기타자유업(행사대행업) 9901 + 직접생산확인증명서(기타행사기획및대행서비스 8014199001) + 중소기업·소상공인 확인서(실적·지역 제한 없음). 과업: 2027 충청권 하계세계대학경기대회(2027-08-01~12, 충청권 4개 시·도, 150개국 15,000여 명, 18개 종목) 성화 채화 및 봉송 운영 대행 — 구체 과업내용서는 공고문에 미첨부(발주처 성화봉송팀 044-960-5856). 온라인 화상 발표평가 2027-01-18 13:00. 납품기한 2027-08-31.</dd>
+      <dt>분야 태그</dt><dd><span class="detail-tags">#성화봉송 #하계세계대학경기대회 #충청권 #행사대행</span></dd>
+      </dl>
+      <div class="detail-actions">
+    <a class="btn primary" href="https://ai-bidscan.com/bid/R26BK01921207-000" target="_blank" rel="noopener">공고 상세 보기 <svg class="glyph" aria-hidden="true"><use href="#glyph-arrow-right"></use></svg></a>
+    <a class="btn secondary origin-link" href="https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01921207&amp;bidPbancOrd=000" target="_blank" rel="noopener">나라장터 원문 <svg class="glyph" aria-hidden="true"><use href="#glyph-link"></use></svg></a>
+    <a class="btn secondary" href="https://jodaln.com/bid/R26BK01921207/000" target="_blank" rel="noopener">조달엔 상세 <svg class="glyph" aria-hidden="true"><use href="#glyph-link"></use></svg></a>
+      </div>
+    </article>
+    <article class="detail" data-id="63" data-kind="bid" hidden>
+      <div class="detail-top">
+        <span class="kind-badge bid">본공고</span>
+        <span class="badge upcoming"><span class="state-dot"></span>접수 예정</span>
+        <span class="dday ">D-20</span>
+        <span class="src"><span class="src-dot g2b"></span>나라장터</span>
+      </div>
+      <h2 class="detail-title" id="detailTitle-63">2027 충청권 하계세계대학경기대회 사전 선수단장 회의 대행 용역</h2>
+      
+      <section class="susp-box normal" aria-label="실전 판정 (5대 기준)">
+        <h3 class="susp-title"><span class="susp-badge normal">🟢 정상</span><span>실전 판정 (5대 기준)</span></h3>
+        <div class="susp-chips"><span class="susp-chip">신규 1회성(제1회 대회)</span><span class="susp-chip">전자입찰 21일</span><span class="susp-chip">국제회의기획업 5720·국제행사 직접생산</span><span class="susp-chip">공동수급 불허</span></div>
+        <dl class="susp-facts">
+          <dt>판정 근거</dt><dd>2027 충청권 하계세계대학경기대회 사전 선수단장 회의 대행 — ① 온라인 웨비나(2027년 2월 중 1일·2회, 약 50개국 100여 명) ② 사전 선수단장 회의(2027-04-13~16, 충청권역, 약 60개국 150여 명 — 대회 브리핑·FA별 회의·베뉴 투어·개회식·환영 만찬·VIP 의전·공항 영접). 제1회 대회 신규 1회성 사업으로 전년도 이력 없음 → 🟢 정상. 제한경쟁(중소기업자간 경쟁)·전자입찰·총액·단독이행·협상에 의한 계약(기술 90[정량 20·정성 70]:가격 10, 기술 85% 이상 협상적격), 공동계약 불허. 자격: 국제회의기획업 5720 + 직접생산확인증명서(국제행사기획및대행서비스 8014198901) + 중소기업 확인서 — 표준 면허. 정량: 전문인력 7·경영상태 6·사업수행실적 7(최근 3년 단일 8천만원 이상 국제행사 건수), 발표 30분(발표 20·질의 10)·PM 발표. 공고 12-22 15:17 → 마감 2027-01-12 10:00(21일), 개찰 01-12 17:00. 계약기간 계약~2027-05-31. 사전규격 R26BD00315815의 본공고 전환.</dd>
+          <dt>최근 3년 1등 낙찰 기업</dt><dd><ul class="history-list" aria-label="최근 3년 1등 낙찰 기업 (2024·2025·2026)">
+            <li><span class="history-year">2024</span><span class="history-winner">해당 없음 (제1회 대회 신규 사업)</span></li>
+            <li><span class="history-year">2025</span><span class="history-winner">해당 없음</span></li>
+            <li><span class="history-year">2026</span><span class="history-winner">해당 없음 (2027-04 행사)</span></li>
+          </ul>
+            <span class="history-note">제1회 대회(2027) 신규 사업 — 전년도 동일 사업 없음.</span></dd>
+          <dt>발주기관 터줏대감</dt><dd>미확인 — 2027 충청권 하계세계대학경기대회 조직위원회의 사전 선수단장 회의 첫 발주(제1회 대회).</dd>
+          <dt>ALIO 공공기관 여부</dt><dd>미확인</dd>
+          <dt>위드컬처 기존 거래 이력</dt><dd>미확인</dd>
+          <dt>과거 개찰 이력</dt><dd>동일 사업 이력 없음 — 제1회 대회(2027) 신규 사업. 참고: 2025 제106회 전국체육대회(부산시) 성화 채화·봉송 R25BK00701093(추정 5.27억, 제한경쟁) 등 유사 국제·전국 규모 대회 대행 발주 사례 존재.</dd>
+        </dl>
+        <p class="susp-caveat">내정 여부를 확정한 것이 아니라, 공고문·개찰결과에서 확인된 객관적 기준(5대 실전 기준 + 자조금 기관 패스 + 위드컬처·터줏대감 보조 표시)으로 분류한 것입니다.</p>
+      </section>
+      <dl class="facts">
+      <dt>공고번호</dt><dd><span class="no-line"><span class="no-text"><span class="no-base">R26BK01919928</span><span class="no-ord">-000</span></span><button type="button" class="copy-btn" data-copy="R26BK01919928" aria-label="공고번호 R26BK01919928 복사" title="공고번호 R26BK01919928 복사"><svg class="glyph" aria-hidden="true"><use href="#glyph-copy"></use></svg><span class="copy-label">복사</span></button></span><span class="sub">공고 2026-12-22 15:17</span></dd>
+      <dt>지역</dt><dd><span class="region-tag other">기타</span> <span class="region-detail">충청권역(대전·세종·충북·충남) — 웨비나 2027년 2월, 사전 선수단장 회의 2027-04-13~16 · 발주·평가 조직위원회(세종)</span></dd>
+      <dt>출처·발주기관</dt><dd>나라장터 · 재단법인2027충청권하계세계대학경기대회조직위원회<span class="sub">공고 제2026-56호 (긴급) · 사전규격 R26BD00315815 본공고 전환</span></dd>
+      <dt>추정가격</dt><dd><span class="big">290,909,091원</span><span class="sub">부가세 제외</span></dd>
+      <dt>배정예산</dt><dd>320,000,000원<span class="sub">기초금액 320,000,000원 (VAT 포함)</span></dd>
+      <dt>접수기간</dt><dd>전자입찰·온라인 제안서 — 2027-01-08 10:00 ~ 2027-01-12 10:00 (참가등록 01-11 18:00)</dd>
+      <dt>마감일시</dt><dd>2027-01-12 (화) 10:00 (개찰 17:00 · 발표평가 일시 미정·조직위 대회의실)</dd>
+      <dt>입찰방식·비고</dt><dd>제한경쟁(중소기업자간 경쟁)·전자입찰·총액·단독이행·협상에 의한 계약(기술 90[정량 20·정성 70]:가격 10, 기술 85% 이상 협상적격), 공동계약 불허. 자격: 국제회의기획업 5720 + 직접생산확인증명서(국제행사기획및대행서비스 8014198901) + 중소기업 확인서. 정량: 전문인력 7·경영상태 6·사업수행실적 7(최근 3년 단일 8천만원 이상 국제행사 건수), 발표 30분(발표 20·질의 10)·PM 발표. 과업: ① 온라인 웨비나(2027년 2월 중 1일·2회, 약 50개국 100여 명) ② 사전 선수단장 회의(2027-04-13~16, 충청권역, 약 60개국 150여 명 — 대회 브리핑·FA별 회의·베뉴 투어·개회식·환영 만찬·VIP 의전·공항 영접). 계약기간 계약~2027-05-31. 발표평가는 조직위 대회의실(세종 한누리대로 411 6층).</dd>
+      <dt>분야 태그</dt><dd><span class="detail-tags">#선수단장회의 #국제행사 #웨비나 #하계세계대학경기대회</span></dd>
+      </dl>
+      <div class="detail-actions">
+    <a class="btn primary" href="https://ai-bidscan.com/bid/R26BK01919928-000" target="_blank" rel="noopener">공고 상세 보기 <svg class="glyph" aria-hidden="true"><use href="#glyph-arrow-right"></use></svg></a>
+    <a class="btn secondary origin-link" href="https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01919928&amp;bidPbancOrd=000" target="_blank" rel="noopener">나라장터 원문 <svg class="glyph" aria-hidden="true"><use href="#glyph-link"></use></svg></a>
+    <a class="btn secondary" href="https://jodaln.com/bid/R26BK01919928/000" target="_blank" rel="noopener">조달엔 상세 <svg class="glyph" aria-hidden="true"><use href="#glyph-link"></use></svg></a>
+      </div>
+    </article>
+    <article class="detail" data-id="64" data-kind="bid" hidden>
+      <div class="detail-top">
+        <span class="kind-badge bid">본공고</span>
+        <span class="badge upcoming"><span class="state-dot"></span>접수 예정</span>
+        <span class="dday ">D-12</span>
+        <span class="src"><span class="src-dot g2b"></span>나라장터</span>
+      </div>
+      <h2 class="detail-title" id="detailTitle-64">2027 제33회 충청남도장애인체육대회 공개행사 연출대행 용역 (긴급)</h2>
+      
+      <section class="susp-box warn" aria-label="실전 판정 (5대 기준)">
+        <h3 class="susp-title"><span class="susp-badge warn">🟡 검토 필요</span><span>실전 판정 (5대 기준)</span></h3>
+        <div class="susp-chips"><span class="susp-chip">지방 직찰 5억 이상(8.95억)</span><span class="susp-chip">단일 3억 이상 행사 실적 요건</span><span class="susp-chip">공동도급 불허</span><span class="susp-chip">전 차수 취소 후 재공고</span></div>
+        <dl class="susp-facts">
+          <dt>판정 근거</dt><dd>2027 제33회 충청남도장애인체육대회 공개행사 연출대행(2027-05-26~29 당진종합운동장 일원, 개회식 05-27 18:00~21:30·관람객 약 2만 명, 성화봉송·환영리셉션·폐회식·부대행사). 당진시가 입찰대행(보조사업자 당진시장애인체육회 계약, 지출은 당진시). 제한경쟁(총액)·중소기업제한·실적제한·직찰(비예가)·협상에 의한 계약(기술 90[정량 20·정성 70]:가격 10, 70점 이상), 공동도급 불허. 자격: 9901 + 직접생산확인증명서(기타행사기획및대행서비스 8014199001) + 중소기업확인서 + 최근 5년 단일 3억원(VAT 포함) 이상 행사 대행 실적 1건 이상(단순 기념식·축하공연·농산물 판촉·기공식·준공식·투자유치 협약식 제외). 기초금액 8.95억(추정 8.136억), 과업기간 계약~2027-07-02. 제안서 접수 2027-01-04 10:00~17:00 당진시청 체육진흥과 방문, 평가·개찰 2027-01-07 13:00. 지방 직찰 대형(5억 이상) + 3억 실적 요건 → 🟡 검토 필요. 12-14 공고(R26BK01903372, 002차까지) 취소 후 12-22 새 공고번호로 재공고.</dd>
+          <dt>최근 3년 1등 낙찰 기업</dt><dd><ul class="history-list" aria-label="최근 3년 1등 낙찰 기업 (2024·2025·2026)">
+            <li class="unknown"><span class="history-year">2024</span><span class="history-winner">미확인 (제30회 금산군, 추정 5.909억·일반경쟁)</span></li>
+            <li class="unknown"><span class="history-year">2025</span><span class="history-winner">미확인 (제31회 서산시, 추정 5.909억·일반경쟁)</span></li>
+            <li><span class="history-year">2026</span><span class="history-winner">㈜아이캔컴퍼니 (제32회 천안시, 2개사, 9.5169억)</span></li>
+          </ul>
+            <span class="history-note">2026 제32회는 2개사 경쟁(㈜아이캔컴퍼니 91.32점 vs ㈜위너지비엠 79.25점)으로 ㈜아이캔컴퍼니 낙찰. 2024·2025 회차 낙찰사·참여사 수 미확인.</span></dd>
+          <dt>발주기관 터줏대감</dt><dd>㈜아이캔컴퍼니 — 2026 제32회 천안 대회 9.6억 낙찰(2개사). 2025 제31회(서산)·2024 제30회(금산) 낙찰사 미확인.</dd>
+          <dt>ALIO 공공기관 여부</dt><dd>미등재 — 지방자치단체(충청남도 당진시, ALIO 공운법상 공공기관 아님)</dd>
+          <dt>위드컬처 기존 거래 이력</dt><dd>미확인</dd>
+          <dt>과거 개찰 이력</dt><dd>2026 제32회(천안시, R26BK01417126, 추정 8.909억·배정 9.8억, 직찰): 2개사 경쟁 → ㈜아이캔컴퍼니 951,690,000원(종합 91.32점, 계약 960,670,000원·2026-06-04). 2025 제31회(서산시, R25BK00571942, 추정 5.909억, 일반경쟁)·2024 제30회(금산군, 20240407322, 추정 5.909억, 일반경쟁) 낙찰사 미확인.</dd>
+        </dl>
+        <p class="susp-caveat">내정 여부를 확정한 것이 아니라, 공고문·개찰결과에서 확인된 객관적 기준(5대 실전 기준 + 자조금 기관 패스 + 위드컬처·터줏대감 보조 표시)으로 분류한 것입니다.</p>
+      </section>
+      <dl class="facts">
+      <dt>공고번호</dt><dd><span class="no-line"><span class="no-text"><span class="no-base">R26BK01920471</span><span class="no-ord">-000</span></span><button type="button" class="copy-btn" data-copy="R26BK01920471" aria-label="공고번호 R26BK01920471 복사" title="공고번호 R26BK01920471 복사"><svg class="glyph" aria-hidden="true"><use href="#glyph-copy"></use></svg><span class="copy-label">복사</span></button></span><span class="sub">공고 2026-12-22 17:33</span></dd>
+      <dt>지역</dt><dd><span class="region-tag other">기타</span> <span class="region-detail">당진종합운동장 일원(충남 당진) — 2027-05-26~29, 개회식 05-27 18:00 · 발주·입찰대행 당진시 / 계약 당진시장애인체육회</span></dd>
+      <dt>출처·발주기관</dt><dd>나라장터 · 충청남도 당진시<span class="sub">당진시 공고 제2026-3166호 (긴급) · 입찰대행: 당진시 / 계약주관: 당진시장애인체육회(보조사업자) · 사전규격 R26BD00310917 · 전 차수(R26BK01903372) 취소 후 재공고</span></dd>
+      <dt>추정가격</dt><dd><span class="big">813,636,364원</span><span class="sub">부가세 제외</span></dd>
+      <dt>배정예산</dt><dd>895,000,000원<span class="sub">기초금액 895,000,000원 (VAT 포함)</span></dd>
+      <dt>접수기간</dt><dd>직찰·방문 접수 — 2027-01-04 10:00 ~ 17:00 (제안서·가격입찰서 직접 제출 · 당진시청 체육진흥과 장애인체전TF팀)</dd>
+      <dt>마감일시</dt><dd>2027-01-04 (월) 17:00 방문 접수 (당진시청 1층 체육진흥과, 10:00~17:00) · 평가·개찰 01-07 13:00</dd>
+      <dt>입찰방식·비고</dt><dd>제한경쟁(총액)·중소기업제한·실적제한·직찰(비예가)·협상에 의한 계약(기술 90[정량 20·정성 70]:가격 10, 70점 이상), 공동도급 불허. 자격: 9901 + 직접생산확인증명서(기타행사기획및대행서비스 8014199001) + 중소기업확인서 + 최근 5년 단일 3억원(VAT 포함) 이상 행사 1건 이상 대행 실적(단순 기념식·축하공연·농산물 판촉·기공식·준공식·투자유치 협약식 제외). 과업: 2027 제33회 충청남도장애인체육대회 공개행사 — 2027-05-26~29 당진종합운동장 일원(성화봉송 05-26~27, 환영리셉션 05-27 17:30 야외씨름장, 개회식 05-27 18:00~21:30 주경기장 약 2만 명, 폐회식·해단식 05-29 16:00 당진실내체육관, 부대행사), 과업기간 계약~2027-07-02. 제안서 평가위원회 2027-01-07 13:00.</dd>
+      <dt>분야 태그</dt><dd><span class="detail-tags">#장애인체육대회 #개회식 #연출대행 #충남 #당진</span></dd>
+      </dl>
+      <div class="detail-actions">
+    <a class="btn primary" href="https://ai-bidscan.com/bid/R26BK01920471-000" target="_blank" rel="noopener">공고 상세 보기 <svg class="glyph" aria-hidden="true"><use href="#glyph-arrow-right"></use></svg></a>
+    <a class="btn secondary origin-link" href="https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01920471&amp;bidPbancOrd=000" target="_blank" rel="noopener">나라장터 원문 <svg class="glyph" aria-hidden="true"><use href="#glyph-link"></use></svg></a>
+    <a class="btn secondary" href="https://jodaln.com/bid/R26BK01920471/000" target="_blank" rel="noopener">조달엔 상세 <svg class="glyph" aria-hidden="true"><use href="#glyph-link"></use></svg></a>
+      </div>
+    </article>
+    <article class="detail" data-id="65" data-kind="bid" hidden>
+      <div class="detail-top">
+        <span class="kind-badge bid">본공고</span>
+        <span class="badge upcoming"><span class="state-dot"></span>접수 예정</span>
+        <span class="dday ">D-20</span>
+        <span class="src"><span class="src-dot g2b"></span>나라장터</span>
+      </div>
+      <h2 class="detail-title" id="detailTitle-65">제25회 광안리어방축제 일반행사 대행 용역</h2>
+      
+      <section class="susp-box high" aria-label="실전 판정 (5대 기준)">
+        <h3 class="susp-title"><span class="susp-badge high">🔴 패스</span><span>실전 판정 (5대 기준)</span></h3>
+        <div class="susp-chips"><span class="susp-chip">타 시도 지역제한(부산 본점 180일+)</span><span class="susp-chip">공동수급 불허·직찰</span><span class="susp-chip">전 차수 취소 후 재공고</span></div>
+        <dl class="susp-facts">
+          <dt>판정 근거</dt><dd>제25회 광안리어방축제 일반행사 대행(2027-05-14~16 광안리해변·수영사적공원). 제한경쟁(지역제한·중소기업제한)·직찰·협상에 의한 계약(기술 90[정량 20·정성 70]:가격 10, 70점 이상), 공동수급·제3자 재용역 불허. 자격: 공고일 180일 전부터 입찰일까지 법인등기부상 본점 소재지가 부산광역시 + 9901 + 축제기획 및 대행서비스(9015189001) 직접생산확인증명서 + 중소기업 확인서 — 서울 소재 업체는 입찰 불가한 부산 지역제한 공고 → 🔴 패스. 예산 2.33억(추정 2.118억), 제안서 접수 2027-01-12 10:00~17:00 수영구청 3층 문화예술과 방문, 평가 2027-01-15 14:00. 12-15 공고(R26BK01898749, 001차) 취소 후 12-22 재공고.</dd>
+          <dt>최근 3년 1등 낙찰 기업</dt><dd><ul class="history-list" aria-label="최근 3년 1등 낙찰 기업 (2024·2025·2026)">
+            <li class="unknown"><span class="history-year">2024</span><span class="history-winner">미확인 (제22회, 추정 2.045억·지역제한)</span></li>
+            <li class="unknown"><span class="history-year">2025</span><span class="history-winner">미확인 (제23회, 추정 2.045억·지역제한)</span></li>
+            <li class="unknown"><span class="history-year">2026</span><span class="history-winner">미확인 (제24회, 추정 2.091억·지역제한)</span></li>
+          </ul>
+            <span class="history-note">2024~2026 3년 모두 부산 지역제한(본점 부산) 공고로 서울 업체는 참여 불가. 낙찰사 공개 개찰결과 미조회.</span></dd>
+          <dt>발주기관 터줏대감</dt><dd>미확인 — 2024~2026 회차 모두 부산 지역제한(본점 부산) 발주로 낙찰사 미조회.</dd>
+          <dt>ALIO 공공기관 여부</dt><dd>미등재 — 지방자치단체(부산광역시 수영구, ALIO 공운법상 공공기관 아님)</dd>
+          <dt>위드컬처 기존 거래 이력</dt><dd>미확인</dd>
+          <dt>과거 개찰 이력</dt><dd>2024 제22회(20231228864, 추정 2.045억)·2025 제23회(20241236053, 추정 2.045억)·2026 제24회(R25BK01242570, 추정 2.091억·배정 2.3억) 모두 수영구 제한경쟁(지역제한·부산 본점) 발주 — 낙찰사 미확인(부산 지역업체만 참여).</dd>
+        </dl>
+        <p class="susp-caveat">내정 여부를 확정한 것이 아니라, 공고문·개찰결과에서 확인된 객관적 기준(5대 실전 기준 + 자조금 기관 패스 + 위드컬처·터줏대감 보조 표시)으로 분류한 것입니다.</p>
+      </section>
+      <dl class="facts">
+      <dt>공고번호</dt><dd><span class="no-line"><span class="no-text"><span class="no-base">R26BK01920415</span><span class="no-ord">-000</span></span><button type="button" class="copy-btn" data-copy="R26BK01920415" aria-label="공고번호 R26BK01920415 복사" title="공고번호 R26BK01920415 복사"><svg class="glyph" aria-hidden="true"><use href="#glyph-copy"></use></svg><span class="copy-label">복사</span></button></span><span class="sub">공고 2026-12-22 17:39</span></dd>
+      <dt>지역</dt><dd><span class="region-tag other">기타</span> <span class="region-detail">광안리해변 및 수영사적공원 일원(부산 수영구) — 2027-05-14~16 · 발주 부산광역시 수영구(축제위원회) · 지역제한: 부산 본점</span></dd>
+      <dt>출처·발주기관</dt><dd>나라장터 · 부산광역시 수영구<span class="sub">수영구 공고 제2026-1602호 · 사전규격 R26BD00316937 · 전 차수(R26BK01898749) 취소 후 재공고</span></dd>
+      <dt>추정가격</dt><dd><span class="big">211,818,182원</span><span class="sub">부가세 제외</span></dd>
+      <dt>배정예산</dt><dd>233,000,000원<span class="sub">사업예산 233,000,000원 (VAT 포함)</span></dd>
+      <dt>접수기간</dt><dd>직찰·방문 접수 — 2027-01-12 10:00 ~ 17:00 (제안서·가격제안서 직접 제출)</dd>
+      <dt>마감일시</dt><dd>2027-01-12 (화) 17:00 방문 접수 (수영구청 3층 문화예술과, 10:00~17:00) · 평가 01-15 14:00</dd>
+      <dt>입찰방식·비고</dt><dd>제한경쟁(지역제한·중소기업제한)·직찰·협상에 의한 계약(기술 90[정량 20·정성 70]:가격 10, 70점 이상), 공동수급·제3자 재용역 불허. 자격: 공고일 180일 전부터 입찰일까지 법인등기부상 본점 소재지가 부산광역시(부산 지역제한) + 9901 + 축제기획 및 대행서비스(9015189001) 직접생산확인증명서 + 중소기업 확인서. 과업: 제25회 광안리어방축제 일반행사 대행 — 2027-05-14~16(3일간) 광안리해변 및 수영사적공원 일원, 축제장 조성·축제프로그램 기획·진행, 용역기간 계약~2027-06-15. 발주 수영구축제위원회(수영구 문화예술과 051-610-4212). 제안서 평가 2027-01-15 14:00 수영구청.</dd>
+      <dt>분야 태그</dt><dd><span class="detail-tags">#광안리어방축제 #축제 #행사대행 #부산</span></dd>
+      </dl>
+      <div class="detail-actions">
+    <a class="btn primary" href="https://ai-bidscan.com/bid/R26BK01920415-000" target="_blank" rel="noopener">공고 상세 보기 <svg class="glyph" aria-hidden="true"><use href="#glyph-arrow-right"></use></svg></a>
+    <a class="btn secondary origin-link" href="https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01920415&amp;bidPbancOrd=000" target="_blank" rel="noopener">나라장터 원문 <svg class="glyph" aria-hidden="true"><use href="#glyph-link"></use></svg></a>
+    <a class="btn secondary" href="https://jodaln.com/bid/R26BK01920415/000" target="_blank" rel="noopener">조달엔 상세 <svg class="glyph" aria-hidden="true"><use href="#glyph-link"></use></svg></a>
+      </div>
+    </article>
+    <article class="detail" data-id="66" data-kind="bid" hidden>
+      <div class="detail-top">
+        <span class="kind-badge bid">본공고</span>
+        <span class="badge upcoming"><span class="state-dot"></span>접수 예정</span>
+        <span class="dday ">D-20</span>
+        <span class="src"><span class="src-dot g2b"></span>나라장터</span>
+      </div>
+      <h2 class="detail-title" id="detailTitle-66">제25회 광안리어방축제 어방민속마을 조성 및 운영 대행 용역</h2>
+      
+      <section class="susp-box high" aria-label="실전 판정 (5대 기준)">
+        <h3 class="susp-title"><span class="susp-badge high">🔴 패스</span><span>실전 판정 (5대 기준)</span></h3>
+        <div class="susp-chips"><span class="susp-chip">타 시도 지역제한(부산 본점 180일+)</span><span class="susp-chip">공동수급 불허·직찰</span><span class="susp-chip">전 차수 취소 후 재공고</span></div>
+        <dl class="susp-facts">
+          <dt>판정 근거</dt><dd>제25회 광안리어방축제 어방민속마을 조성 및 운영 대행(2027-05-14~16 광안리해변·수영사적공원 — 조선시대 어촌마을·수군병영 재현, 전시·체험 프로그램). 제한경쟁(지역제한·중소기업제한)·직찰·협상에 의한 계약(기술 90[정량 20·정성 70]:가격 10, 70점 이상), 공동수급 불허. 자격: 공고일 180일 전부터 입찰일까지 법인등기부상 본점 소재지가 부산광역시 + 무대디자인·인테리어 등 종목 사업자등록 + 9901 + 축제기획 및 대행서비스(9015189001) 직접생산확인증명서 + 중소기업 확인서 — 부산 지역제한 공고 → 🔴 패스. 예산 2.2억(추정 2.0억), 제안서 접수 2027-01-12 10:00~17:00 수영구청 방문, 평가 2027-01-15 14:00. 12-15 공고(R26BK01899002, 001차) 취소 후 12-22 재공고.</dd>
+          <dt>최근 3년 1등 낙찰 기업</dt><dd><ul class="history-list" aria-label="최근 3년 1등 낙찰 기업 (2024·2025·2026)">
+            <li class="unknown"><span class="history-year">2024</span><span class="history-winner">미확인 (제22회, 추정 1.182억·지역제한)</span></li>
+            <li class="unknown"><span class="history-year">2025</span><span class="history-winner">미확인 (제23회, 추정 2.0억·지역제한)</span></li>
+            <li class="unknown"><span class="history-year">2026</span><span class="history-winner">미확인 (제24회, 추정 2.0억·지역제한)</span></li>
+          </ul>
+            <span class="history-note">2024~2026 3년 모두 부산 지역제한(본점 부산) 공고로 서울 업체는 참여 불가. 낙찰사 공개 개찰결과 미조회.</span></dd>
+          <dt>발주기관 터줏대감</dt><dd>미확인 — 2024~2026 회차 모두 부산 지역제한(본점 부산) 발주로 낙찰사 미조회.</dd>
+          <dt>ALIO 공공기관 여부</dt><dd>미등재 — 지방자치단체(부산광역시 수영구, ALIO 공운법상 공공기관 아님)</dd>
+          <dt>위드컬처 기존 거래 이력</dt><dd>미확인</dd>
+          <dt>과거 개찰 이력</dt><dd>2024 제22회(20231228914, 추정 1.182억 — 2억 미만)·2025 제23회(20241236030, 추정 2.0억)·2026 제24회(R25BK01243200, 추정 2.0억) 모두 수영구 제한경쟁(지역제한) 발주 — 낙찰사 미확인.</dd>
+        </dl>
+        <p class="susp-caveat">내정 여부를 확정한 것이 아니라, 공고문·개찰결과에서 확인된 객관적 기준(5대 실전 기준 + 자조금 기관 패스 + 위드컬처·터줏대감 보조 표시)으로 분류한 것입니다.</p>
+      </section>
+      <dl class="facts">
+      <dt>공고번호</dt><dd><span class="no-line"><span class="no-text"><span class="no-base">R26BK01920481</span><span class="no-ord">-000</span></span><button type="button" class="copy-btn" data-copy="R26BK01920481" aria-label="공고번호 R26BK01920481 복사" title="공고번호 R26BK01920481 복사"><svg class="glyph" aria-hidden="true"><use href="#glyph-copy"></use></svg><span class="copy-label">복사</span></button></span><span class="sub">공고 2026-12-22 17:39</span></dd>
+      <dt>지역</dt><dd><span class="region-tag other">기타</span> <span class="region-detail">광안리해변 및 수영사적공원 일원(부산 수영구) — 2027-05-14~16 · 발주 부산광역시 수영구(축제위원회) · 지역제한: 부산 본점</span></dd>
+      <dt>출처·발주기관</dt><dd>나라장터 · 부산광역시 수영구<span class="sub">수영구 공고 제2026-1603호 · 사전규격 R26BD00316934 · 전 차수(R26BK01899002) 취소 후 재공고</span></dd>
+      <dt>추정가격</dt><dd><span class="big">200,000,000원</span><span class="sub">부가세 제외</span></dd>
+      <dt>배정예산</dt><dd>220,000,000원<span class="sub">사업예산 220,000,000원 (VAT 포함)</span></dd>
+      <dt>접수기간</dt><dd>직찰·방문 접수 — 2027-01-12 10:00 ~ 17:00 (제안서·가격제안서 직접 제출)</dd>
+      <dt>마감일시</dt><dd>2027-01-12 (화) 17:00 방문 접수 (수영구청 3층 문화예술과, 10:00~17:00) · 평가 01-15 14:00</dd>
+      <dt>입찰방식·비고</dt><dd>제한경쟁(지역제한·중소기업제한)·직찰·협상에 의한 계약(기술 90[정량 20·정성 70]:가격 10, 70점 이상), 공동수급 불허. 자격: 공고일 180일 전부터 입찰일까지 법인등기부상 본점 소재지가 부산광역시(부산 지역제한) + 무대디자인·인테리어 등 종목 사업자등록 + 9901 + 축제기획 및 대행서비스(9015189001) 직접생산확인증명서 + 중소기업 확인서. 과업: 제25회 광안리어방축제 어방민속마을 조성 및 운영 대행 — 2027-05-14~16 광안리해변 및 수영사적공원 일원, 조선시대 전통 어촌마을·수군병영 재현, 전시·체험 프로그램 운영, 용역기간 계약~2027-06-15. 발주 수영구축제위원회.</dd>
+      <dt>분야 태그</dt><dd><span class="detail-tags">#광안리어방축제 #어방민속마을 #축제 #부산</span></dd>
+      </dl>
+      <div class="detail-actions">
+    <a class="btn primary" href="https://ai-bidscan.com/bid/R26BK01920481-000" target="_blank" rel="noopener">공고 상세 보기 <svg class="glyph" aria-hidden="true"><use href="#glyph-arrow-right"></use></svg></a>
+    <a class="btn secondary origin-link" href="https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01920481&amp;bidPbancOrd=000" target="_blank" rel="noopener">나라장터 원문 <svg class="glyph" aria-hidden="true"><use href="#glyph-link"></use></svg></a>
+    <a class="btn secondary" href="https://jodaln.com/bid/R26BK01920481/000" target="_blank" rel="noopener">조달엔 상세 <svg class="glyph" aria-hidden="true"><use href="#glyph-link"></use></svg></a>
+      </div>
+    </article>
+    <article class="detail" data-id="67" data-kind="bid" hidden>
+      <div class="detail-top">
+        <span class="kind-badge bid">본공고</span>
+        <span class="badge upcoming"><span class="state-dot"></span>접수 예정</span>
+        <span class="dday ">D-12</span>
+        <span class="src"><span class="src-dot g2b"></span>나라장터</span>
+      </div>
+      <h2 class="detail-title" id="detailTitle-67">2027 인제빙어축제 행사대행용역 (긴급)</h2>
+      
+      <section class="susp-box high" aria-label="실전 판정 (5대 기준)">
+        <h3 class="susp-title"><span class="susp-badge high">🔴 패스</span><span>실전 판정 (5대 기준)</span></h3>
+        <div class="susp-chips"><span class="susp-chip">마감~개최 19일(30일 미만)</span><span class="susp-chip">2024~2026 3년 연속 개최 무산(결빙 여건)</span><span class="susp-chip">지방 직찰·공동수급 불허</span><span class="susp-chip">단일 5억 이상 축제 실적 요건</span></div>
+        <dl class="susp-facts">
+          <dt>판정 근거</dt><dd>2027 인제빙어축제 행사대행(2027-01-23~31 9일간, 강원 인제군 남면 부평리 빙어호 일원, 기초금액 5.97억·추정 5.427억, 과업기간 착수~2027-02-26). 빙어호 수위·결빙·기상여건·안전점검 결과에 따라 축제 축소·연기·취소 가능(계약 전 취소 시 준비비용 청구 불가) 특수조건. 제한경쟁·직찰(단일예가)·협상에 의한 계약(기술 80[정량 20·정성 60]:가격 20, 70점 이상), 공동수급 불허, 지역제한 없음. 자격: 9901 + 최근 3년(2023-12-01~2026-11-30) 단일 5억원(VAT 포함) 이상 축제·문화행사(단순 공연 제외) 단독 수행 실적 1건. 입찰 마감 2027-01-04 15:00 → 축제 개막 01-23 = 19일(기준 ④ 마감~행사 30일 미만) + 2024~2026 3년 연속 개최 무산(기후) → 🔴 패스.</dd>
+          <dt>최근 3년 1등 낙찰 기업</dt><dd><ul class="history-list" aria-label="최근 3년 1등 낙찰 기업 (2024·2025·2026)">
+            <li><span class="history-year">2024</span><span class="history-winner">개최 무산 (동일 사업 입찰 없음)</span></li>
+            <li><span class="history-year">2025</span><span class="history-winner">개최 무산 (동일 사업 입찰 없음)</span></li>
+            <li><span class="history-year">2026</span><span class="history-winner">개최 무산 (동일 사업 입찰 없음)</span></li>
+          </ul>
+            <span class="history-note">2023년을 마지막으로 2024·2025·2026 3년 연속 개최 무산(소양강댐 수위 상승·결빙 부족). 2022 제23회 낙찰 ㈜아이캔컴퍼니(2개사).</span></dd>
+          <dt>발주기관 터줏대감</dt><dd>㈜아이캔컴퍼니 — 2022 제23회 인제빙어축제 5.34억 낙찰(2개사). 2024~2026 3년 연속 개최 무산으로 최근 회차 이력 없음.</dd>
+          <dt>ALIO 공공기관 여부</dt><dd>미등재 — 지방 출연기관(재단법인 인제군 문화재단, 강원 인제군 출연)</dd>
+          <dt>위드컬처 기존 거래 이력</dt><dd>미확인</dd>
+          <dt>과거 개찰 이력</dt><dd>2022 제23회(20221135963, 추정 5.091억) 2개사 경쟁 → ㈜아이캔컴퍼니 534,250,000원(기술 69.6+가격 20=89.6점), 2위 ㈜엘지헬로비전 552,200,000원(80.15점). 2023년 11월 공고된 2024 인제빙어축제 행사대행(20231142454)은 취소 — 2024·2025·2026 3년 연속 축제 개최 무산(빙어호 결빙 여건 미충족). 2023년이 마지막 개최(제24회, 약 20만 명).</dd>
+        </dl>
+        <p class="susp-caveat">내정 여부를 확정한 것이 아니라, 공고문·개찰결과에서 확인된 객관적 기준(5대 실전 기준 + 자조금 기관 패스 + 위드컬처·터줏대감 보조 표시)으로 분류한 것입니다.</p>
+      </section>
+      <dl class="facts">
+      <dt>공고번호</dt><dd><span class="no-line"><span class="no-text"><span class="no-base">R26BK01920641</span><span class="no-ord">-000</span></span><button type="button" class="copy-btn" data-copy="R26BK01920641" aria-label="공고번호 R26BK01920641 복사" title="공고번호 R26BK01920641 복사"><svg class="glyph" aria-hidden="true"><use href="#glyph-copy"></use></svg><span class="copy-label">복사</span></button></span><span class="sub">공고 2026-12-22 18:30</span></dd>
+      <dt>지역</dt><dd><span class="region-tag other">기타</span> <span class="region-detail">인제군 남면 부평리 빙어호 일원(강원 인제) — 2027-01-23~31 9일간 · 발주 재단법인 인제군 문화재단</span></dd>
+      <dt>출처·발주기관</dt><dd>나라장터 · 재단법인 인제군 문화재단<span class="sub">인제군문화재단 공고 제2026-55호 (긴급) · 사전규격 R26BD00316959</span></dd>
+      <dt>추정가격</dt><dd><span class="big">542,727,273원</span><span class="sub">부가세 제외</span></dd>
+      <dt>배정예산</dt><dd>597,000,000원<span class="sub">기초금액 597,000,000원 (VAT 포함)</span></dd>
+      <dt>접수기간</dt><dd>직찰·방문 접수 — 2027-01-04 10:00 ~ 15:00 (제안서·가격입찰서 직접 제출)</dd>
+      <dt>마감일시</dt><dd>2027-01-04 (월) 15:00 방문 접수 (인제군문화재단 축제팀, 10:00~15:00) · 평가 01-05 14:00</dd>
+      <dt>입찰방식·비고</dt><dd>제한경쟁·직찰(단일예가)·협상에 의한 계약(기술 80[정량 20·정성 60]:가격 20, 70점 이상), 공동수급 불허, 지역제한 없음. 자격: 9901 + 최근 3년(2023-12-01~2026-11-30) 단일 5억원(VAT 포함) 이상 축제·문화행사(단순 공연 제외) 단독 수행 실적 1건. 과업: 2027 인제빙어축제 행사대행 — 2027-01-23~31(9일간) 강원 인제군 남면 부평리 빙어호 일원, 과업기간 착수~2027-02-26. 계약 특수조건: 빙어호 수위·결빙·기상여건·안전점검 결과에 따라 축제 축소·연기·취소 가능, 계약 전 취소 시 준비 비용 청구 불가. 제안서 평가 2027-01-05 14:00 인제군문화재단.</dd>
+      <dt>분야 태그</dt><dd><span class="detail-tags">#인제빙어축제 #축제 #행사대행 #강원</span></dd>
+      </dl>
+      <div class="detail-actions">
+    <a class="btn primary" href="https://ai-bidscan.com/bid/R26BK01920641-000" target="_blank" rel="noopener">공고 상세 보기 <svg class="glyph" aria-hidden="true"><use href="#glyph-arrow-right"></use></svg></a>
+    <a class="btn secondary origin-link" href="https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01920641&amp;bidPbancOrd=000" target="_blank" rel="noopener">나라장터 원문 <svg class="glyph" aria-hidden="true"><use href="#glyph-link"></use></svg></a>
+    <a class="btn secondary" href="https://jodaln.com/bid/R26BK01920641/000" target="_blank" rel="noopener">조달엔 상세 <svg class="glyph" aria-hidden="true"><use href="#glyph-link"></use></svg></a>
+      </div>
+    </article>
+    <article class="detail" data-id="68" data-kind="prespec" hidden>
+      <div class="detail-top">
+        <span class="kind-badge prespec">예고</span>
+        <span class="badge prespec"><span class="state-dot"></span>의견등록 중</span>
+        <span class="dday soon">D-5</span>
+        <span class="src"><span class="src-dot g2b"></span>나라장터</span>
+      </div>
+      <h2 class="detail-title" id="detailTitle-68">2027년 제18기 사회리더 대학생 멘토링 발대식 행사 대행</h2>
+      <p class="detail-memo info"><svg class="glyph" aria-hidden="true"><use href="#glyph-info"></use></svg><span>사전규격(예고) 단계입니다 — 아직 입찰공고(본공고) 전이며, 아래 마감일시는 <strong>의견등록 마감</strong>입니다. 본공고가 게시되면 입찰 마감·자격·금액이 달라질 수 있습니다.</span></p>
+      <section class="susp-box warn" aria-label="실전 판정 (5대 기준)">
+        <h3 class="susp-title"><span class="susp-badge warn">🟡 검토 필요</span><span>실전 판정 (5대 기준)</span></h3>
+        <div class="susp-chips"><span class="bid-tag repeat">2회+</span><span class="bid-tag owner">터줏대감</span><span class="susp-chip">사전규격(본공고 전)</span><span class="susp-chip">2년 연속 ㈜마크비(2025·2026)</span><span class="susp-chip">2026년 참여 5개사</span><span class="susp-chip">터줏대감 — 발대식+리더십 콘서트 4건 11.09억</span></div>
+        <dl class="susp-facts">
+          <dt>판정 근거</dt><dd>사전규격(예고) 단계(한국장학재단, 배정예산 264,824,000원·VAT 포함, 의견마감 2026-12-28 23:59, 참조번호 안전경영부-26-5844). 2027-04-24(토) 14:00~16:00 대구 엑스코 그랜드볼룸 B홀(동대구역 인근 다른 장소 제안 가능) — 2027년 제18기 사회리더 대학생 멘토링 발대식(오프라인 멘토 210·멘티 30팀·초청 10명 약 300명 + 온라인 1,600~1,900명, 최대 약 2,200명). 과업: 온·오프라인 행사 기획·연출·운영, 강연자(명사)·사회자(아나운서) 섭외, 온라인 생중계·실시간 채팅·Q&amp;A, 출석 인증 시스템, 안전대책, 사전 프로그램(행사 2주 전 멘티 팀장 아카데미), 셔틀버스(동대구역↔행사장). 규격서(입찰공고문·제안요청서)상: 제한경쟁·총액·협상(기술 90:가격 10, 85% 이상), 공동수급·하도급(사전승인) 허용, 제안서 직접 방문 제출(한국장학재단, 대구 동구 신암로 125), 공고기간 42일. 자격: 9901 또는 5720 + 공연기획 및 이벤트·행사대행업·국제회의업 사업자 등록 + 중소기업·소상공인 한정 + 직접생산확인증명서(중소기업자간 경쟁제품 801419 전시회, 회의 및 행사대행서비스) + 최근 5년 이내 단일 용역계약 1.9억원 이상(부가세 포함) 유사 대규모 행사 실적. 2025·2026년 제16·17기 발대식을 ㈜마크비가 2년 연속 낙찰(2026년 5개사 경쟁)했고 같은 재단 리더십 콘서트도 2025·2026 연속 수주(4건 11.09억) → 🟡 검토 필요. 2024 제15기 발대식은 ㈜대현아이앤이 2.75억. 아직 본공고 전.</dd>
+          <dt>최근 3년 1등 낙찰 기업</dt><dd><ul class="history-list" aria-label="최근 3년 1등 낙찰 기업 (2024·2025·2026)">
+            <li><span class="history-year">2024</span><span class="history-winner">유한회사 대현아이앤이 (2.75억)</span></li>
+            <li><span class="history-year">2025</span><span class="history-winner">㈜마크비 주식회사 (2.931억)</span></li>
+            <li><span class="history-year">2026</span><span class="history-winner">㈜마크비 주식회사 (5개사, 2.928억)</span></li>
+          </ul>
+            <span class="history-note">2025·2026 2년 연속 ㈜마크비 낙찰(2026년 5개사 경쟁). 같은 재단 리더십 콘서트도 2025·2026 ㈜마크비 연속 수주(4건 11.09억).</span></dd>
+          <dt>발주기관 터줏대감</dt><dd>㈜마크비 주식회사 — 한국장학재단 발대식·리더십 콘서트 4건 11.09억(2025·2026 2년 연속, 전년 마크비 계약의 27%). 2024 발대식 ㈜대현아이앤이(2.75억), 2024 리더십 콘서트 ㈜디노마드(2.93억).</dd>
+          <dt>ALIO 공공기관 여부</dt><dd>등재 — 위탁집행형 준정부기관(교육부)</dd>
+          <dt>위드컬처 기존 거래 이력</dt><dd>미확인</dd>
+          <dt>과거 개찰 이력</dt><dd>2024 제15기 발대식 대행(20240235488, 추정 2.656억, 제한경쟁) → 유한회사 대현아이앤이 275,000,000원(계약 2024-03-25). 2025 제16기(R25BK00659688, 추정 2.690억) → ㈜마크비 주식회사 293,100,000원(계약 2025-03-19). 2026 제17기(R26BK01348197, 추정 2.689억, 5개사 경쟁) → ㈜마크비 주식회사 292,800,000원(계약 2026-03-17). 같은 재단 리더십 콘서트: 2024(20240539335) ㈜디노마드 293,040,000원, 2025(R25BK00864034)·2026(R26BK01527754) ㈜마크비 2.664억·2.568억.</dd>
+        </dl>
+        <p class="susp-caveat">사전규격(예고) 단계입니다. 공개된 규격서·과거 낙찰 이력으로 🟡 검토 필요로 분류했으며, 본공고 게시 후 입찰방식·자격을 다시 확인합니다.</p>
+      </section>
+      <dl class="facts">
+      <dt>사전규격번호</dt><dd><span class="no-line"><span class="no-text"><span class="no-base">R26BD00319215</span><span class="no-ord"></span></span><button type="button" class="copy-btn" data-copy="R26BD00319215" aria-label="사전규격번호 R26BD00319215 복사" title="사전규격번호 R26BD00319215 복사"><svg class="glyph" aria-hidden="true"><use href="#glyph-copy"></use></svg><span class="copy-label">복사</span></button></span><span class="sub">사전규격 공개 2026-12-23 14:33</span></dd>
+      <dt>지역</dt><dd><span class="region-tag other">기타</span> <span class="region-detail">대구 엑스코 그랜드볼룸 B홀(대구 동구, 예정 — 동대구역 인근 다른 장소 제안 가능) — 2027-04-24(토) 14:00~16:00 · 발주 한국장학재단(대구 동구 신암로 125)</span></dd>
+      <dt>출처·발주기관</dt><dd>나라장터 · 한국장학재단<span class="sub">참조번호 안전경영부-26-5844 · 사전규격 접수 2026-12-23 14:33</span></dd>
+      <dt>배정예산</dt><dd><span class="big">264,824,000원</span><span class="sub">사전규격 배정예산 (VAT 포함)</span></dd>
+      <dt>사전규격 공개 기간</dt><dd>2026-12-23 14:33 ~ 의견등록 마감 2026-12-28 23:59</dd>
+      <dt>의견등록 마감</dt><dd>2026-12-28 (월) 23:59 의견마감</dd>
+      <dt>사전규격 내용</dt><dd>사전규격(예고) — 2026-12-23 14:33 접수, 의견등록 마감 2026-12-28 23:59. 배정예산 264,824,000원(VAT 포함), 납품기한 2027-06-18. 규격서(입찰공고문·제안요청서)상: 2027-04-24(토) 14:00~16:00 대구 엑스코 그랜드볼룸 B홀(동대구역 인근 다른 장소 제안 가능) — 2027년 제18기 사회리더 대학생 멘토링 발대식(오프라인 멘토 210·멘티 30팀·초청 10명 약 300명 + 온라인 1,600~1,900명, 최대 약 2,200명). 과업: 온·오프라인 행사 기획·연출·운영, 강연자(명사)·사회자(아나운서) 섭외, 온라인 생중계·실시간 채팅·Q&amp;A, 출석 인증 시스템, 안전대책, 사전 프로그램(행사 2주 전 멘티 팀장 아카데미), 셔틀버스(동대구역↔행사장). 제한경쟁·총액·협상(기술 90:가격 10, 85% 이상), 공동수급·하도급(사전승인) 허용, 제안서 직접 방문 제출(한국장학재단, 대구 동구 신암로 125), 공고기간 42일. 자격: 9901 또는 5720 + 공연기획 및 이벤트·행사대행업·국제회의업 사업자 등록 + 중소기업·소상공인 한정 + 직접생산확인증명서(중소기업자간 경쟁제품 801419 전시회, 회의 및 행사대행서비스) + 최근 5년 이내 단일 용역계약 1.9억원 이상(부가세 포함) 유사 대규모 행사 실적. 아직 본공고 전.</dd>
+      <dt>분야 태그</dt><dd><span class="detail-tags">#사회리더 #멘토링 #발대식 #행사대행 #대구</span></dd>
+      </dl>
+      <div class="detail-actions">
+    <a class="btn primary" href="https://www.j2bid.com/jps-conty/module/g2b/prestd/index.php?cf=view&amp;bizDiv=servc&amp;id=R26BD00319215" target="_blank" rel="noopener">사전규격 상세 보기 <svg class="glyph" aria-hidden="true"><use href="#glyph-arrow-right"></use></svg></a>
+    <a class="btn secondary" href="https://www.modoobid.co.kr/spec/R26BD00319215" target="_blank" rel="noopener">모두입찰 사전규격 <svg class="glyph" aria-hidden="true"><use href="#glyph-link"></use></svg></a>
+      </div>
+    </article>
+    <article class="detail" data-id="69" data-kind="prespec" hidden>
+      <div class="detail-top">
+        <span class="kind-badge prespec">예고</span>
+        <span class="badge prespec"><span class="state-dot"></span>의견등록 중</span>
+        <span class="dday soon">D-4</span>
+        <span class="src"><span class="src-dot g2b"></span>나라장터</span>
+      </div>
+      <h2 class="detail-title" id="detailTitle-69">2027 투어링 케이-아츠 유럽·미주 순회 프로그램 운영 대행</h2>
+      <p class="detail-memo info"><svg class="glyph" aria-hidden="true"><use href="#glyph-info"></use></svg><span>사전규격(예고) 단계입니다 — 아직 입찰공고(본공고) 전이며, 아래 마감일시는 <strong>의견등록 마감</strong>입니다. 본공고가 게시되면 입찰 마감·자격·금액이 달라질 수 있습니다.</span></p>
+      <section class="susp-box warn" aria-label="실전 판정 (5대 기준)">
+        <h3 class="susp-title"><span class="susp-badge warn">🟡 검토 필요</span><span>실전 판정 (5대 기준)</span></h3>
+        <div class="susp-chips"><span class="bid-tag repeat">2회+</span><span class="susp-chip">사전규격(본공고 전)</span><span class="susp-chip">해외 개최 단일 10억+ 예술 축제 실적 필수</span><span class="susp-chip">공동수급 불허</span><span class="susp-chip">2026년 유럽·미주 모두 ㈜아트플레이스</span></div>
+        <dl class="susp-facts">
+          <dt>판정 근거</dt><dd>사전규격(예고) 단계(한국국제문화교류진흥원, 배정예산 2,674,000,000원·VAT 포함, 의견마감 2026-12-27 23:59, 참조번호 2027-002). 2027 투어링 케이-아츠 유럽·미주 순회 프로그램 운영 — 사업기간 2027.2~12(11개월), 유럽 9개국 12개 지역(9개 프로그램)·미주 4개국 6개 지역(4개 프로그램) 총 13개국 18개 지역 13개 프로그램(공연 7·전시 3·강좌 3), 순회 운영비 1,423백만원 사후정산. 규격서상: 제한경쟁·총액입찰·협상(기술 90:가격 10, 기술 85% 이상), 공동수급 불허. 자격: 9901 + 최근 5년(2021-12-01~2026-12-24) 단일 10억원(부가세 포함) 이상 해외에서 개최하고 예술가가 참여하는 축제·공연·전시 분야 수행 실적(대행 포함). 2025·2026년은 지역별 분할 발주로 낙찰사가 상이하나, 2026년 유럽·미주를 모두 ㈜아트플레이스가 수주(2건) → 🟡 검토 필요. 해외 순회 사업 — 지역 기타(해외). 아직 본공고 전.</dd>
+          <dt>최근 3년 1등 낙찰 기업</dt><dd><ul class="history-list" aria-label="최근 3년 1등 낙찰 기업 (2024·2025·2026)">
+            <li class="unknown"><span class="history-year">2024</span><span class="history-winner">미확인</span></li>
+            <li><span class="history-year">2025</span><span class="history-winner">㈜코틴기획 (전시 순회, 2.752억) / ㈜프럼에이 (유럽 공연·교육, 1.656억)</span></li>
+            <li><span class="history-year">2026</span><span class="history-winner">㈜아트플레이스 (유럽 1.897억·미주 1.460억) / ㈜애프터눈 (동남아·중동·아프리카 1.165억) / ㈜프럼에이 (동북·중앙아시아 0.925억)</span></li>
+          </ul>
+            <span class="history-note">지역별 분할 발주 — 2026년 유럽·미주 2건 모두 ㈜아트플레이스. 2027년은 유럽·미주 통합 26.74억(아시아·태평양·아프리카·중동 R26BK01921420과 2분할 발주).</span></dd>
+          <dt>발주기관 터줏대감</dt><dd>㈜아트플레이스 — 2026 투어링 케이-아츠 유럽(1.897억)·미주(1.460억) 2건 수주. 2025·2026 지역별 분할 발주로 회차별 낙찰사 상이(코틴기획·프럼에이·애프터눈 등) — 고정 사업자 없음.</dd>
+          <dt>ALIO 공공기관 여부</dt><dd>미등재 — 공운법상 공공기관 미지정(2026년 미지정기관 목록·문화체육관광부 소관)</dd>
+          <dt>위드컬처 기존 거래 이력</dt><dd>미확인</dd>
+          <dt>과거 개찰 이력</dt><dd>2025년: ㈜코틴기획(전시 순회 2.752억), ㈜프럼에이(유럽 공연·교육 1.656억). 2026년: ㈜아트플레이스(유럽 1.897억·미주 1.460억), ㈜애프터눈(동남아·중동·아프리카 1.165억), ㈜프럼에이(동북·중앙아시아 0.925억). 2024년 미확인.</dd>
+        </dl>
+        <p class="susp-caveat">사전규격(예고) 단계입니다. 공개된 규격서·과거 낙찰 이력으로 🟡 검토 필요로 분류했으며, 본공고 게시 후 입찰방식·자격을 다시 확인합니다.</p>
+      </section>
+      <dl class="facts">
+      <dt>사전규격번호</dt><dd><span class="no-line"><span class="no-text"><span class="no-base">R26BD00318967</span><span class="no-ord"></span></span><button type="button" class="copy-btn" data-copy="R26BD00318967" aria-label="사전규격번호 R26BD00318967 복사" title="사전규격번호 R26BD00318967 복사"><svg class="glyph" aria-hidden="true"><use href="#glyph-copy"></use></svg><span class="copy-label">복사</span></button></span><span class="sub">사전규격 공개 2026-12-23 08:53</span></dd>
+      <dt>지역</dt><dd><span class="region-tag other">기타</span> <span class="region-detail">해외 — 유럽 9개국 12개 지역·미주 4개국 6개 지역(13개국 18개 지역, 2027년) · 발주 한국국제문화교류진흥원(서울 마포)</span></dd>
+      <dt>출처·발주기관</dt><dd>나라장터 · 한국국제문화교류진흥원<span class="sub">참조번호 2027-002 · 사전규격 접수 2026-12-23 08:53</span></dd>
+      <dt>배정예산</dt><dd><span class="big">2,674,000,000원</span><span class="sub">사전규격 배정예산 (VAT 포함)</span></dd>
+      <dt>사전규격 공개 기간</dt><dd>2026-12-23 08:53 ~ 의견등록 마감 2026-12-27 23:59</dd>
+      <dt>의견등록 마감</dt><dd>2026-12-27 (일) 23:59 의견마감</dd>
+      <dt>사전규격 내용</dt><dd>사전규격(예고) — 2026-12-23 08:53 접수, 의견등록 마감 2026-12-27 23:59. 배정예산 2,674,000,000원(VAT 포함), 납품기한 2027-12-15. 2027 투어링 케이-아츠 유럽·미주 순회 — 사업기간 2027.2~12(11개월), 유럽 9개국 12개 지역(9개 프로그램)·미주 4개국 6개 지역(4개 프로그램) 총 13개국 18개 지역 13개 프로그램(공연 7·전시 3·강좌 3), 순회 운영비 1,423백만원은 사후원가검토 정산. 규격서상: 제한경쟁·총액·협상(기술 90:가격 10, 기술 85% 이상), 공동수급 불허. 자격: 9901 + 최근 5년(2021-12-01~2026-12-24) 단일 10억원(부가세 포함) 이상 해외에서 개최하고 예술가가 참여한 축제·공연·전시 분야 수행 실적(대행 포함). 아직 본공고 전.</dd>
+      <dt>분야 태그</dt><dd><span class="detail-tags">#투어링케이아츠 #해외순회 #공연 #전시 #문화예술</span></dd>
+      </dl>
+      <div class="detail-actions">
+    <a class="btn primary" href="https://www.j2bid.com/jps-conty/module/g2b/prestd/index.php?cf=view&amp;bizDiv=servc&amp;id=R26BD00318967" target="_blank" rel="noopener">사전규격 상세 보기 <svg class="glyph" aria-hidden="true"><use href="#glyph-arrow-right"></use></svg></a>
+    <a class="btn secondary" href="https://www.modoobid.co.kr/spec/R26BD00318967" target="_blank" rel="noopener">모두입찰 사전규격 <svg class="glyph" aria-hidden="true"><use href="#glyph-link"></use></svg></a>
+      </div>
+    </article>
+    <article class="detail" data-id="70" data-kind="prespec" hidden>
+      <div class="detail-top">
+        <span class="kind-badge prespec">예고</span>
+        <span class="badge prespec"><span class="state-dot"></span>의견등록 중</span>
+        <span class="dday soon">D-4</span>
+        <span class="src"><span class="src-dot g2b"></span>나라장터</span>
+      </div>
+      <h2 class="detail-title" id="detailTitle-70">제28차 세계대표자대회 및 수출상담회 2027 KOREA BUSINESS EXPO YEOSU 행사 대행 용역</h2>
+      <p class="detail-memo info"><svg class="glyph" aria-hidden="true"><use href="#glyph-info"></use></svg><span>사전규격(예고) 단계입니다 — 아직 입찰공고(본공고) 전이며, 아래 마감일시는 <strong>의견등록 마감</strong>입니다. 본공고가 게시되면 입찰 마감·자격·금액이 달라질 수 있습니다.</span></p>
+      <section class="susp-box warn" aria-label="실전 판정 (5대 기준)">
+        <h3 class="susp-title"><span class="susp-badge warn">🟡 검토 필요</span><span>실전 판정 (5대 기준)</span></h3>
+        <div class="susp-chips"><span class="susp-chip">사전규격(본공고 전)</span><span class="susp-chip">전년 5개사 경쟁·㈜마이스코리아 낙찰</span><span class="susp-chip">단일 3억 이상 국제행사 실적 요건</span><span class="susp-chip">공동수급 불허</span></div>
+        <dl class="susp-facts">
+          <dt>판정 근거</dt><dd>사전규격(예고) 단계((사)세계한인경제무역협회, 배정예산 5억 5,000만원·VAT 포함, 의견마감 2026-12-27 23:59, 참조번호 OKTA-2027-001). 제28차 세계대표자대회 및 수출상담회 2027 KOREA BUSINESS EXPO YEOSU — 2027-04-19~22(사전임원회의 04-18) 여수엑스포컨벤션센터, 5,000여 명(월드옥타 77개국 160개 지회 1,000여 명·기관기업 1,500여 명·해외 바이어 200여 명·부스 300여 개), 제27차(2026 서울 강서)에 이은 연례 대회. 규격서상: 제한경쟁(총액)·협상(기술 90:가격 10, 기술 85% 이상), 공동수급 불허(하도급은 발주처 사전 승인 시 허용). 자격: 중소기업 + 직접생산확인증명서(전시회·회의·국제행사·기타 행사 기획 및 대행서비스 중) + 최근 5년 3억원 이상 유사 용역 1건 이상(국제행사·전시·컨벤션·수출상담회·대형 행사 운영). 공고 예정 2026-12-28~2027-01-06, 접수 2027-01-06 14:00 나라장터 온라인, 발표평가 2027-01-11 10:00. 전년도(2026 제27차) 5개사 경쟁으로 ㈜마이스코리아 낙찰(6.93억) → 🟡 검토 필요. 아직 본공고 전.</dd>
+          <dt>최근 3년 1등 낙찰 기업</dt><dd><ul class="history-list" aria-label="최근 3년 1등 낙찰 기업 (2024·2025·2026)">
+            <li class="unknown"><span class="history-year">2024</span><span class="history-winner">미확인</span></li>
+            <li class="unknown"><span class="history-year">2025</span><span class="history-winner">미확인</span></li>
+            <li><span class="history-year">2026</span><span class="history-winner">㈜마이스코리아 (5개사, 6.93억)</span></li>
+          </ul>
+            <span class="history-note">2026 제27차는 5개사 경쟁으로 ㈜마이스코리아 낙찰. 2024·2025 회차 미확인.</span></dd>
+          <dt>발주기관 터줏대감</dt><dd>㈜마이스코리아 — 2026 제27차 세계대표자대회 6.93억 수주(5개사 경쟁). 최근 조달 최종낙찰 9건 62.48억(청구스 집계, 2024-01-15 이후).</dd>
+          <dt>ALIO 공공기관 여부</dt><dd>미등재 — 민간 법인((사)세계한인경제무역협회, ALIO 공운법상 공공기관 아님)</dd>
+          <dt>위드컬처 기존 거래 이력</dt><dd>미확인</dd>
+          <dt>과거 개찰 이력</dt><dd>2026 제27차(R25BK01241192-002, 추정 6.364억·배정 7억): 5개사 경쟁 → ㈜마이스코리아 693,000,000원(계약 810,100,000원, 2026-05-11). 2024·2025년 미확인.</dd>
+        </dl>
+        <p class="susp-caveat">사전규격(예고) 단계입니다. 공개된 규격서·과거 낙찰 이력으로 🟡 검토 필요로 분류했으며, 본공고 게시 후 입찰방식·자격을 다시 확인합니다.</p>
+      </section>
+      <dl class="facts">
+      <dt>사전규격번호</dt><dd><span class="no-line"><span class="no-text"><span class="no-base">R26BD00318798</span><span class="no-ord"></span></span><button type="button" class="copy-btn" data-copy="R26BD00318798" aria-label="사전규격번호 R26BD00318798 복사" title="사전규격번호 R26BD00318798 복사"><svg class="glyph" aria-hidden="true"><use href="#glyph-copy"></use></svg><span class="copy-label">복사</span></button></span><span class="sub">사전규격 공개 2026-12-22 16:18</span></dd>
+      <dt>지역</dt><dd><span class="region-tag other">기타</span> <span class="region-detail">여수엑스포컨벤션센터(전남 여수) — 2027-04-19~22(사전임원회의 04-18) · 발주 (사)세계한인경제무역협회</span></dd>
+      <dt>출처·발주기관</dt><dd>나라장터 · (사)세계한인경제무역협회<span class="sub">참조번호 OKTA-2027-001 · 사전규격 접수 2026-12-22 16:18</span></dd>
+      <dt>배정예산</dt><dd><span class="big">550,000,000원</span><span class="sub">사전규격 배정예산 (VAT 포함)</span></dd>
+      <dt>사전규격 공개 기간</dt><dd>2026-12-22 16:18 ~ 의견등록 마감 2026-12-27 23:59</dd>
+      <dt>의견등록 마감</dt><dd>2026-12-27 (일) 23:59 의견마감</dd>
+      <dt>사전규격 내용</dt><dd>사전규격(예고) — 2026-12-22 16:18 접수, 의견등록 마감 2026-12-27 23:59. 배정예산 550,000,000원(VAT 포함), 납품기한 2027-05-31. 제28차 세계대표자대회 및 수출상담회 2027 KOREA BUSINESS EXPO YEOSU — 2027-04-19(월)~22(목) 3박 4일(사전임원회의 04-18) 여수엑스포컨벤션센터, 5,000여 명(월드옥타 77개국 160개 지회 1,000여 명·기관기업 1,500여 명·해외 바이어 200여 명·부스 300여 개·참관객 2,000여 명). 규격서상: 제한경쟁(총액)·협상(기술 90:가격 10, 기술 85% 이상), 공동수급 불허(하도급은 발주처 사전 승인 시). 자격: 중소기업 + 직접생산확인증명서(전시회·회의·국제행사·기타 행사 기획 및 대행서비스 중) + 최근 5년 3억원 이상 유사 용역 1건 이상(국제행사·전시·컨벤션·수출상담회·대형 행사 운영). 공고 예정 2026-12-28~2027-01-06, 접수 2027-01-06 14:00 나라장터 온라인 제출, 발표평가 2027-01-11 10:00(발표 10분·질의 10분). 주최 세계한인경제무역협회·전남광주통합특별시·여수시, 후원 산업통상부·대한무역투자진흥공사·재외동포청·한국관광공사(잠정). 아직 본공고 전.</dd>
+      <dt>분야 태그</dt><dd><span class="detail-tags">#세계대표자대회 #수출상담회 #박람회 #여수 #국제행사</span></dd>
+      </dl>
+      <div class="detail-actions">
+    <a class="btn primary" href="https://www.j2bid.com/jps-conty/module/g2b/prestd/index.php?cf=view&amp;bizDiv=servc&amp;id=R26BD00318798" target="_blank" rel="noopener">사전규격 상세 보기 <svg class="glyph" aria-hidden="true"><use href="#glyph-arrow-right"></use></svg></a>
+    <a class="btn secondary" href="https://www.modoobid.co.kr/spec/R26BD00318798" target="_blank" rel="noopener">모두입찰 사전규격 <svg class="glyph" aria-hidden="true"><use href="#glyph-link"></use></svg></a>
+      </div>
+    </article>
+    <article class="detail" data-id="71" data-kind="prespec" hidden>
+      <div class="detail-top">
+        <span class="kind-badge prespec">예고</span>
+        <span class="badge prespec"><span class="state-dot"></span>의견등록 중</span>
+        <span class="dday soon">D-5</span>
+        <span class="src"><span class="src-dot g2b"></span>나라장터</span>
+      </div>
+      <h2 class="detail-title" id="detailTitle-71">205 칠곡 문화거리 페스타 총괄대행 용역</h2>
+      <p class="detail-memo info"><svg class="glyph" aria-hidden="true"><use href="#glyph-info"></use></svg><span>사전규격(예고) 단계입니다 — 아직 입찰공고(본공고) 전이며, 아래 마감일시는 <strong>의견등록 마감</strong>입니다. 본공고가 게시되면 입찰 마감·자격·금액이 달라질 수 있습니다.</span></p>
+      <section class="susp-box high" aria-label="실전 판정 (5대 기준)">
+        <h3 class="susp-title"><span class="susp-badge high">🔴 패스</span><span>실전 판정 (5대 기준)</span></h3>
+        <div class="susp-chips"><span class="susp-chip">사전규격(본공고 전)</span><span class="susp-chip">지방 직찰(칠곡)·예산 3.3억(5억 미만)</span><span class="susp-chip">전년 3개사 경쟁·㈜티비씨 낙찰</span><span class="susp-chip">공동수급 불허</span></div>
+        <dl class="susp-facts">
+          <dt>판정 근거</dt><dd>사전규격(예고) 단계(재단법인 칠곡문화관광재단, 배정예산 3억 3,000만원·VAT 포함, 의견마감 2026-12-28 23:59, 참조번호 인문문화도시팀-3542). 205 칠곡 문화거리 페스타 총괄대행 — 2027-04-24(토)~25(일) 2일간 왜관시가지 1번도로, 주제 &#x27;205 칠곡 문화운동회&#x27;(가칭), 개막식·공연·체험·버스킹·연계행사. 규격서상: 공고 2026-12-30~2027-01-19, 제안서 방문 제출 2027-01-20 13:00~16:00(칠곡문화관광재단 인문문화도시팀, 경북 칠곡군 석적읍 강변대로 1570-1), 제한경쟁·협상(기술 90[정량 20·정성 70]:가격 10, 70점 이상), 공동수급 불허. 자격: 9901 + 직접생산확인증명서(8014199001 또는 9015189001) + 최근 10년 단일 1.5억원 이상 축제·전시 대행 실적 + 중소기업·소상공인확인서. 원거리 지방 직찰 + 예산 3.3억(5억 미만) → 🔴 패스. 전년도(2026)는 3개사 경쟁으로 ㈜티비씨 낙찰. 아직 본공고 전.</dd>
+          <dt>최근 3년 1등 낙찰 기업</dt><dd><ul class="history-list" aria-label="최근 3년 1등 낙찰 기업 (2024·2025·2026)">
+            <li class="unknown"><span class="history-year">2024</span><span class="history-winner">미확인</span></li>
+            <li class="unknown"><span class="history-year">2025</span><span class="history-winner">미확인</span></li>
+            <li><span class="history-year">2026</span><span class="history-winner">㈜티비씨 (3개사, 투찰 3.101억·계약 3.409억)</span></li>
+          </ul>
+            <span class="history-note">2026년은 3개사 경쟁으로 ㈜티비씨 낙찰. 2024·2025 회차 미확인.</span></dd>
+          <dt>발주기관 터줏대감</dt><dd>㈜티비씨 — 2026 205 칠곡 문화거리 페스타 총괄대행 3.409억 수주(3개사 경쟁).</dd>
+          <dt>ALIO 공공기관 여부</dt><dd>미등재 — 지방 출연기관(재단법인 칠곡문화관광재단, 경북 칠곡군 출연)</dd>
+          <dt>위드컬처 기존 거래 이력</dt><dd>미확인</dd>
+          <dt>과거 개찰 이력</dt><dd>2026 205 칠곡 문화거리 페스타 총괄대행(R26BK01398420, 추정 3.0억·배정 3.3억, 직찰): 3개사 경쟁 → ㈜티비씨 93.4402점(투찰 310,056,450원, 계약 340,872,000원·2026-05-13, 변경 1차) — 2위 ㈜공감커뮤니케이션즈 85.5012점, 3위 대찬ENT 81.5점. 2024·2025년 미확인.</dd>
+        </dl>
+        <p class="susp-caveat">사전규격(예고) 단계지만 공개된 규격서·과거 낙찰 이력에서 확인된 신호로 🔴 패스로 분류했습니다. 본공고 게시 후 입찰방식·자격은 다시 확인합니다.</p>
+      </section>
+      <dl class="facts">
+      <dt>사전규격번호</dt><dd><span class="no-line"><span class="no-text"><span class="no-base">R26BD00319123</span><span class="no-ord"></span></span><button type="button" class="copy-btn" data-copy="R26BD00319123" aria-label="사전규격번호 R26BD00319123 복사" title="사전규격번호 R26BD00319123 복사"><svg class="glyph" aria-hidden="true"><use href="#glyph-copy"></use></svg><span class="copy-label">복사</span></button></span><span class="sub">사전규격 공개 2026-12-23 12:46</span></dd>
+      <dt>지역</dt><dd><span class="region-tag other">기타</span> <span class="region-detail">왜관시가지 1번도로(경북 칠곡) — 2027-04-24~25 · 발주 재단법인 칠곡문화관광재단</span></dd>
+      <dt>출처·발주기관</dt><dd>나라장터 · 재단법인 칠곡문화관광재단<span class="sub">참조번호 인문문화도시팀-3542 · 사전규격 접수 2026-12-23 12:46</span></dd>
+      <dt>배정예산</dt><dd><span class="big">330,000,000원</span><span class="sub">사전규격 배정예산 (VAT 포함)</span></dd>
+      <dt>사전규격 공개 기간</dt><dd>2026-12-23 12:46 ~ 의견등록 마감 2026-12-28 23:59</dd>
+      <dt>의견등록 마감</dt><dd>2026-12-28 (월) 23:59 의견마감</dd>
+      <dt>사전규격 내용</dt><dd>사전규격(예고) — 2026-12-23 12:46 접수, 의견등록 마감 2026-12-28 23:59. 배정예산 330,000,000원(VAT 포함), 납품기한 2027-06-30. 205 칠곡 문화거리 페스타 총괄대행 — 2027-04-24(토)~25(일) 2일간 왜관시가지 1번도로(교통통제 04-23 21:00~04-26 04:00), 주제 &#x27;205 칠곡 문화운동회&#x27;(가칭), 개막식·공연·체험·버스킹·연계행사. 과업: 축제 총괄기획·운영, 공연·체험 프로그램 제안·운영(출연진·사회자 섭외·계약 포함), 축제장 조성·시스템 구축, 인력·안전관리, 홍보, 성과관리. 규격서상: 공고 2026-12-30~2027-01-19, 제안서 방문 제출 2027-01-20 13:00~16:00(칠곡문화관광재단 인문문화도시팀, 경북 칠곡군 석적읍 강변대로 1570-1), 제한경쟁·협상(기술 90[정량 20·정성 70]:가격 10, 70점 이상), 공동수급 불허. 자격: 9901 + 직접생산확인증명서(8014199001 또는 9015189001) + 최근 10년 단일 1.5억원 이상(부가세 포함) 축제·전시 대행 실적(단순 체육행사 제외) + 중소기업·소상공인확인서. 아직 본공고 전.</dd>
+      <dt>분야 태그</dt><dd><span class="detail-tags">#칠곡 #문화거리 #페스타 #축제 #행사대행</span></dd>
+      </dl>
+      <div class="detail-actions">
+    <a class="btn primary" href="https://www.j2bid.com/jps-conty/module/g2b/prestd/index.php?cf=view&amp;bizDiv=servc&amp;id=R26BD00319123" target="_blank" rel="noopener">사전규격 상세 보기 <svg class="glyph" aria-hidden="true"><use href="#glyph-arrow-right"></use></svg></a>
+    <a class="btn secondary" href="https://www.modoobid.co.kr/spec/R26BD00319123" target="_blank" rel="noopener">모두입찰 사전규격 <svg class="glyph" aria-hidden="true"><use href="#glyph-link"></use></svg></a>
+      </div>
+    </article>
+    <article class="detail" data-id="72" data-kind="prespec" hidden>
+      <div class="detail-top">
+        <span class="kind-badge prespec">예고</span>
+        <span class="badge prespec"><span class="state-dot"></span>의견등록 중</span>
+        <span class="dday soon">D-5</span>
+        <span class="src"><span class="src-dot g2b"></span>나라장터</span>
+      </div>
+      <h2 class="detail-title" id="detailTitle-72">2027 충청권 하계세계대학경기대회 시상 물자 제작 및 운영 대행 용역</h2>
+      <p class="detail-memo info"><svg class="glyph" aria-hidden="true"><use href="#glyph-info"></use></svg><span>사전규격(예고) 단계입니다 — 아직 입찰공고(본공고) 전이며, 아래 마감일시는 <strong>의견등록 마감</strong>입니다. 본공고가 게시되면 입찰 마감·자격·금액이 달라질 수 있습니다.</span></p>
+      <section class="susp-box normal" aria-label="실전 판정 (5대 기준)">
+        <h3 class="susp-title"><span class="susp-badge normal">🟢 정상</span><span>실전 판정 (5대 기준)</span></h3>
+        <div class="susp-chips"><span class="susp-chip">사전규격(본공고 전)</span><span class="susp-chip">신규 1회성(제1회 대회)</span><span class="susp-chip">일반경쟁·공동수급(공동이행) 허용</span><span class="susp-chip">시상 물자 제작+시상식 운영 결합</span></div>
+        <dl class="susp-facts">
+          <dt>판정 근거</dt><dd>사전규격(예고) 단계(재단법인2027충청권하계세계대학경기대회조직위원회, 배정예산 8억 5,900만원·VAT 포함, 의견마감 2026-12-28 23:59, 참조번호 경기기획부-1126호). 2027 충청권 하계세계대학경기대회(2027-08-01~12, 150개국 15,000여 명, 18개 종목) 시상 물자 제작 및 운영 대행 — ① 시상 물자(메달·목걸이·케이스·시상 인형·시상대·백드롭·트레이·카펫) 제작·구매·운송·설치·유지관리 ② 시상식 연출 음악·콘텐츠 제작 ③ 시상 행사 기획·운영(시상식 운영계획·큐시트·의전·인력 확보·교육·리허설·현장 운영 — 시상식 2027-08-02~12 11일간). 과업기간 계약~2027-09-30. 규격서상: 일반경쟁입찰·협상에 의한 계약(기술 90[정량 20·정성 70]:가격 10, 기술 85% 이상), 공동수급(공동이행) 허용. 자격: 기타자유업(행사대행업) 9901 등록(중소기업 제한 없음). 제1회 대회 신규 1회성 사업으로 전년도 이력 없음 → 🟢 정상. 다만 메달·시상 물품 제작 비중이 커 &#x27;단순 물품납품&#x27;과 구분해 시상식 운영 대행 포함으로 수록. 아직 본공고 전.</dd>
+          <dt>최근 3년 1등 낙찰 기업</dt><dd><ul class="history-list" aria-label="최근 3년 1등 낙찰 기업 (2024·2025·2026)">
+            <li><span class="history-year">2024</span><span class="history-winner">해당 없음 (제1회 대회 신규 사업)</span></li>
+            <li><span class="history-year">2025</span><span class="history-winner">해당 없음</span></li>
+            <li><span class="history-year">2026</span><span class="history-winner">해당 없음 (2027-08 행사)</span></li>
+          </ul>
+            <span class="history-note">제1회 대회(2027) 신규 사업 — 전년도 동일 사업 없음.</span></dd>
+          <dt>발주기관 터줏대감</dt><dd>신규 사업 — 조직위원회는 2025년부터 대회 수송·오버레이·룩사이니지 등을 발주했고, 시상 물자·운영은 올해 첫 발주.</dd>
+          <dt>ALIO 공공기관 여부</dt><dd>미확인</dd>
+          <dt>위드컬처 기존 거래 이력</dt><dd>미확인</dd>
+          <dt>과거 개찰 이력</dt><dd>동일 사업 이력 없음 — 2027 충청권 하계세계대학경기대회(제1회) 신규 사업.</dd>
+        </dl>
+        <p class="susp-caveat">사전규격(예고) 단계지만 공개된 규격서·과거 낙찰 이력에서 특이 신호가 확인되지 않아 🟢 정상으로 분류했습니다. 본공고 게시 후 입찰방식·자격은 다시 확인합니다.</p>
+      </section>
+      <dl class="facts">
+      <dt>사전규격번호</dt><dd><span class="no-line"><span class="no-text"><span class="no-base">R26BD00319341</span><span class="no-ord"></span></span><button type="button" class="copy-btn" data-copy="R26BD00319341" aria-label="사전규격번호 R26BD00319341 복사" title="사전규격번호 R26BD00319341 복사"><svg class="glyph" aria-hidden="true"><use href="#glyph-copy"></use></svg><span class="copy-label">복사</span></button></span><span class="sub">사전규격 공개 2026-12-23 16:15</span></dd>
+      <dt>지역</dt><dd><span class="region-tag other">기타</span> <span class="region-detail">충청권 4개 시·도(대전·세종·충북·충남) — 시상식 2027-08-02~12(11일간), 18개 종목 · 발주 조직위원회(세종)</span></dd>
+      <dt>출처·발주기관</dt><dd>나라장터 · 재단법인2027충청권하계세계대학경기대회조직위원회<span class="sub">참조번호 경기기획부-1126호 · 사전규격 접수 2026-12-23 16:15</span></dd>
+      <dt>배정예산</dt><dd><span class="big">859,000,000원</span><span class="sub">사전규격 배정예산 (VAT 포함)</span></dd>
+      <dt>사전규격 공개 기간</dt><dd>2026-12-23 16:15 ~ 의견등록 마감 2026-12-28 23:59</dd>
+      <dt>의견등록 마감</dt><dd>2026-12-28 (월) 23:59 의견마감</dd>
+      <dt>사전규격 내용</dt><dd>사전규격(예고) — 2026-12-23 16:15 접수, 의견등록 마감 2026-12-28 23:59. 배정예산 859,000,000원(VAT 포함), 납품기한 2027-09-30. 2027 충청권 하계세계대학경기대회(2027-08-01~12, 150개국 15,000여 명, 18개 종목) 시상 물자 제작 및 운영 대행 — ① 시상 물자(메달·목걸이·케이스·시상 인형·시상대·백드롭·트레이·카펫) 제작·구매·운송·설치·유지관리, ② 시상식 연출 음악·콘텐츠 제작, ③ 시상 행사 기획·운영(시상식 운영계획·큐시트·의전·인력 확보·교육·리허설·현장 운영 — 시상식 2027-08-02~12 11일간). 규격서상: 일반경쟁입찰·협상에 의한 계약(기술 90[정량 20·정성 70]:가격 10, 기술 85% 이상), 공동수급(공동이행) 허용. 자격: 기타자유업(행사대행업) 9901 등록(중소기업 제한 없음, 판로지원법 시행령 제7조 제1항 제4호에 따른 일반경쟁). 정량: 경영·재정 5·용역이행실적 10(최근 10년)·참여인력 5·사회적책임 ±4. 제출처 조직위 경기기획부 경기연출시상팀(세종 한누리대로 411 6층). 아직 본공고 전. ※ 메달 등 물품 제작과 시상식 운영이 결합된 용역(단순 물품납품 아님)으로 수록.</dd>
+      <dt>분야 태그</dt><dd><span class="detail-tags">#하계세계대학경기대회 #시상식 #메달 #의전 #운영대행</span></dd>
+      </dl>
+      <div class="detail-actions">
+    <a class="btn primary" href="https://www.j2bid.com/jps-conty/module/g2b/prestd/index.php?cf=view&amp;bizDiv=servc&amp;id=R26BD00319341" target="_blank" rel="noopener">사전규격 상세 보기 <svg class="glyph" aria-hidden="true"><use href="#glyph-arrow-right"></use></svg></a>
+    <a class="btn secondary" href="https://www.modoobid.co.kr/spec/R26BD00319341" target="_blank" rel="noopener">모두입찰 사전규격 <svg class="glyph" aria-hidden="true"><use href="#glyph-link"></use></svg></a>
+      </div>
+    </article>
       <p class="copy-note"><svg class="glyph" aria-hidden="true"><use href="#glyph-info"></use></svg><span><strong>복사</strong> 버튼은 공고번호에서 차수(-000)를 뺀 본번호(예: R26BK01897008)를 나라장터 검색에 바로 붙여 쓰도록 복사합니다. 복사가 안 되면 공고번호를 길게 눌러 직접 복사하세요. <strong>원문</strong> 버튼은 나라장터/누리장터 공고 원문 페이지로 이동합니다.</span></p>
       <span class="sr-only" id="copyStatus" role="status" aria-live="polite"></span>
     </div>
@@ -4491,7 +5075,7 @@ table.bids th.num { text-align: right; }
   var XLSX_MIME = 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet';
   var XLSX_SHEET_NAME = '행사 입찰 보드';
   var XLSX_TITLE = '행사 입찰 보드 · 서울·경기·인천 2억+ 주요 공고';
-  var XLSX_AS_OF = '2026-12-23 15:00';
+  var XLSX_AS_OF = '2026-12-23 18:00';
   var XLSX_COLUMNS = [
     { key: 'id', header: 'No.', numeric: 'int', maxWidth: 6, align: 'center' },
     { key: 'kindText', header: '구분', maxWidth: 16, align: 'center', special: 'kind' },
