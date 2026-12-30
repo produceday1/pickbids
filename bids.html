@@ -736,6 +736,74 @@ table.bids th.num { text-align: right; }
 }
 .copy-note .glyph { width: 14px; height: 14px; margin-top: 2px; }
 .copy-note strong { color: var(--text); font-weight: 600; }
+/* ---------- 2026-12-30 상세 모달 가독성 개편 ---------- */
+:root {
+  --narr-text: #262321;
+  --narr-muted: #6B655E;
+  --narr-chip: #3A3632;
+  --narr-chip-bg: rgba(17, 18, 20, .075);
+  --narr-rule: rgba(107, 101, 94, .2);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --narr-text: #ECEAE6;
+    --narr-muted: #B6BAC4;
+    --narr-chip: #ECEAE6;
+    --narr-chip-bg: rgba(255, 255, 255, .1);
+    --narr-rule: rgba(255, 255, 255, .14);
+  }
+}
+@media (max-width: 719px) {
+  .sheet-body { padding-left: 16px; padding-right: 16px; }
+  .susp-box { padding: 12px 12px 13px; }
+}
+.susp-title { margin-bottom: 9px; font-size: 14.5px; }
+.susp-chips { gap: 5px; margin-bottom: 10px; }
+.susp-chip { font-size: 12px; padding: 2px 9px; }
+.susp-facts dt { color: var(--narr-muted); font-size: 12.5px; font-weight: 800; }
+.susp-facts dd { font-size: 13.5px; line-height: 1.68; color: var(--narr-text); }
+@media (max-width: 559px) {
+  .susp-facts { gap: 2px; }
+  .susp-facts dt { padding-top: 11px; border-top: 1px solid var(--narr-rule); font-size: 12px; letter-spacing: .01em; }
+  .susp-facts > dt:first-child { padding-top: 0; border-top: 0; }
+  .susp-facts dd { margin: 2px 0 9px; }
+  .susp-facts > dd:last-of-type { margin-bottom: 0; }
+}
+.history-list { gap: 7px; }
+.history-list li { line-height: 1.55; }
+.history-year { min-width: 40px; font-size: 13px; }
+.history-winner { font-size: 13.5px; color: var(--narr-text); }
+.history-note.narr-note { margin-top: 9px; color: inherit; font-size: inherit; line-height: inherit; }
+.history-note.narr-note .narr-item { font-size: 12.5px; font-weight: 500; color: var(--narr-muted); }
+.susp-caveat { color: var(--narr-muted); font-size: 11.5px; line-height: 1.55; }
+.facts { margin-top: 18px; padding-top: 13px; border-top: 1px solid var(--narr-rule); }
+.facts dt { color: var(--narr-muted); font-size: 12.5px; font-weight: 700; }
+.facts dd { font-size: 13.5px; line-height: 1.62; color: var(--narr-text); }
+.facts .sub { color: var(--narr-muted); }
+.detail-memo.info { color: var(--narr-muted); }
+
+.narr-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 7px; }
+.narr-item { position: relative; padding-left: 11px; font-size: 13.5px; font-weight: 500; line-height: 1.66; color: var(--narr-text); word-break: keep-all; overflow-wrap: anywhere; }
+.narr-item::before { content: ""; position: absolute; left: 2px; top: .78em; width: 4px; height: 4px; border-radius: 50%; background: var(--narr-muted); opacity: .55; }
+.narr-item.has-label { padding-left: 0; }
+.narr-item.has-label::before { display: none; }
+.narr-label { display: inline-block; margin: 0 6px 0 0; padding: 0 7px; border-radius: 6px; background: var(--narr-chip-bg); color: var(--narr-chip); font-size: 11.5px; font-weight: 800; line-height: 1.62; letter-spacing: -0.01em; white-space: nowrap; vertical-align: 1.5px; }
+.narr-cont { display: block; margin-top: 3px; }
+.narr-sub { list-style: none; margin: 5px 0 1px; padding: 0 0 0 9px; border-left: 2px solid var(--narr-rule); display: flex; flex-direction: column; gap: 3px; }
+.narr-sub li { position: relative; padding-left: 10px; font-size: 12.5px; font-weight: 500; line-height: 1.6; color: var(--narr-text); overflow-wrap: anywhere; }
+.narr-sub li::before { content: ""; position: absolute; left: 1px; top: .78em; width: 5px; height: 1.5px; background: var(--narr-muted); opacity: .65; }
+.narr-chips { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 5px; }
+.narr-chip { display: inline-flex; align-items: center; padding: 2px 8px; border-radius: 8px; background: var(--card); border: 1px solid var(--narr-rule); font-size: 12px; font-weight: 600; line-height: 1.5; color: var(--narr-text); }
+.narr-org { font-weight: 700; color: var(--text); white-space: nowrap; }
+.narr-amt { font-weight: 700; color: var(--text); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.verdict-box { margin-top: 10px; padding: 8px 11px; border-radius: 10px; border: 1px solid var(--narr-rule); border-left-width: 4px; background: var(--card); font-size: 13.5px; font-weight: 600; line-height: 1.62; color: var(--narr-text); overflow-wrap: anywhere; }
+.verdict-box.high { border-left-color: var(--red); }
+.verdict-box.warn { border-left-color: var(--amber); }
+.verdict-box.normal { border-left-color: var(--green); }
+.verdict-key { font-weight: 800; }
+.verdict-box.high .verdict-key { color: var(--red); }
+.verdict-box.warn .verdict-key { color: var(--amber); }
+.verdict-box.normal .verdict-key { color: var(--green-ink); }
 </style>
 </head>
 <body>
@@ -5616,6 +5684,524 @@ table.bids th.num { text-align: right; }
     window.setTimeout(function () { URL.revokeObjectURL(objectUrl); }, 4000);
   });
 
+  /* ===== 2026-12-30 상세 모달 가독성 개편: 긴 평문을 라벨·불릿·하위목록으로 구조화 =====
+     서버 데이터(판정 근거·터줏대감·위드컬처 이력·3년 이력·비고·과거 개찰 이력)는 그대로 두고,
+     상세 모달을 열 때 보이는 dd의 긴 평문만 문장·절·괄호 목록 단위로 나눠 렌더링한다.
+     원문은 dd[data-narr-raw]에 보존한다. */
+  var NARR_MAX = 74;
+  var NARR_SUB_MAX = 90;
+  var NARR_CIRCLED = '①②③④⑤⑥⑦⑧⑨⑩';
+  var NARR_ORG_RE = /(㈜[가-힣A-Za-z0-9]+|\(사\)[가-힣A-Za-z0-9]+|\(재\)[가-힣A-Za-z0-9]+|\(주\)[가-힣A-Za-z0-9]+|주식회사\s?[가-힣A-Za-z0-9]+|[가-힣A-Za-z0-9]+㈜)/g;
+  var NARR_AMT_RE = /\d[\d,.]*\s?(?:억원|억|만\s?원|원)/g;
+  var NARR_KW_LABELS = [
+    [/^사전규격\s*\(예고\)\s*단계\s*/, '사전규격(예고) 단계'],
+    [/^사전규격(?:\(예고\))?\s*단계\s*/, '사전규격(예고) 단계'],
+    [/^본공고\s*전환\s*/, '본공고 전환'],
+    [/^추진\s*일정\s*\(안\)\s*/, '추진 일정(안)'],
+    [/^추진\s*일정\s*/, '추진 일정'],
+    [/^3년\s*이력(?![은는의])\s*[:：]?\s*/, '3년 이력'],
+    [/^재공고\s*(?=\()/, '재공고']
+  ];
+
+  function narrTrim(s) { return String(s == null ? '' : s).replace(/^\s+|\s+$/g, ''); }
+  function narrOpen(ch) { return ch === '(' || ch === '[' || ch === '（' || ch === '【'; }
+  function narrClose(ch) { return ch === ')' || ch === ']' || ch === '）' || ch === '】'; }
+  function narrEsc(s) {
+    return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  }
+
+  function narrSplitTop(text, sep) {
+    var parts = [], buf = '', depth = 0, i = 0;
+    while (i < text.length) {
+      var ch = text.charAt(i);
+      if (narrOpen(ch)) depth += 1;
+      else if (narrClose(ch)) depth = Math.max(0, depth - 1);
+      if (depth === 0 && text.substr(i, sep.length) === sep) {
+        buf += sep; parts.push(buf); buf = ''; i += sep.length; continue;
+      }
+      buf += ch; i += 1;
+    }
+    if (buf) parts.push(buf);
+    return parts;
+  }
+
+  function narrSplitSentences(text) {
+    var out = [], buf = '', depth = 0, i = 0;
+    while (i < text.length) {
+      var ch = text.charAt(i);
+      buf += ch;
+      if (narrOpen(ch)) depth += 1;
+      else if (narrClose(ch)) depth = Math.max(0, depth - 1);
+      else if ((ch === '.' || ch === '!' || ch === '?') && depth === 0) {
+        var next = i + 1 < text.length ? text.charAt(i + 1) : '';
+        if (next === '' || /\s/.test(next)) {
+          var s = narrTrim(buf);
+          if (s) out.push(s);
+          buf = '';
+          i += 1;
+          while (i < text.length && /\s/.test(text.charAt(i))) i += 1;
+          i -= 1;
+        }
+      }
+      i += 1;
+    }
+    var tail = narrTrim(buf);
+    if (tail) out.push(tail);
+    return out;
+  }
+
+  function narrStripSep(tok, seps) {
+    var t = narrTrim(tok), changed = true;
+    while (changed) {
+      changed = false;
+      for (var k = 0; k < seps.length; k++) {
+        var s = seps[k];
+        if (t.length >= s.length && t.slice(t.length - s.length) === s) { t = narrTrim(t.slice(0, t.length - s.length)); changed = true; }
+        if (t.length >= s.length && t.slice(0, s.length) === s) { t = narrTrim(t.slice(s.length)); changed = true; }
+      }
+    }
+    return t;
+  }
+
+  function narrGreedy(tokens, maxlen) {
+    var res = [], cur = '';
+    for (var i = 0; i < tokens.length; i++) {
+      var t = tokens[i];
+      if (cur && (cur.length + t.length) > maxlen) { res.push(narrTrim(cur)); cur = t; }
+      else cur += t;
+    }
+    if (narrTrim(cur)) res.push(narrTrim(cur));
+    return res;
+  }
+
+  function narrValidLabel(lab) {
+    lab = narrTrim(lab);
+    if (!lab || lab.length > 10) return false;
+    if (lab.indexOf('※') >= 0) return false;
+    if (!/[가-힣]/.test(lab)) return false;
+    if (/^\d{4}/.test(lab)) return false;
+    if (/\d{1,2}:\d{2}/.test(lab)) return false;
+    if (/[()（）·/\[\]]/.test(lab)) return false;
+    return true;
+  }
+
+  function narrLabelOf(sentence) {
+    var m = /^([^:：]{1,12})\s*[:：]\s*(.+)$/.exec(sentence);
+    if (m && narrValidLabel(m[1])) return { label: narrTrim(m[1]), body: m[2] };
+    for (var i = 0; i < NARR_KW_LABELS.length; i++) {
+      var mm = NARR_KW_LABELS[i][0].exec(sentence);
+      if (mm) {
+        var body = narrTrim(sentence.slice(mm[0].length));
+        if (body) return { label: NARR_KW_LABELS[i][1], body: body };
+      }
+    }
+    return { label: null, body: sentence };
+  }
+
+  function narrVerdictOf(sentence) {
+    var re = /[🔴🟡🟢]/gu, m, last = null;
+    while ((m = re.exec(sentence))) last = { idx: m.index };
+    if (!last) return null;
+    var before = sentence.slice(0, last.idx);
+    var arrow = before.lastIndexOf('→');
+    if (arrow >= 0) {
+      var between = narrTrim(before.slice(arrow + 1));
+      if (between.length <= 26 && between.indexOf('.') < 0) {
+        return { prefix: narrTrim(before.slice(0, arrow)), conclusion: narrTrim(sentence.slice(arrow)) };
+      }
+    }
+    return { prefix: narrTrim(before), conclusion: narrTrim(sentence.slice(last.idx)) };
+  }
+
+  function narrCircledSplit(text) {
+    var idxs = [], i;
+    for (i = 0; i < text.length; i++) if (NARR_CIRCLED.indexOf(text.charAt(i)) >= 0) idxs.push(i);
+    if (idxs.length < 2) return [text];
+    var out = [];
+    if (idxs[0] > 0) out.push(narrTrim(text.slice(0, idxs[0])));
+    for (var k = 0; k < idxs.length; k++) {
+      var end = k + 1 < idxs.length ? idxs[k + 1] : text.length;
+      var piece = narrTrim(text.slice(idxs[k], end));
+      if (piece) out.push(piece);
+    }
+    return out;
+  }
+
+  function narrFindBigParen(text) {
+    var depth = 0, start = -1;
+    for (var i = 0; i < text.length; i++) {
+      var ch = text.charAt(i);
+      if (ch === '(') { if (depth === 0) start = i; depth += 1; }
+      else if (ch === ')') {
+        depth -= 1;
+        if (depth === 0 && start >= 0) {
+          var content = text.slice(start + 1, i);
+          if (content.length >= 30) {
+            var nCom = narrSplitTop(content, ', ').length - 1;
+            var nPlus = narrSplitTop(content, ' + ').length - 1;
+            var nSl = narrSplitTop(content, ' / ').length - 1;
+            var nSemi = narrSplitTop(content, '; ').length - 1;
+            var nDot = narrSplitTop(content, '·').length - 1;
+            if (nCom >= 2 || (nCom >= 1 && content.length >= 55) || nPlus >= 1 || nSl >= 1 ||
+                (nSemi >= 1 && content.length >= 45) ||
+                (nDot >= 3 && content.length >= 45 && content.indexOf('—') < 0)) {
+              return { start: start, end: i, content: content };
+            }
+          }
+          start = -1;
+        }
+      }
+    }
+    return null;
+  }
+
+  function narrSplitSub(text) {
+    var t = narrTrim(text);
+    if (t.length <= NARR_SUB_MAX) return [t];
+    var seps = ['·', ' / ', ' → '];
+    for (var k = 0; k < seps.length; k++) {
+      var raw = narrSplitTop(t, seps[k]);
+      var parts = [], i;
+      for (i = 0; i < raw.length; i++) {
+        var p = narrStripSep(raw[i], ['·', '/', '→']);
+        if (p) parts.push(p);
+      }
+      var allLong = parts.length >= 2;
+      for (i = 0; i < parts.length; i++) if (parts[i].length < 6) allLong = false;
+      if (allLong) {
+        var out = [];
+        for (i = 0; i < parts.length; i++) out = out.concat(narrSplitSub(parts[i]));
+        return out;
+      }
+    }
+    return [t];
+  }
+
+  function narrExpandParen(line) {
+    var found = narrFindBigParen(line);
+    if (!found) return line ? [['line', line]] : [];
+    var before = narrTrim(line.slice(0, found.start));
+    var after = narrStripSep(narrTrim(line.slice(found.end + 1)), ['·', ':', '—', ',', ';']);
+    var content = found.content;
+    var nCom = narrSplitTop(content, ', ').length - 1;
+    var nPlus = narrSplitTop(content, ' + ').length - 1;
+    var nSl = narrSplitTop(content, ' / ').length - 1;
+    var nSemi = narrSplitTop(content, '; ').length - 1;
+    var nDot = narrSplitTop(content, '·').length - 1;
+    var sep = null;
+    if (nCom >= 2 || (nCom >= 1 && content.length >= 55)) sep = ', ';
+    else if (nPlus >= 1) sep = ' + ';
+    else if (nSl >= 1) sep = ' / ';
+    else if (nSemi >= 1 && content.length >= 45) sep = '; ';
+    else if (nDot >= 3 && content.length >= 45 && content.indexOf('—') < 0) sep = '·';
+    if (sep === null) return [['line', line]];
+    var rawParts = narrSplitTop(content, sep);
+    var res = [];
+    if (before) res.push(['line', before]);
+    for (var i = 0; i < rawParts.length; i++) {
+      var p = narrStripSep(rawParts[i], [narrTrim(sep)]);
+      if (!p) continue;
+      var subs = narrSplitSub(p);
+      for (var j = 0; j < subs.length; j++) res.push(['sub', subs[j]]);
+    }
+    if (after && after !== '.' && after !== ',') res.push(['tail', after]);
+    return res;
+  }
+
+  function narrDotOk(items) {
+    for (var i = 0; i < items.length; i++) {
+      if (items[i].length > 20 || items[i].indexOf(', ') >= 0 || items[i].indexOf('—') >= 0) return false;
+    }
+    return true;
+  }
+
+  function narrReexpand(merged, origLen) {
+    var units = [];
+    for (var i = 0; i < merged.length; i++) {
+      var m = merged[i];
+      if (m.length > NARR_MAX && m.length < origLen) units = units.concat(narrTokenUnits(m, true));
+      else units = units.concat(narrExpandParen(m));
+    }
+    return units;
+  }
+
+  function narrTokenUnits(tok, hasPrev) {
+    tok = narrTrim(tok);
+    var units = [], i;
+    if (!tok) return units;
+    if (tok.length > NARR_MAX && narrCircledSplit(tok).length >= 2) {
+      var cs = narrCircledSplit(tok);
+      for (i = 0; i < cs.length; i++) units = units.concat(narrTokenUnits(cs[i], hasPrev || units.length > 0));
+      return units;
+    }
+    if (tok.length > NARR_MAX) {
+      var sl = narrSplitTop(tok, ' / ');
+      if (sl.length >= 2) {
+        var first = narrStripSep(sl[0], ['/', '—', '→']);
+        var head = narrExpandParen(first);
+        for (i = 0; i < head.length; i++) units.push(hasPrev ? ['sub', head[i][1]] : head[i]);
+        for (i = 1; i < sl.length; i++) {
+          var restParts = narrSplitSub(narrStripSep(sl[i], ['/', '—', '→']));
+          for (var j = 0; j < restParts.length; j++) units.push(['sub', restParts[j]]);
+        }
+        return units;
+      }
+    }
+    if (tok.length > NARR_MAX) {
+      var plus = narrSplitTop(tok, ' + ');
+      if (plus.length >= 2) {
+        var plusTok = [];
+        for (i = 0; i < plus.length; i++) plusTok.push(plus[i]);
+        var mergedPlus = narrGreedy(plusTok, NARR_MAX);
+        var cleanedPlus = [];
+        for (i = 0; i < mergedPlus.length; i++) {
+          var cp = narrStripSep(mergedPlus[i], ['+']);
+          if (cp) cleanedPlus.push(cp);
+        }
+        if (cleanedPlus.length >= 2) return narrReexpand(cleanedPlus, tok.length);
+      }
+    }
+    if (tok.length > NARR_MAX) {
+      var listSeps = [' · ', '·'];
+      for (var ls = 0; ls < listSeps.length; ls++) {
+        var lsep = listSeps[ls];
+        var dotRaw = narrSplitTop(tok, lsep);
+        if (dotRaw.length < 2) continue;
+        var dots = [], dotsOk = true;
+        for (i = 0; i < dotRaw.length; i++) {
+          var d = narrStripSep(dotRaw[i], ['·']);
+          if (!d) continue;
+          dots.push(d);
+          if (d.length < 8) dotsOk = false;
+        }
+        if (!dotsOk || dots.length < 2) continue;
+        var chipsCandidate = dots.length >= 5 && narrDotOk(dots) && tok.length >= 45;
+        if (chipsCandidate) continue;
+        var dotTok = [];
+        for (i = 0; i < dots.length - 1; i++) dotTok.push(dots[i] + lsep);
+        dotTok.push(dots[dots.length - 1]);
+        var mergedDots = narrGreedy(dotTok, NARR_MAX);
+        var cleanedDots = [];
+        for (i = 0; i < mergedDots.length; i++) {
+          var cd = narrStripSep(mergedDots[i], ['·']);
+          if (cd) cleanedDots.push(cd);
+        }
+        if (cleanedDots.length >= 2) return narrReexpand(cleanedDots, tok.length);
+      }
+    }
+    if (tok.length > NARR_MAX) {
+      var arrows = narrSplitTop(tok, ' → ');
+      if (arrows.length >= 2) {
+        var mergedArrows = narrGreedy(arrows, NARR_MAX);
+        var cleanedArrows = [];
+        for (i = 0; i < mergedArrows.length; i++) {
+          var ca = narrStripSep(mergedArrows[i], ['→']);
+          if (ca) cleanedArrows.push(ca);
+        }
+        if (cleanedArrows.length >= 2) return narrReexpand(cleanedArrows, tok.length);
+      }
+    }
+    if (tok.length >= 45) {
+      var dotRaw2 = narrSplitTop(tok, '·');
+      var chips = [];
+      for (i = 0; i < dotRaw2.length; i++) {
+        var c = narrStripSep(dotRaw2[i], ['·']);
+        if (c) chips.push(c);
+      }
+      if (chips.length >= 5 && narrDotOk(chips)) return [['chips', chips]];
+    }
+    return narrExpandParen(tok);
+  }
+
+  function narrSegmentUnits(seg, hasPrev) {
+    var units = [];
+    var tokens = seg.length > NARR_MAX ? narrSplitTop(seg, ', ') : [seg];
+    var merged = tokens.length > 1 ? narrGreedy(tokens, NARR_MAX) : [seg];
+    for (var i = 0; i < merged.length; i++) {
+      var tok = narrStripSep(merged[i], [',', '→']);
+      if (!tok) continue;
+      units = units.concat(narrTokenUnits(tok, hasPrev || units.length > 0));
+    }
+    return units;
+  }
+
+  function narrBodyUnits(body) {
+    var units = [], segs = [body];
+    if (body.length > NARR_MAX) {
+      var cand = narrSplitTop(body, ' — ');
+      if (cand.length > 1) {
+        var ok = true;
+        for (var i = 0; i < cand.length; i++) if (narrStripSep(cand[i], ['—']).length < 12) ok = false;
+        if (ok) segs = cand;
+      }
+    }
+    for (var j = 0; j < segs.length; j++) {
+      var seg = narrStripSep(segs[j], ['—', '→', '·']);
+      if (!seg) continue;
+      units = units.concat(narrSegmentUnits(seg, units.length > 0));
+    }
+    return units;
+  }
+
+  function narrFormatText(raw, verdict) {
+    var out = { blocks: [], verdict: null };
+    raw = narrTrim(raw);
+    if (!raw) return out;
+    var sents = narrSplitSentences(raw);
+    if (verdict) {
+      for (var i = sents.length - 1; i >= 0; i--) {
+        var v = narrVerdictOf(sents[i]);
+        if (v) {
+          var next = sents.slice(0, i);
+          if (v.prefix) next.push(v.prefix);
+          next = next.concat(sents.slice(i + 1));
+          sents = next;
+          out.verdict = v.conclusion;
+          break;
+        }
+      }
+    }
+    sents.forEach(function (s) {
+      var lab = narrLabelOf(s);
+      var units = narrBodyUnits(lab.body);
+      if (!units.length && !lab.label) return;
+      out.blocks.push({ label: lab.label, units: units });
+    });
+    return out;
+  }
+
+  function narrDecorate(text, hl) {
+    var html = narrEsc(text);
+    if (!hl) return html;
+    html = html.replace(NARR_ORG_RE, '<strong class="narr-org">$1</strong>');
+    html = html.replace(NARR_AMT_RE, '<strong class="narr-amt">$&</strong>');
+    return html;
+  }
+
+  function narrBuildList(blocks, opts) {
+    var ul = document.createElement('ul');
+    ul.className = 'narr-list';
+    blocks.forEach(function (b) {
+      var li = null, subUl = null, firstLi = true, hasLabel = !!b.label;
+      function startLi() {
+        li = document.createElement('li');
+        li.className = 'narr-item';
+        if (hasLabel && firstLi) {
+          li.className += ' has-label';
+          var lab = document.createElement('span');
+          lab.className = 'narr-label';
+          lab.textContent = b.label;
+          li.appendChild(lab);
+        }
+        firstLi = false;
+        subUl = null;
+        ul.appendChild(li);
+      }
+      b.units.forEach(function (u) {
+        var kind = u[0], val = u[1];
+        if (kind === 'line') {
+          startLi();
+          var ln = document.createElement('span');
+          ln.className = 'narr-line';
+          ln.innerHTML = narrDecorate(val, opts.hl);
+          li.appendChild(ln);
+        } else if (kind === 'sub') {
+          if (!li) startLi();
+          if (!subUl) { subUl = document.createElement('ul'); subUl.className = 'narr-sub'; li.appendChild(subUl); }
+          var sli = document.createElement('li');
+          sli.innerHTML = narrDecorate(val, opts.hl);
+          subUl.appendChild(sli);
+        } else if (kind === 'chips') {
+          if (!li || subUl) startLi();
+          var wrap = document.createElement('div');
+          wrap.className = 'narr-chips';
+          val.forEach(function (c) {
+            var chip = document.createElement('span');
+            chip.className = 'narr-chip';
+            chip.textContent = c;
+            wrap.appendChild(chip);
+          });
+          li.appendChild(wrap);
+        } else if (kind === 'tail') {
+          if (!li) startLi();
+          var tl = document.createElement('span');
+          tl.className = 'narr-cont';
+          tl.innerHTML = narrDecorate(val, opts.hl);
+          li.appendChild(tl);
+        }
+      });
+      if (hasLabel && firstLi) startLi();
+    });
+    return ul;
+  }
+
+  function narrBuildVerdict(text) {
+    var div = document.createElement('div');
+    div.className = 'verdict-box';
+    var t = narrTrim(text);
+    while (t.charAt(0) === '→') t = narrTrim(t.slice(1));
+    var m = /(🔴|🟡|🟢)\s*(패스|검토 필요|정상)/u.exec(t);
+    if (m) {
+      div.className += m[1] === '🔴' ? ' high' : (m[1] === '🟡' ? ' warn' : ' normal');
+      div.innerHTML = narrEsc(t.slice(0, m.index)) + '<strong class="verdict-key">' + narrEsc(m[0]) + '</strong>' + narrEsc(t.slice(m.index + m[0].length));
+    } else {
+      div.innerHTML = narrEsc(t);
+    }
+    return div;
+  }
+
+  function narrFormatDd(dd, opts) {
+    if (!dd || dd.getAttribute('data-narr-done')) return;
+    var raw = narrTrim(dd.textContent);
+    if (raw.length < 24) return;
+    var res = narrFormatText(raw, opts.verdict);
+    if (!res.blocks.length && !res.verdict) return;
+    dd.setAttribute('data-narr-done', '1');
+    dd.setAttribute('data-narr-raw', raw);
+    dd.innerHTML = '';
+    if (res.blocks.length) dd.appendChild(narrBuildList(res.blocks, opts));
+    if (res.verdict) dd.appendChild(narrBuildVerdict(res.verdict));
+  }
+
+  function narrFormatAll() {
+    if (!detailPanels.length) return;
+    detailPanels.forEach(function (panel) {
+      var suspDts = panel.querySelectorAll('.susp-facts > dt');
+      Array.prototype.forEach.call(suspDts, function (dt) {
+        var dd = dt.nextElementSibling;
+        if (!dd || dd.tagName !== 'DD') return;
+        var title = narrTrim(dt.textContent);
+        if (title === '판정 근거') narrFormatDd(dd, { verdict: true, hl: false });
+        else if (title === '발주기관 터줏대감') narrFormatDd(dd, { verdict: false, hl: true });
+        else if (title === '위드컬처 기존 거래 이력') narrFormatDd(dd, { verdict: false, hl: true });
+        else if (title === 'ALIO 공공기관 여부') narrFormatDd(dd, { verdict: false, hl: false });
+        else if (title === '기관 참고') narrFormatDd(dd, { verdict: false, hl: false });
+        else if (title === '과거 개찰 이력') narrFormatDd(dd, { verdict: false, hl: false });
+        else if (title === '최근 3년 1등 낙찰 기업') {
+          var note = dd.querySelector('.history-note');
+          if (note) {
+            var raw = narrTrim(note.textContent);
+            if (raw.length >= 24) {
+              var res = narrFormatText(raw, false);
+              note.className = 'history-note narr-note';
+              note.setAttribute('data-narr-raw', raw);
+              note.innerHTML = '';
+              if (res.blocks.length) note.appendChild(narrBuildList(res.blocks, { hl: true }));
+            }
+          }
+        }
+      });
+      var factDts = panel.querySelectorAll('.facts > dt');
+      Array.prototype.forEach.call(factDts, function (dt) {
+        var dd = dt.nextElementSibling;
+        if (!dd || dd.tagName !== 'DD') return;
+        var title = narrTrim(dt.textContent);
+        if (title === '입찰방식·비고' || title === '사전규격 내용') narrFormatDd(dd, { verdict: false, hl: false });
+      });
+    });
+  }
+
+  narrFormatAll();
   applyFilters();
 })();
 </script>
